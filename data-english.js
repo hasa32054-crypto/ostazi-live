@@ -128,7 +128,7 @@ r في الصحراء: camels جمال، وsnakes ثعابين. في الغاب�
 t وين تلقى camels؟ @ Camels live in the ___ @ forest | *desert @ الجمل في الصحراء @@ camel جمل. ووين تشوف الجمل؟ بين الرمال! @ 🐪 🏜️
 r وحل القطعة الإنجليزية نفس العربية. اقرا السؤال، خذ أهم كلمة، ودورها في النص. @ السؤال ← أهم كلمة ← أبحث عنها ← الجواب بجانبها
 t What animals live in rivers? وش الكلمة اللي تدورها؟ @ What animals live in rivers? @ what | *rivers @ rivers هي المفتاح @@ what موجودة في كل سؤال. الكلمة الخاصة هي المفتاح. @ 🔑 rivers
-b وقصة الوحدة: Fun in the Park. Oli وأخته Amber في الحديقة. قالت: ديناصور! وطلعت سلحفاة. @ It's a dinosaur? No, it's a tortoise! 🐢
+b وقصة الوحدة: Fun in the Park. Oli وأخته Amber في الحديقة. قال Oli وهو يمزح: ديناصور! ضحكت Amber، وقالت: لا، هذي سلحفاة. @ It's a dinosaur? No, it's a tortoise! 🐢
 m نحل سؤال كامل. How many types of homes does it describe? أهم كلمة: types، أنواع. نعد: water، desert، forest. ثلاثة. @ How many types of homes? // water, desert, forest // Three types. ✓
 r وكلمات السؤال: what وش، where وين، who مين، how many كم، why ليش. @ what ماذا // where أين // who من // how many كم // why لماذا
 j Camels live in the ___ @ water | *desert | forest | river @ Camels @ 03 @ camels، جمال. أغمض عيوني وأتخيل. وين الجمل؟ | في الموية؟ لا، يغرق! أشطب water وriver. | أشوفه بين الرمال. desert، صحراء!
@@ -138,7 +138,7 @@ q What did Oli and Amber see in the park? @ a dinosaur | *a tortoise | a shark |
 s q0,t0 | بنجهز شنطة لرحلة البر. حر، وما فيه موية. وش المكان؟ @ ☀️ + 🚱 @@ hot يعني حار، وdry يعني جاف. رمال، وجمال، وثعابين. @ hot حار ، dry جاف @@ هذي الصحراء، desert. @ 🏜️ desert
 s t1 | تدور لعبتك. تدور كلمة لعبة ولا كلمة وين؟ تدور اللعبة! @ أبحث عن الشيء المهم @@ في السؤال What animals live in the forest؟ كلمة what في كل مكان. والمهم: forest. @ What animals live in the [forest]? @@ امسك الاسم المهم، وروح دوره في النص. @ 🔑 الاسم المهم
 s q1 | نرتب الحيوانات في بيوتها. القرش وين يسبح؟ @ 🦈 @@ في البحر، يعني موية، water. وbased يعني مكانه الأساسي. @ water + based @@ water-based، يعني عايش في الموية. @ 🦈 water‑based
-s * | في الحديقة، بنت صغيرة شافت شي أخضر، له راس طويل. خافت وقالت: ديناصور! @ 😱 dinosaur? @@ قال أخوها: طالعي ظهره، عليه قوقعة، ويمشي ببطء. @ قوقعة + بطيء @@ سلحفاة! tortoise. القصة كلها عن هالغلطة. @ 🐢 tortoise
+s * | في الحديقة، ولد يحب يمزح مع أخته. أشّر على الموية وقال: ديناصور! @ 😜 dinosaur? @@ ضحكت أخته، وقالت: طالع ظهرها، عليه قوقعة، وتمشي ببطء. @ قوقعة + بطيئة @@ سلحفاة! tortoise. القصة كلها عن هالمزحة. @ 🐢 tortoise
 ## ٢|Lifestyles|٣٢
 # e3|إذا: Zero & First conditional|٢٤
 k if,will,دايم
