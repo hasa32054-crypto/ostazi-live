@@ -139,6 +139,18 @@ s q0,t0 | بنجهز شنطة لرحلة البر. حر، وما فيه موية
 s t1 | تدور لعبتك. تدور كلمة لعبة ولا كلمة وين؟ تدور اللعبة! @ أبحث عن الشيء المهم @@ في السؤال What animals live in the forest؟ كلمة what في كل مكان. والمهم: forest. @ What animals live in the [forest]? @@ امسك الاسم المهم، وروح دوره في النص. @ 🔑 الاسم المهم
 s q1 | نرتب الحيوانات في بيوتها. القرش وين يسبح؟ @ 🦈 @@ في البحر، يعني موية، water. وbased يعني مكانه الأساسي. @ water + based @@ water-based، يعني عايش في الموية. @ 🦈 water‑based
 s * | في الحديقة، بنت صغيرة شافت شي أخضر، له راس طويل. خافت وقالت: ديناصور! @ 😱 dinosaur? @@ قال أخوها: طالعي ظهره، عليه قوقعة، ويمشي ببطء. @ قوقعة + بطيء @@ سلحفاة! tortoise. القصة كلها عن هالغلطة. @ 🐢 tortoise
+# w1|الكتابة: حيوان وبيئته، ورحلة|١٨
+k lives,hot,visited
+b يجيك: اكتب عن حيوان وبيئته. أربع جمل تكفي. @ animal ← حيوان // environment ← بيئة
+g الأولى: وين يعيش؟ The camel lives in the desert. @ The camel lives in the desert.
+g الثانية: كيف المكان؟ The desert is hot and dry. @ The desert is hot and dry.
+g الثالثة: وش ياكل؟ It eats plants. @ It eats plants.
+g والرابعة: وش يقدر يسوي؟ It can walk on the sand. @ It can walk on the sand.
+t جرّب. وين تعيش السمكة؟ @ The fish ___ in the sea. @ *lives | live @ واحدة ← lives @@ السمكة وحدة. نزيد s. @ The fish lives in the sea.
+m ورحلتك؟ أمس، يعني ماضي. Yesterday, I visited the beach. We played and ate lunch. I was happy. @ Yesterday, I visited the beach. // We played and ate lunch. // I was happy.
+x الفخ: تنسى الحرف الكبير في البداية، والنقطة في النهاية. @ the camel lives ✗ // The camel lives. ✓
+q The camel ___ in the desert. @ live | *lives | living | are live @ الجمل واحد. @ The camel واحد ← lives @ الجمل واحد، ويعيش هناك دايم. وش الفعل؟
+s t0,q0,* | الفقرة مثل الليغو. ما تبنيها مرة وحدة. @ 🧱 جملة + جملة + جملة @@ قطعة: مين؟ وقطعة: وين؟ وقطعة: كيف؟ @ مَن؟ // أين؟ // كيف؟ @@ ركبتهم؟ صارت فقرة! @ جملة فوق جملة = فقرة ✓
 ## ٢|Lifestyles|٣٢
 # e3|إذا: Zero & First conditional|٢٤
 k if,will,دايم
@@ -201,6 +213,15 @@ q In the story, Fahad and Omar made ___ @ pizza | *pancakes | salad | cereal @ �
 q My brother is ___. He always helps me. @ help | helping | *helpful | helper @ ful يعني مليان. @ helpful متعاون @ أخوي يساعدني دايم. وش صفته؟
 s q1 | القصة عن أخوين صحوا بدري، وسووا مفاجأة لأهلهم في المطبخ. @ 👦👦 🍳 @@ خلطوا حليب، وطحين، وفواكه، وصبوها في الطاسة. طلعت دواير طرية. @ 🥛 + 🍓 ← 🥞 @@ اسم القصة Pancakes for Breakfast. الجواب في العنوان! @ 🥞 pancakes
 s * | كلمة teach، يعلم. اللي يعلم: teacher، شخص. حطينا er. @ teach → teacher 👨‍🏫 @@ وcare، انتباه. واللي منتبه مرة: careful. حطينا ful. @ care → careful @@ شخص يسوي الشي؟ er. وصف بعد is أو very؟ ful. @ شخص ← ‑er // صفة ← ‑ful
+# w2|الكتابة: تجربتك مع الأكل|٢٩
+k love,ate,delicious
+g نبدأ: وش أحب؟ I love pizza. @ I love pizza.
+g متى أكلت، ومع مين؟ Last week, I ate pizza with my family. @ Last week, I ate pizza with my family.
+g كيف طعمه؟ It was delicious. @ It was delicious.
+g وش شعوري؟ I was happy. @ I was happy.
+t الأسبوع اللي راح. ماضي! @ Last week, I ___ pizza. @ eat | *ate @ last week ← ماضٍ @@ eat الحين. وate راح وخلص. @ eat ← ate
+q Last week, we ___ to a restaurant. @ go | *went | goes | going @ last week، يعني ماضي. @ go في الماضي ← went @ الأسبوع الماضي رحنا. وش ماضي go؟
+s t0,q0,* | أمك تسألك: وش أكلت؟ وكيف طعمه؟ @ 🍕 ؟ @@ تقول: بيتزا، ولذيذة. خلاص، عندك جملتين! @ ماذا أكلت؟ // كيف طعمه؟ @@ نزيد: مع مين؟ ووش شعوري؟ وتمت الفقرة. @ مع مَن؟ // ما شعوري؟ ✓
 ## ٣|Interests|٤٤
 # e5|المضارع التام: How long, for, since|٣٦
 k have,has,for,since
@@ -263,6 +284,15 @@ q What instrument does Victor play? @ drums | *the violin | piano | oud @ له �
 s t1 | تعلمت السباحة من عمر خمس سنين. من، يعني نقطة بداية. @ ● من عمر ٥ @@ I have swum since I was five. since، من. @ since I was five @@ since وبعدها متى بدا. وfor وبعدها كم المدة. @ since ← متى // for ← كم
 s q2 | آلة على الكتف، ولها قوس يمسحون فيه عليها. @ 🎻 @@ مو طبل، ولا عود. اسمها violin، كمان. @ violin = كمان @@ وفي القصة الكمان غنى، وصار فيكتور نجم. @ Victor → 🎻
 s * | عندك كلمتين: ألعب، ولعبة. الأولى حركة، والثانية شي. @ فعل ← حركة // اسم ← شيء @@ بالإنجليزي نزيد ion. discuss يناقش، discussion نقاش. act، action. @ discuss → discussion // act → action @@ شفت قبل الفراغ a أو an أو great؟ نبي شي، يعني ion. واللي آخره e، نشيلها. @ a / an → ‑ion
+# w3|الكتابة: رسالة لصديق عن هواياتك|٣٩
+k used to,now,like
+g نبدأ بالسلام. Hi Ali. @ Hi Ali,
+g قبل: I used to play video games. @ I used to play video games.
+g والحين: Now, I like reading. @ Now, I like reading.
+g ونختم بسؤال: What do you like? @ What do you like?
+t شي كنت تسويه، وراح. @ I ___ play with toys. @ *used to | now @ used to = كنت @@ used to يعني كنت. شي قديم. @ قبل ← used to
+q Now, I ___ reading books. @ *like | likes | liked | liking @ الحين، ومع I. @ I ← like بدون s @ أنا أحب الحين. وش الفعل مع I؟
+s t0,q0,* | قبل كنت تحب السيارات الصغيرة. والحين تحب الكورة. تغيرت! @ 🚗 ← ⚽ @@ قبل، نقول used to. والحين، نقول now. @ قبل: used to // الآن: now @@ هذي هي الرسالة كلها. @ سلام ← قبل ← الآن ← سؤال ✓
 ## ٤|Professions|٥٦
 # e7|الماضي المستمر والبسيط|٤٨
 k was,while,when,ing
@@ -325,4 +355,13 @@ q A message that tries to steal your information is ___ @ fishing | *phishing | 
 q fire + truck = @ firefighter | *fire truck | truck fire | airplane @ سيارة الإطفاء. @ fire truck سيارة إطفاء @ fire نار، وtruck شاحنة. ركّبهم مع بعض.
 s q1 | جاك واحد يصيد سمك. يحط طعم حلو، والسمكة تاكله وتنمسك! @ 🎣 🐟 @@ والحرامي يرسل لك رسالة: مبروك فزت، اضغط هنا! هذا الطعم، وأنت السمكة. @ 📱 «اضغط هنا!» ⚠️ @@ اسمها phishing، مثل fishing صيد، بس تنكتب ph. لا تضغط، وعلّم أهلك. @ phishing 🚫
 s * | تركيب ليغو. كلمتين صغار تعرفهم، تلزقهم، تطلع كلمة جديدة. @ 🧱 + 🧱 @@ bed سرير، room غرفة: bedroom، غرفة نوم. foot قدم، ball كورة: football. @ bed + room // foot + ball @@ قل الكلمتين بالعربي، وشوف وش يطلع معنى مفهوم. @ معنى ١ + معنى ٢ = الكلمة
+# w4|الكتابة: رسالة غريبة وصلتك|٥٣
+k message,opened,found
+g أمس وصلتني رسالة. Yesterday, I got a message. @ Yesterday, I got a message.
+g وش قالت؟ It said: Open the door! @ It said: Open the door!
+g ووش لقيت؟ I opened the door and found a gift. @ I opened the door and found a gift.
+g وش شعوري؟ I was happy. @ I was happy.
+t أمس فتحت الباب. @ Yesterday, I ___ the door. @ *opened | open @ yesterday ← ماضٍ + ed @@ أمس يعني ماضي. نزيد ed. @ open ← opened
+q Yesterday, I ___ a message. @ get | *got | gets | getting @ أمس، يعني ماضي. @ get في الماضي ← got @ وصلتني أمس. وش ماضي get؟
+s t0,q0,* | وصلتك رسالة غريبة: افتح الباب! تفتح، وتلقى هدية. @ 📱 ← 🚪 ← 🎁 @@ نحكيها مثل سالفة: وش صار أول؟ وبعدين؟ وفي الآخر؟ @ أولًا ← ثم ← أخيرًا @@ وكلها ماضي، لأنها صارت وخلصت. @ الأفعال كلها ماضية ✓
 `;

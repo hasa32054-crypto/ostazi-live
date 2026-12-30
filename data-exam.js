@@ -141,6 +141,14 @@ w عرض البلاطة ٥٠ سم. عدّت نورة ٨ بلاطات على طو
 + ٣ كجم = ٣٠٠٠ جم
 - للتحويل من سم إلى م نضرب في ١٠٠ @ نقسم على ١٠٠، لأن الوحدة تكبر.
 w حوّل: ٣٫٥ م إلى سم، و ٤٢٠٠ مل إلى لتر. @ من كبير إلى صغير نضرب ← ٣٫٥ × ١٠٠ = ٣٥٠ سم | من صغير إلى كبير نقسم ← ٤٢٠٠ ÷ ١٠٠٠ = ٤٫٢ لترات
+@x1
++ التمثيل بالخطوط مناسب لشيء يتغير مع الوقت.
+- العبارة ٨ + ٦ عبارة جبرية. @ عبارة عددية، لأن ما فيها حرف.
+w قطع سالم ٣ كلم يوم الأحد، و٥ يوم الاثنين، و٨ يوم الثلاثاء، و١٢ يوم الأربعاء. إذا استمر النمط، كم يقطع يوم الخميس؟ @ الزيادة: +٢ ، +٣ ، +٤ | الزيادة التالية ← +٥ | ١٢ + ٥ = ١٧ كلم
+@x2
++ ٣ كجم = ٣٠٠٠ جم
+- ثلثا العدد ٣٠ هو ١٥ @ ٣٠ ÷ ٣ = ١٠ ، ١٠ × ٢ = ٢٠
+w كتلة خروف ٥٠ كجم، وكتلة عصفور ٣٠ جم. بكم جرامًا تزيد كتلة الخروف؟ @ ٥٠ × ١٠٠٠ = ٥٠٠٠٠ جم | ٥٠٠٠٠ − ٣٠ = ٤٩٩٧٠ جم
 `,
 science: `
 @s0
@@ -411,5 +419,21 @@ w كوّن كلمتين: fire (نار) / air (هوا) / truck (شاحنة) / pla
 w اكتب ثلاث جمل عن نفسك: اسمك، وعمرك، وماذا تحب. @ الاسم ← My name is Ali. | العمر ← I am eleven years old. | أحب ← I like football.
 w اكتب ثلاث جمل عن حيوان تحبه. @ ما هو؟ ← I like camels. | أين يعيش؟ ← Camels live in the desert. | صفه ← They are big and strong.
 w اكتب ثلاث جمل عن مهنة تحلم بها. @ المهنة ← I want to be a firefighter. | ماذا يعمل؟ ← Firefighters help people. | لماذا؟ ← They are very brave.
+@w1
++ تبدأ الجملة الإنجليزية بحرف كبير وتنتهي بنقطة.
+- نكتب: Yesterday, I visit the beach. @ I visited (أمس يعني ماضٍ)
+w اكتب ٤ جمل عن الجمل وبيئته. ابدأ بـ The camel lives @ The camel lives in the desert. | The desert is hot and dry. | It eats plants. | It can walk on the sand.
+@w2
++ كلمة delicious تعني لذيذ.
+- ماضي eat هو eated. @ ماضي eat هو ate
+w اكتب ٤ جمل عن تجربتك مع الأكل. ابدأ بـ I love @ I love pizza. | Last week, I ate pizza with my family. | It was delicious. | I was happy.
+@w3
++ عبارة used to لشيء كان في الماضي وتغيّر.
+- نقول: I used to played football. @ I used to play football. (الفعل بعد to بدون زيادة)
+w اكتب رسالة لصديقك عن هواياتك (قبل والآن). ابدأ بـ Hi Ali @ Hi Ali, | I used to play video games. | Now, I like reading. | What do you like?
+@w4
++ كلمة message تعني رسالة.
+- نقول: Yesterday, I open the door. @ I opened (أمس يعني ماضٍ)
+w اكتب ٤ جمل عن رسالة غريبة وصلتك. ابدأ بـ Yesterday, I got @ Yesterday, I got a message. | It said: Open the door! | I opened the door and found a gift. | I was happy.
 `
 };
