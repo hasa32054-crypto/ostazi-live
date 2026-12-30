@@ -257,10 +257,10 @@ footer.rights{text-align:center;font-size:13px;color:var(--soft);margin-top:46px
     <button class="big" id="ask"></button></footer>
 </div>
 
-<script src="data-math.js?v=c1319ce191"></script><script src="data-science.js?v=c1319ce191"></script><script src="data-arabic.js?v=c1319ce191"></script><script src="data-english.js?v=c1319ce191"></script>
-<script src="notify.js?v=c1319ce191"></script><script src="data-exam.js?v=c1319ce191"></script><script src="en.js?v=c1319ce191"></script><script src="voice.js?v=c1319ce191"></script><script src="figures.js?v=c1319ce191"></script><script src="app.js?v=c1319ce191"></script>
+<script src="data-math.js?v=c4b40e3ab4"></script><script src="data-science.js?v=c4b40e3ab4"></script><script src="data-arabic.js?v=c4b40e3ab4"></script><script src="data-english.js?v=c4b40e3ab4"></script>
+<script src="notify.js?v=c4b40e3ab4"></script><script src="data-exam.js?v=c4b40e3ab4"></script><script src="en.js?v=c4b40e3ab4"></script><script src="voice.js?v=c4b40e3ab4"></script><script src="figures.js?v=c4b40e3ab4"></script><script src="app.js?v=c4b40e3ab4"></script>
 <script>
-{ const V = 'c1319ce191', look = async () => { const c = document.querySelector('#class'); if (document.hidden || (c && !c.hidden)) return; try { const n = (await (await fetch('version.txt?t=' + Date.now(), { cache: 'no-store' })).text()).trim(); if (/^[0-9a-f]{10}$/.test(n) && n != V && sessionStorage.up != n) { sessionStorage.up = n; location.replace(location.pathname + '?u=' + n); } } catch {} };
+{ const V = 'c4b40e3ab4', look = async () => { const c = document.querySelector('#class'); if (document.hidden || (c && !c.hidden)) return; try { const n = (await (await fetch('version.txt?t=' + Date.now(), { cache: 'no-store' })).text()).trim(); if (/^[0-9a-f]{10}$/.test(n) && n != V && sessionStorage.up != n) { sessionStorage.up = n; location.replace(location.pathname + '?u=' + n); } } catch {} };
   look(); setInterval(look, 6e4); document.addEventListener('visibilitychange', look); addEventListener('click', () => setTimeout(look, 1500)); }
 </script>
 </body>
