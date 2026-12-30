@@ -677,10 +677,19 @@ function left(why) {
   if ($('#class').hidden || gone) return; gone = Date.now(); if (!paused) setPause(true); tell(why);
   gateShow('وين رحت؟', `الحصة تنتظرك من نفس المكان.${window.NOTIFY ? ' ووصل خبر لأهلك إنك طلعت.' : ''}`, 'ارجع للحصة');
 }
-function tell(why) { // رسالة بريد عن طريق formsubmit.co، في لحظتها، وأقل فرق بين رسالتين دقيقة
-  if (!window.NOTIFY || Date.now() - told < 6e4) return; told = Date.now(); const t = new Date().toLocaleTimeString('ar-SA', { hour: 'numeric', minute: '2-digit' }), b = new URLSearchParams({ _subject: 'أستاذي لايف: طلع من الحصة', الدرس: $('#title').textContent, الوقت: t, السبب: why, _template: 'table', _captcha: 'false' });
-  fetch('https://formsubmit.co/ajax/' + encodeURIComponent(window.NOTIFY), { method: 'POST', body: b, headers: { Accept: 'application/json' }, keepalive: true }).catch(() => { told = 0; });
+// رسالة بريد عن طريق formsubmit.co، في لحظتها، وأقل فرق بين رسالتين دقيقة. اللي ما ينرسل (النت مقطوع أو الخدمة رفضت) ينحفظ في الجهاز وينرسل أول ما يرجع
+const OWE = 'ostazi-owe', owe = v => { try { if (v) localStorage.setItem(OWE, JSON.stringify(v.slice(-5))); return JSON.parse(localStorage.getItem(OWE) || '[]'); } catch { return []; } };
+const post = m => fetch('https://formsubmit.co/ajax/' + encodeURIComponent(window.NOTIFY), { method: 'POST', body: new URLSearchParams({ ...m, _template: 'table', _captcha: 'false' }), headers: { Accept: 'application/json' }, keepalive: true }).then(r => r.json()).then(j => { if (String(j.success) != 'true') throw 0; });
+function tell(why) {
+  if (!window.NOTIFY || Date.now() - told < 6e4) return; told = Date.now();
+  const m = { _subject: 'أستاذي لايف: طلع من الحصة', الدرس: $('#title').textContent, الوقت: new Date().toLocaleTimeString('ar-SA', { hour: 'numeric', minute: '2-digit' }), السبب: why, id: String(told) };
+  owe([...owe(), m]); post(m).then(() => owe(owe().filter(x => x.id != m.id))).catch(() => {});
 }
+let owing = false; async function payOwed() { // المتأخر: رسالة رسالة، وإذا فشلت وحدة نوقف لين المرة الجاية
+  if (!window.NOTIFY || owing || !navigator.onLine) return; owing = true;
+  try { for (const m of owe()) { if (Date.now() - m.id < 3e4) continue; await post({ ...m, _subject: m._subject + ' (متأخرة)' }); owe(owe().filter(x => x.id != m.id)); } } catch {} owing = false;
+}
+addEventListener('online', payOwed); setTimeout(payOwed, 4000); setInterval(payOwed, 6e5);
 document.addEventListener('visibilitychange', () => { if (document.hidden) left('فتح شي ثاني أو قفل الشاشة'); });
 for (const e of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(e, () => { if (isFull()) wasFull = true; else if (wasFull) { wasFull = false; left('طلع من ملء الشاشة'); } });
 addEventListener('pagehide', () => left('سكّر الصفحة'));

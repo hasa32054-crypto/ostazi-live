@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>تجربة رسالة الخروج</title><link rel="icon" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<style>body{margin:0;min-height:100dvh;display:grid;place-content:center;justify-items:start;gap:18px;padding:28px;background:#fff4df;color:#17313a;font:17px/1.8 Alexandria,"Segoe UI",Tahoma,sans-serif}main{max-width:460px}h1{font-size:27px;line-height:1.5;margin:0 0 6px}p{margin:0 0 18px}button{font:800 20px/1 Alexandria,Tahoma,sans-serif;min-height:62px;padding:0 30px;border:0;border-radius:20px;background:#f26b2e;color:#fff;box-shadow:0 6px 0 #b9440f;cursor:pointer}button:active{transform:translateY(4px);box-shadow:0 2px 0 #b9440f}button:disabled{opacity:.55}button:focus-visible{outline:3px solid #0a6ea8;outline-offset:3px}#r{margin-top:26px;font-weight:600;white-space:pre-line}#r small{display:block;font-weight:400;color:#4b6670;direction:ltr;text-align:start}</style></head>
+<body><main><h1>تجربة رسالة الخروج</h1><p>اضغط الزر، وتطلع لك هنا حالة الرسالة اللي توصل بريدك إذا طلع من الحصة.</p><button id="b">أرسل رسالة تجربة</button><div id="r" role="status" aria-live="polite"></div></main>
+<script src="notify.js"></script><script>
+const b=document.getElementById('b'),r=document.getElementById('r');
+b.onclick=async()=>{b.disabled=true;r.textContent='أرسل…';let raw='';
+ try{const x=await fetch('https://formsubmit.co/ajax/'+encodeURIComponent(window.NOTIFY),{method:'POST',headers:{Accept:'application/json'},body:new URLSearchParams({_subject:'أستاذي لايف: رسالة تجربة',الوقت:new Date().toLocaleTimeString('ar-SA',{hour:'numeric',minute:'2-digit'}),_template:'table',_captcha:'false'})});raw=await x.text();const j=JSON.parse(raw);
+  r.textContent=String(j.success)=='true'?'✓ شغالة. الخدمة استلمت الرسالة، شوف بريدك الحين.':/activat/i.test(j.message||'')?'باقي التفعيل. افتح بريدك، دوّر رسالة من FormSubmit (وشوف غير المرغوب)، واضغط Activate Form. بعدها ارجع هنا واضغط الزر مرة ثانية.':'ما انرسلت. صوّر هذي الشاشة وأرسلها لي.';raw=j.message||raw;
+ }catch(e){r.textContent='ما وصلت للخدمة. تأكد من النت وجرب مرة ثانية.';raw=raw||String(e)}
+ const s=document.createElement('small');s.textContent=raw.slice(0,300);r.append(s);b.disabled=false}
+</script></body></html>
