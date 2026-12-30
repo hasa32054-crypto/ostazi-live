@@ -98,7 +98,8 @@ async function live(text) {
   try {
     if (tts) { liveStop = () => tts.stop(); await tts.speak(text, { rate: .95 }); return; }
     const v = window.speechSynthesis?.getVoices().find(x => /^ar/i.test(x.lang));
-    if (v) await new Promise(f => { const u = new SpeechSynthesisUtterance(text); u.voice = v; u.lang = v.lang; u.rate = .95; u.onend = u.onerror = f; liveStop = () => { speechSynthesis.cancel(); f(); }; speechSynthesis.speak(u); });
+    const ev = window.speechSynthesis?.getVoices().filter(x => /^en/i.test(x.lang)).sort((a, b) => /US/.test(b.lang) - /US/.test(a.lang))[0]; let stopped = false; if (v && ev && /[A-Za-z]{2}/.test(text)) for (const p of text.split(/([A-Za-z][A-Za-z ,.!?'’-]*)/).filter(x => /[A-Za-z\u0621-\u064A]/.test(x))) { if (stopped) break; await new Promise(f => { const u = new SpeechSynthesisUtterance(p), w = /[A-Za-z]/.test(p) ? ev : v; u.voice = w; u.lang = w.lang; u.rate = w === ev ? .75 : .95; u.onend = u.onerror = f; liveStop = () => { stopped = true; speechSynthesis.cancel(); f(); }; speechSynthesis.speak(u); }); }
+    else if (v) await new Promise(f => { const u = new SpeechSynthesisUtterance(text); u.voice = v; u.lang = v.lang; u.rate = .95; u.onend = u.onerror = f; liveStop = () => { speechSynthesis.cancel(); f(); }; speechSynthesis.speak(u); });
     else await new Promise(f => { const t = setTimeout(f, readTime(text)); liveStop = () => { clearTimeout(t); f(); }; });
   } catch {} finally { talk(false); }
 }
@@ -352,7 +353,7 @@ const breather = guard(async (min, go, sub) => {
    بعدها يكتب اللي تعثر فيه، ويكمل الدروس اللي ما أخذها */
 const UPTO = { english: 'e9' };
 function sofar(s) {
-  const L = S[s].lessons, end = Math.max(L.findIndex(l => l.id == UPTO[s]), ...L.map((l, i) => P.done[l.id] ? i : -1)), was = P.upto?.[s] ?? -1, from = was < end ? was + 1 : Math.max(0, end - 7);
+  const L = S[s].lessons, end = Math.max(L.findIndex(l => l.id == UPTO[s]), ...L.map((l, i) => P.done[l.id] && l.id[0] != 'w' ? i : -1)), was = P.upto?.[s] ?? -1, from = was < end ? was + 1 : Math.max(0, end - 7);
   return { fresh: was < end, end, u: { now: true, key: s + '-now' + end, sub: s, t: 'لين ' + L[end].t, lessons: L.slice(from, end + 1), end } };
 }
 function seal(u) { (P.upto ||= {})[u.sub] = u.end; delete P.cu; for (const l of u.lessons) P.done[l.id] ||= 1; for (const x of S[u.sub].units) if (x.lessons.length && x.lessons.every(l => S[u.sub].lessons.indexOf(l) <= u.end)) P.exam[x.key] = 100; if (P.at && u.lessons.some(l => l.id == P.at.id)) delete P.at; }

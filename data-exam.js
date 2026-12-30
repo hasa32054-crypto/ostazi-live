@@ -435,6 +435,22 @@ w اكتب رسالة لصديقك عن هواياتك، قبل والآن // Hi
 + كلمة message تعني رسالة.
 - نقول: Yesterday, I open the door. @ I opened (أمس يعني ماضٍ)
 w اكتب ٤ جمل عن رسالة غريبة وصلتك // Yesterday, I got … @ وش وصلك؟ // Yesterday, I got a message. | وش مكتوب فيها؟ // It said: Open the door! | وش سويت؟ // I opened the door and found a gift. | وش شعورك؟ // I was happy.
+@w5
++ كلمة yesterday تعني أمس، ومعها فعل ماضٍ.
+- ماضي swim هو swimmed. @ ماضي swim هو swam
+w اكتب ٥ جمل عن رحلتك // Yesterday, I visited … @ وين رحت؟ // Yesterday, I visited the beach. | كيف الجو؟ // The weather was sunny. | وش سويت؟ // I swam in the sea. | وبعدين؟ // Then, I ate lunch. | وش شعورك؟ // I was happy.
+@w6
++ كلمة restaurant تعني مطعم.
+- نقول: We was happy. @ We were happy.
+w اكتب ٤ جمل عن عائلتك في المطعم // My family … @ وين راحت عائلتك؟ // My family went to a restaurant. | وش أكلتم؟ // We ate pizza. | كيف طعمه؟ // The pizza was delicious. | وش شعوركم؟ // We were happy.
+@w7
++ كلمة when هنا تعني لمّا.
+- ماضي see هو seed. @ ماضي see هو saw
+w اكتب ٤ جمل عن موقف غريب في إجازتك // I went to … @ وين رحت؟ // I went to the beach. | وش كنت تسوي؟ وش شفت؟ // I was resting when I saw a small plane. | وش سوى الرجل؟ // A man waved at the plane. | وش صار في النهاية؟ // The plane came back.
+@w8
++ آخر جملة في أي موضوع تقدر تكون عن شعورك.
+- إذا الموضوع عن رحلة، نكتب الأفعال في الحاضر. @ نكتبها في الماضي، لأن الرحلة صارت وخلصت.
+w اكتب ٤ جمل عن مدرستك // I like … @ وش تحب؟ // I like my school. | كيف شكلها؟ // It is big. | وش عندك فيها؟ // I have many friends. | وش شعورك؟ // I am happy.
 `
 };
 // محاكاة على شكل ورقة الأستاذ
@@ -571,4 +587,25 @@ window.WRITE = `
 وش مكتوب فيها؟ | It said:=مكتوب فيها | Open=افتح | the door!=الباب
 وش سويت؟ ووش لقيت؟ | I opened=أنا فتحت | the door=الباب | and=و | found=وجدت | a gift.=هدية
 وش كان شعورك؟ | I=أنا | was=كنت | happy.=سعيدًا
+@w5
+وين رحت أمس؟ | Yesterday,=أمس | I visited=أنا زرت | the beach.=الشاطئ
+كيف كان الجو؟ | The weather=الجو | was=كان | sunny.=مشمسًا
+وش سويت هناك؟ | I swam=أنا سبحت | in=في | the sea.=البحر
+وبعدين؟ | Then,=بعد ذلك | I ate=أنا أكلت | lunch.=الغداء
+وش كان شعورك؟ | I=أنا | was=كنت | happy.=سعيدًا
+@w6
+وين راحت عائلتك؟ | My family=عائلتي | went=ذهبت | to=إلى | a restaurant.=مطعم
+وش أكلتم؟ | We ate=نحن أكلنا | pizza.=البيتزا
+كيف كان طعمها؟ | The pizza=البيتزا | was=كانت | delicious.=لذيذة
+وش كان شعوركم؟ | We=نحن | were=كنا | happy.=سعداء
+@w7
+وين رحت؟ | I went=أنا ذهبت | to=إلى | the beach.=الشاطئ
+وش كنت تسوي؟ وفجأة وش شفت؟ | I was resting=كنت أرتاح | when=لمّا | I saw=رأيت | a small plane.=طائرة صغيرة
+وش سوى الرجل؟ | A man=رجل | waved=لوّح بيده | at=لـ | the plane.=الطائرة
+وش صار في النهاية؟ | The plane=الطائرة | came=جاءت | back.=رجوعًا
+@w8
+وش تحب؟ | I=أنا | like=أحب | my school.=مدرستي
+كيف شكلها؟ | It=هي | is=تكون | big.=كبيرة
+وش عندك فيها؟ | I have=أنا عندي | many=كثير من | friends.=أصدقاء
+وش شعورك فيها؟ | I=أنا | am=أكون | happy.=سعيد
 `;

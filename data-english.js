@@ -139,18 +139,6 @@ s q0,t0 | بنجهز شنطة لرحلة البر. حر، وما فيه موية
 s t1 | تدور لعبتك. تدور كلمة لعبة ولا كلمة وين؟ تدور اللعبة! @ أبحث عن الشيء المهم @@ في السؤال What animals live in the forest؟ كلمة what في كل مكان. والمهم: forest. @ What animals live in the [forest]? @@ امسك الاسم المهم، وروح دوره في النص. @ 🔑 الاسم المهم
 s q1 | نرتب الحيوانات في بيوتها. القرش وين يسبح؟ @ 🦈 @@ في البحر، يعني موية، water. وbased يعني مكانه الأساسي. @ water + based @@ water-based، يعني عايش في الموية. @ 🦈 water‑based
 s * | في الحديقة، بنت صغيرة شافت شي أخضر، له راس طويل. خافت وقالت: ديناصور! @ 😱 dinosaur? @@ قال أخوها: طالعي ظهره، عليه قوقعة، ويمشي ببطء. @ قوقعة + بطيء @@ سلحفاة! tortoise. القصة كلها عن هالغلطة. @ 🐢 tortoise
-# w1|الكتابة: حيوان وبيئته، ورحلة|١٨
-k lives,hot,visited
-b يجيك: اكتب عن حيوان وبيئته. أربع جمل تكفي. @ animal ← حيوان // environment ← بيئة // trip ← رحلة
-g الأولى: وين يعيش؟ The camel lives in the desert. @ The camel lives in the desert. // الجمل واحد ← live + s
-g الثانية: كيف المكان؟ The desert is hot and dry. @ The desert is hot and dry.
-g الثالثة: وش ياكل؟ It eats plants. @ It eats plants.
-g والرابعة: وش يقدر يسوي؟ It can walk on the sand. @ It can walk on the sand. // بعد can الفعل بدون s
-t جرّب. وين تعيش السمكة؟ @ The fish ___ in the sea. @ *lives | live @ واحدة ← lives @@ السمكة وحدة. نزيد s. @ The fish lives in the sea.
-m ورحلتك؟ أمس، يعني ماضي. Yesterday, I visited the beach. We played and ate lunch. I was happy. @ Yesterday, I visited the beach. // We played and ate lunch. // I was happy. // الماضي: visited ، played ، ate
-x الفخ: تنسى الحرف الكبير في البداية، والنقطة في النهاية. @ the camel lives ✗ // The camel lives. ✓
-q The camel ___ in the desert. @ live | *lives | living | are live @ الجمل واحد. @ The camel واحد ← lives @ الجمل واحد، ويعيش هناك دايم. وش الفعل؟
-s t0,q0,* | الفقرة مثل الليغو. ما تبنيها مرة وحدة. @ 🧱 جملة + جملة + جملة @@ قطعة: مين؟ وقطعة: وين؟ وقطعة: كيف؟ @ مَن؟ // أين؟ // كيف؟ @@ ركبتهم؟ صارت فقرة! @ جملة فوق جملة = فقرة ✓
 ## ٢|Lifestyles|٣٢
 # e3|إذا: Zero & First conditional|٢٤
 k if,will,دايم
@@ -213,15 +201,6 @@ q In the story, Fahad and Omar made ___ @ pizza | *pancakes | salad | cereal @ �
 q My brother is ___. He always helps me. @ help | helping | *helpful | helper @ ful يعني مليان. @ helpful متعاون @ أخوي يساعدني دايم. وش صفته؟
 s q1 | القصة عن أخوين صحوا بدري، وسووا مفاجأة لأهلهم في المطبخ. @ 👦👦 🍳 @@ خلطوا حليب، وطحين، وفواكه، وصبوها في الطاسة. طلعت دواير طرية. @ 🥛 + 🍓 ← 🥞 @@ اسم القصة Pancakes for Breakfast. الجواب في العنوان! @ 🥞 pancakes
 s * | كلمة teach، يعلم. اللي يعلم: teacher، شخص. حطينا er. @ teach → teacher 👨‍🏫 @@ وcare، انتباه. واللي منتبه مرة: careful. حطينا ful. @ care → careful @@ شخص يسوي الشي؟ er. وصف بعد is أو very؟ ful. @ شخص ← ‑er // صفة ← ‑ful
-# w2|الكتابة: تجربتك مع الأكل|٢٩
-k love,ate,delicious
-g نبدأ: وش أحب؟ I love pizza. @ I love pizza.
-g متى أكلت، ومع مين؟ Last week, I ate pizza with my family. @ Last week, I ate pizza with my family.
-g كيف طعمه؟ It was delicious. @ It was delicious.
-g وش شعوري؟ I was happy. @ I was happy.
-t الأسبوع اللي راح. ماضي! @ Last week, I ___ pizza. @ eat | *ate @ last week ← ماضٍ: eat ← ate ، go ← went @@ eat الحين. وate راح وخلص. @ eat ← ate
-q Last week, we ___ to a restaurant. @ go | *went | goes | going @ last week، يعني ماضي. @ go في الماضي ← went @ الأسبوع الماضي رحنا. وش ماضي go؟
-s t0,q0,* | أمك تسألك: وش أكلت؟ وكيف طعمه؟ @ 🍕 ؟ @@ تقول: بيتزا، ولذيذة. خلاص، عندك جملتين! @ ماذا أكلت؟ // كيف طعمه؟ @@ نزيد: مع مين؟ ووش شعوري؟ وتمت الفقرة. @ مع مَن؟ // ما شعوري؟ ✓
 ## ٣|Interests|٤٤
 # e5|المضارع التام: How long, for, since|٣٦
 k have,has,for,since
@@ -284,15 +263,6 @@ q What instrument does Victor play? // instrument = آلة موسيقية @ drum
 s t1 | تعلمت السباحة من عمر خمس سنين. من، يعني نقطة بداية. @ ● من عمر ٥ @@ I have swum since I was five. since، من. @ since I was five @@ since وبعدها متى بدا. وfor وبعدها كم المدة. @ since ← متى // for ← كم
 s q2 | آلة على الكتف، ولها قوس يمسحون فيه عليها. @ 🎻 @@ مو طبل، ولا عود. اسمها violin، كمان. @ violin = كمان @@ وفي القصة الكمان غنى، وصار فيكتور نجم. @ Victor → 🎻
 s * | عندك كلمتين: ألعب، ولعبة. الأولى حركة، والثانية شي. @ فعل ← حركة // اسم ← شيء @@ بالإنجليزي نزيد ion. discuss يناقش، discussion نقاش. act، action. @ discuss يناقش → discussion نقاش // act يتصرّف → action تصرّف @@ شفت قبل الفراغ a أو an أو great؟ نبي شي، يعني ion. واللي آخره e، نشيلها. @ قبل الفراغ a / an / great ← نحتاج اسمًا آخره ‑ion // آخره e؟ نحذفها
-# w3|الكتابة: رسالة لصديق عن هواياتك|٣٩
-k used to,now,like
-g نبدأ بالسلام. Hi Ali. @ Hi Ali,
-g قبل: I used to play video games. @ I used to play video games. // بعد used to الفعل بدون زيادة
-g والحين: Now, I like reading. @ Now, I like reading. // مع I ← like بدون s
-g ونختم بسؤال: What do you like? @ What do you like?
-t شي كنت تسويه، وراح. @ I ___ play with toys. @ *used to | now @ used to = كنت @@ used to يعني كنت. شي قديم. @ قبل ← used to
-q Now, I ___ reading books. @ *like | likes | liked | liking @ الحين، ومع I. @ I ← like بدون s @ أنا أحب الحين. وش الفعل مع I؟
-s t0,q0,* | قبل كنت تحب السيارات الصغيرة. والحين تحب الكورة. تغيرت! @ 🚗 ← ⚽ @@ قبل، نقول used to. والحين، نقول now. @ قبل: used to // الآن: now @@ هذي هي الرسالة كلها. @ سلام ← قبل ← الآن ← سؤال ✓
 ## ٤|Professions|٥٦
 # e7|الماضي المستمر والبسيط|٤٨
 k was,while,when,ing
@@ -355,6 +325,62 @@ q A message that tries to steal your information is ___ @ fishing | *phishing | 
 q fire + truck = @ firefighter | *fire truck | truck fire | airplane @ سيارة الإطفاء. @ fire truck سيارة إطفاء @ fire نار، وtruck شاحنة. ركّبهم مع بعض.
 s q1 | جاك واحد يصيد سمك. يحط طعم حلو، والسمكة تاكله وتنمسك! @ 🎣 🐟 @@ والحرامي يرسل لك رسالة: مبروك فزت، اضغط هنا! هذا الطعم، وأنت السمكة. @ 📱 «اضغط هنا!» ⚠️ @@ اسمها phishing، مثل fishing صيد، بس تنكتب ph. لا تضغط، وعلّم أهلك. @ phishing 🚫
 s * | تركيب ليغو. كلمتين صغار تعرفهم، تلزقهم، تطلع كلمة جديدة. @ 🧱 + 🧱 @@ bed سرير، room غرفة: bedroom، غرفة نوم. foot قدم، ball كورة: football. @ bed + room // foot + ball @@ قل الكلمتين بالعربي، وشوف وش يطلع معنى مفهوم. @ معنى ١ + معنى ٢ = الكلمة
+## ٥|التعبير: Writing|١٨
+# w1|الكتابة: حيوان وبيئته، ورحلة|١٨
+k lives,hot,visited
+b يجيك: اكتب عن حيوان وبيئته. أربع جمل تكفي. @ animal ← حيوان // environment ← بيئة // trip ← رحلة
+g الأولى: وين يعيش؟ The camel lives in the desert. @ The camel lives in the desert. // الجمل واحد ← live + s
+g الثانية: كيف المكان؟ The desert is hot and dry. @ The desert is hot and dry.
+g الثالثة: وش ياكل؟ It eats plants. @ It eats plants.
+g والرابعة: وش يقدر يسوي؟ It can walk on the sand. @ It can walk on the sand. // بعد can الفعل بدون s
+t جرّب. وين تعيش السمكة؟ @ The fish ___ in the sea. @ *lives | live @ واحدة ← lives @@ السمكة وحدة. نزيد s. @ The fish lives in the sea.
+m ورحلتك؟ أمس، يعني ماضي. Yesterday, I visited the beach. We played and ate lunch. I was happy. @ Yesterday, I visited the beach. // We played and ate lunch. // I was happy. // الماضي: visited ، played ، ate
+x الفخ: تنسى الحرف الكبير في البداية، والنقطة في النهاية. @ the camel lives ✗ // The camel lives. ✓
+q The camel ___ in the desert. @ live | *lives | living | are live @ الجمل واحد. @ The camel واحد ← lives @ الجمل واحد، ويعيش هناك دايم. وش الفعل؟
+s t0,q0,* | الفقرة مثل الليغو. ما تبنيها مرة وحدة. @ 🧱 جملة + جملة + جملة @@ قطعة: مين؟ وقطعة: وين؟ وقطعة: كيف؟ @ مَن؟ // أين؟ // كيف؟ @@ ركبتهم؟ صارت فقرة! @ جملة فوق جملة = فقرة ✓
+# w5|الكتابة: رحلتي إلى البحر|١٨
+k visited,swam,happy
+b يجيك: اكتب عن رحلتك. الرحلة صارت وخلصت، يعني كلها ماضي. @ travel journal ← يوميات رحلة // trip ← رحلة // yesterday ← أمس
+g الأولى: وين رحت؟ ومع مين؟ Yesterday, I visited the beach. @ Yesterday, I visited the beach. // visit ← visited
+g الثانية: كيف كان الجو؟ The weather was sunny. @ The weather was sunny. // is ← was
+g الثالثة: وش سويت هناك؟ I swam in the sea. @ I swam in the sea. // swim ← swam
+g الرابعة: وبعدين وش سويت؟ Then, I ate lunch. @ Then, I ate lunch. // eat ← ate
+g والأخيرة: وش شعورك؟ I was happy. @ I was happy.
+t جرّب. الرحلة كانت أمس. وش الفعل؟ @ Yesterday, I ___ the beach. @ *visited | visit @ yesterday ← ماضٍ: visited @@ أمس يعني خلص. والفعل اللي خلص نزيد له إي دي. @ visit + ed = visited
+x الفخ: فيه أفعال ما تاخذ إي دي، تتغير كلها. احفظ هالثلاثة. @ go ← went // eat ← ate // swim ← swam
+q Yesterday, I ___ in the sea. @ swim | *swam | swims | swimming @ أمس، يعني ماضي. وسويم تتغير كلها. @ swim في الماضي ← swam @ أمس سبحت في البحر. وش ماضي سويم؟
+q The weather ___ sunny. @ are | *was | were | am @ الجو واحد، وكان أمس. @ الجو واحد وماضٍ ← was @ الجو كان مشمس. وش نقول؟
+s t0,q0,q1,* | رحت البحر مع أهلك، ورجعت. وصاحبك يسألك: وين رحت؟ @ 🏖️ ؟ @@ تقول له بالترتيب: رحت البحر، والجو حلو، وسبحت، وتغديت. @ 🏖️ ← ☀️ ← 🏊 ← 🍔 @@ هذي هي الفقرة! كل كلمة قلتها له، اكتبها جملة. @ وين؟ ← الجو؟ ← وش سويت؟ ← شعورك؟ ✓
+# w2|الكتابة: تجربتك مع الأكل|٢٩
+k love,ate,delicious
+g نبدأ: وش أحب؟ I love pizza. @ I love pizza.
+g متى أكلت، ومع مين؟ Last week, I ate pizza with my family. @ Last week, I ate pizza with my family.
+g كيف طعمه؟ It was delicious. @ It was delicious.
+g وش شعوري؟ I was happy. @ I was happy.
+t الأسبوع اللي راح. ماضي! @ Last week, I ___ pizza. @ eat | *ate @ last week ← ماضٍ: eat ← ate ، go ← went @@ eat الحين. وate راح وخلص. @ eat ← ate
+q Last week, we ___ to a restaurant. @ go | *went | goes | going @ last week، يعني ماضي. @ go في الماضي ← went @ الأسبوع الماضي رحنا. وش ماضي go؟
+s t0,q0,* | أمك تسألك: وش أكلت؟ وكيف طعمه؟ @ 🍕 ؟ @@ تقول: بيتزا، ولذيذة. خلاص، عندك جملتين! @ ماذا أكلت؟ // كيف طعمه؟ @@ نزيد: مع مين؟ ووش شعوري؟ وتمت الفقرة. @ مع مَن؟ // ما شعوري؟ ✓
+# w6|الكتابة: عائلتي في المطعم|٢٩
+k went,delicious,happy
+b يجيك: اكتب عن تجربتك مع الأكل. وتقدر تكتب عن عائلتك في المطعم. @ family ← عائلة // restaurant ← مطعم // food ← أكل
+g الأولى: وين راحت عائلتك؟ ومتى؟ My family went to a restaurant. @ My family went to a restaurant. // go ← went
+g الثانية: وش أكلوا؟ We ate pizza. @ We ate pizza. // eat ← ate
+g الثالثة: كيف كان طعمه؟ The pizza was delicious. @ The pizza was delicious.
+g والأخيرة: وش شعوركم؟ We were happy. @ We were happy. // I was ، We were
+t جرّب. حنا مجموعة، وكنا مبسوطين. @ We ___ happy. @ *were | was @ We ← were // I ← was @@ واحد نقول واز. وكثير نقول وير. وحنا كثير. @ I was // We were
+x الفخ: تكتب الفعل حاضر، والرحلة صارت الأسبوع الماضي. @ Last week, we go ✗ // Last week, we went ✓
+q My family ___ to a restaurant. @ go | *went | goes | going @ راحوا وخلصوا، يعني ماضي. @ go في الماضي ← went @ عائلتي راحت المطعم. وش ماضي قو؟
+q We ___ happy. @ was | *were | am | is @ حنا مجموعة، وكان. @ We ← were @ حنا كنا مبسوطين. واز ولا وير؟
+s t0,q0,q1,* | رحتوا المطعم، والكل جوعان! @ 👨‍👩‍👦 ← 🍽️ @@ طلبتوا بيتزا، وطعمها لذيذ، والكل مبسوط. @ 🍕 ← 😋 ← 😊 @@ أربع جمل: وين رحنا؟ وش أكلنا؟ كيف طعمه؟ وش شعورنا؟ @ وين؟ ← أكل؟ ← طعم؟ ← شعور؟ ✓
+# w3|الكتابة: رسالة لصديق عن هواياتك|٣٩
+k used to,now,like
+g نبدأ بالسلام. Hi Ali. @ Hi Ali,
+g قبل: I used to play video games. @ I used to play video games. // بعد used to الفعل بدون زيادة
+g والحين: Now, I like reading. @ Now, I like reading. // مع I ← like بدون s
+g ونختم بسؤال: What do you like? @ What do you like?
+t شي كنت تسويه، وراح. @ I ___ play with toys. @ *used to | now @ used to = كنت @@ used to يعني كنت. شي قديم. @ قبل ← used to
+q Now, I ___ reading books. @ *like | likes | liked | liking @ الحين، ومع I. @ I ← like بدون s @ أنا أحب الحين. وش الفعل مع I؟
+s t0,q0,* | قبل كنت تحب السيارات الصغيرة. والحين تحب الكورة. تغيرت! @ 🚗 ← ⚽ @@ قبل، نقول used to. والحين، نقول now. @ قبل: used to // الآن: now @@ هذي هي الرسالة كلها. @ سلام ← قبل ← الآن ← سؤال ✓
 # w4|الكتابة: رسالة غريبة وصلتك|٥٣
 k message,opened,found
 g أمس وصلتني رسالة. Yesterday, I got a message. @ Yesterday, I got a message. // get ← got
@@ -364,4 +390,29 @@ g وش شعوري؟ I was happy. @ I was happy.
 t أمس فتحت الباب. @ Yesterday, I ___ the door. @ *opened | open @ yesterday ← ماضٍ + ed @@ أمس يعني ماضي. نزيد ed. @ open ← opened
 q Yesterday, I ___ a message. @ get | *got | gets | getting @ أمس، يعني ماضي. @ get في الماضي ← got @ وصلتني أمس. وش ماضي get؟
 s t0,q0,* | وصلتك رسالة غريبة: افتح الباب! تفتح، وتلقى هدية. @ 📱 ← 🚪 ← 🎁 @@ نحكيها مثل سالفة: وش صار أول؟ وبعدين؟ وفي الآخر؟ @ أولًا ← ثم ← أخيرًا @@ وكلها ماضي، لأنها صارت وخلصت. @ الأفعال كلها ماضية ✓
+# w7|الكتابة: إجازة وموقف غريب|٥٣
+k went,saw,when
+b يجيك: اكتب موقف غريب صار لك. نحكيه مثل السالفة: كنت أسوي شي، وفجأة صار شي! @ vacation ← إجازة // plane ← طائرة // man ← رجل
+g الأولى: وين كنت؟ I went to the beach. @ I went to the beach. // go ← went
+g الثانية: وش كنت تسوي؟ وفجأة وش شفت؟ I was resting when I saw a small plane. @ I was resting when I saw a small plane. // when ← لمّا
+g الثالثة: وش سوى الرجال؟ A man waved at the plane. @ A man waved at the plane. // wave ← waved
+g والأخيرة: وش صار في النهاية؟ The plane came back. @ The plane came back. // come ← came
+t جرّب. كنت مرتاح، ولمّا شفت الطيارة. وش كلمة لمّا؟ @ I was resting ___ I saw a plane. @ *when | who @ when ← لمّا @@ وِن تربط شيئين صاروا مع بعض: كنت أسوي كذا، لمّا صار كذا. @ كنت … when … صار
+x الفخ: الشي الطويل ياخذ واز مع آي إن جي. والمفاجأة ماضي عادي. @ طويل ← was resting // مفاجأة ← saw
+q I was resting when I ___ a plane. @ see | *saw | sees | seeing @ المفاجأة صارت وخلصت. ماضي. @ see في الماضي ← saw @ كنت مرتاح ولمّا شفت طيارة. وش ماضي سي؟
+q The plane ___ back. @ come | *came | comes | coming @ رجعت وخلصت. ماضي. @ come في الماضي ← came @ الطيارة رجعت. وش ماضي كَم؟
+s t0,q0,q1,* | أنت على البحر، منسدح ومرتاح. @ 🏖️ 😎 @@ فجأة! طيارة صغيرة تطير قريب منك، ورجال يأشر لها. @ ✈️ 👋 @@ كذا أي سالفة: وين كنت؟ وش كنت تسوي؟ وفجأة وش صار؟ وفي النهاية؟ @ وين؟ ← كنت؟ ← فجأة! ← النهاية ✓
+# w8|وصفة الكتابة: أي موضوع يجيك|٥٣
+k I like,yesterday,happy
+b أي موضوع يجيك، له نوعين بس: تكتب عن شي، أو تكتب عن شي صار. @ عن شيء ← حاضر // عن شيء صار ← ماضٍ
+g النوع الأول: عن شي تحبه، مثل حيوان أو مدرسة. نبدأ كذا. I like my school. It is big. @ I like my school. // It is big.
+g ونكمل: وش فيه؟ وش شعورك؟ I have many friends. I am happy. @ I have many friends. // I am happy.
+g النوع الثاني: شي صار، مثل رحلة أو رسالة أو مطعم. نبدأ كذا. Yesterday, I went to the park. I played football. @ Yesterday, I went to the park. // I played football.
+g ونختمه بالشعور. احفظها، تنفع لأي موضوع. It was fun. I was happy. @ It was fun. // I was happy.
+t جرّب. الموضوع: رحلتك. من أي نوع؟ @ رحلتي ← ؟ @ *صار وخلص، ماضٍ | شيء أحبه، حاضر @ الرحلة صارت ← ماضٍ @@ اسأل نفسك: هو شي موجود الحين، ولا شي صار وخلص؟ الرحلة صارت وخلصت. @ رحلة ← Yesterday
+r أربع أشياء قبل ما تسلّم ورقتك. @ ١) حرف كبير في البداية // ٢) نقطة في النهاية // ٣) أربع جمل أو أكثر // ٤) آخر جملة ← شعورك
+x الفخ: تترك الورقة فاضية! لا تتركها أبد. اكتب الجمل اللي حافظها، وكل جملة لها درجة. @ ورقة فاضية ✗ // أربع جمل سهلة ✓
+q موضوعك: اكتب عن رحلتك. وش أول جملة؟ @ I like my school. | *Yesterday, I went to the park. | Hi Ali, | It is big. @ الرحلة صارت وخلصت. دوّر كلمة أمس. @ رحلة ← ماضٍ ← Yesterday, I went @ الموضوع عن رحلتك. وش أحسن بداية؟
+q أي جملة مكتوبة صح؟ @ i like my school | I like my school | *I like my school. | i like my school. @ حرف كبير في البداية، ونقطة في النهاية. @ حرف كبير + نقطة ✓ @ وحدة منها بس فيها حرف كبير ونقطة. أي وحدة؟
+s t0,q0,q1,* | الموضوع مثل السندويتش. ما يصير بدون خبز فوق وخبز تحت. @ 🥪 @@ الخبزة الأولى: جملة البداية. والحشوة: جملتين. والخبزة الأخيرة: شعورك. @ 🍞 بداية // 🥩 جملتان // 🍞 شعورك @@ أي موضوع يجيك، سوّ له سندويتش! @ بداية + جملتان + شعور ✓
 `;
