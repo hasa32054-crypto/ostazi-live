@@ -356,18 +356,26 @@ const UPTO = { english: 'e9' };
 function sofar(s) {
   const L = S[s].lessons, end = Math.max(L.findIndex(l => l.id == UPTO[s]), ...L.map((l, i) => P.done[l.id] && l.id[0] != 'w' ? i : -1)), was = P.upto?.[s] ?? -1; if (end < 1) return null; const from = was < end ? was + 1 : Math.max(0, end - 7); return pack(s, from, end, was < end);
 }
-// كل وحدتين يخلصهم ويختبرهم: «ثبّتها» تجي لحالها، وبعدها يكمل
-function pairDue(s) {
-  if (!FULL.has(s) || S[s].units.length < 2 || (UPTO[s] && P.upto?.[s] == null)) return null; const L = S[s].lessons, was = P.upto?.[s] ?? -1, D = S[s].units.map(u => ({ u, end: L.indexOf(u.lessons.at(-1)) })).filter(x => x.end > was && x.u.lessons.every(l => P.done[l.id]) && (P.exam[x.u.key] || 0) >= 100);
-  return D.length > 1 ? pack(s, was + 1, Math.max(...D.slice(0, 2).map(x => x.end)), true).u : null;
+// كل ١٠ دروس تقريبًا: «ثبّتها» تجي لحالها، وبعدها يكمل. وآخر المادة تثبيت، ثم اختبار شامل، ثم المحاكاة
+const STOPS = { english: ['e9', 'e12', 'w8'] };
+function stops(s) {
+  const L = S[s].lessons, n = L.length; if (STOPS[s]) return STOPS[s].map((id, i, a) => i == a.length - 1 ? n - 1 : L.findIndex(l => l.id == id));
+  const o = []; for (let i = 9; i < n - 5; i += 10) o.push(i); return [...o, n - 1];
 }
+function pairDue(s) {
+  if (!FULL.has(s) || S[s].units.length < 2 || (UPTO[s] && P.upto?.[s] == null)) return null; const L = S[s].lessons, was = P.upto?.[s] ?? -1, end = stops(s).find(e => e > was && (e - was > 3 || e == L.length - 1));
+  return end != null && L.slice(0, end + 1).every(l => P.done[l.id]) ? pack(s, was + 1, end, true).u : null;
+}
+// الاختبار الشامل: ٢٠ سؤال من البنك، من كل دروس المادة. يقيس فهمه قبل المحاكاة
+const whole = s => FULL.has(s) && (P.exam[s + '-all'] || 0) < 100 && S[s].lessons.every(l => P.done[l.id]) ? { all: true, key: s + '-all', sub: s, t: 'المادة كاملة', lessons: S[s].lessons } : null;
+const last = s => { const w = whole(s); return w ? { t: 'اختبار المادة كاملة', go: () => unitTest(w) } : { t: 'ادخل محاكاة الاختبار', go: () => mock(s) }; };
 function pack(s, from, end, fresh) {
   const L = S[s].lessons;
   return { fresh, end, u: { now: true, key: s + '-now' + end, sub: s, t: 'لين ' + L[end].t, lessons: L.slice(from, end + 1), end } };
 }
 function seal(u) { (P.upto ||= {})[u.sub] = u.end; delete P.cu; for (const l of u.lessons) P.done[l.id] ||= 1; const C = S[u.sub].units.filter(x => x.lessons.length && x.lessons.every(l => S[u.sub].lessons.indexOf(l) <= u.end)); for (const x of C.slice(0, -1)) P.exam[x.key] = 100; /* آخر وحدة ياخذ اختبارها لحالها بعد «ثبّتها» */ if (P.at && u.lessons.some(l => l.id == P.at.id)) delete P.at; }
 const catchUp = guard(async (s, pd) => {
-  const f = pd ? { u: pd } : sofar(s); if (!f) return home(); const { u } = f, L = u.lessons, many = L.length > 9; if (P.kick?.k == u.key) return unitTest(u); const r = enter('ثبّت اللي أخذته', s), at = P.cu?.k == u.key ? P.cu.j : 0; lock(true); now = { l: L[0], i: 0 }; moved = Date.now();
+  const f = pd ? { u: pd } : sofar(s); if (!f) return home(); const { u } = f, L = u.lessons, many = L.length > 12; if (P.kick?.k == u.key) return unitTest(u); const r = enter('ثبّت اللي أخذته', s), at = P.cu?.k == u.key ? P.cu.j : 0; lock(true); now = { l: L[0], i: 0 }; moved = Date.now();
   chat('📌', 'نثبّت اللي أخذته', `${ar(L.length)} دروس: أهم شي في كل درس، ثم اختبار ١٠ من ١٠`); await g('g_catch_0', r); await press1('يلا نثبّتها!', r);
   /* مبنية على أقوى أساليب التثبيت في أبحاث التعلم: يسترجع من راسه بدل ما يعيد القراءة، ويرجع للدرس بعد فاصل، ويخلط الدروس، ومثال من حياته قبل القاعدة.
      كل درس: سالفة من حياته ← القاعدة ← الأستاذ يحل قدامه ← يحل هو ← وسؤال من درس فات عشان ما ينساه */
@@ -396,7 +404,7 @@ async function askBreak(nx, sub, r) {
 /* ---------- اختبار الوحدة ----------
    إذا خلص دروس الوحدة لازم يختبرها قبل اللي بعدها. اللي ما ضبطه ينشرح بطريقة أسهل كل مرة، ويرجع يختبره، لين تكتمل الدرجة */
 const owed = s => S[s].units.length < 2 ? null : S[s].units.find(u => u.lessons.every(l => P.done[l.id]) && (P.exam[u.key] || 0) < 100 && u.lessons.some(l => l.qs.length));
-const onward = l => { const ow = owed(l.sub), pd = !ow && pairDue(l.sub), nx = ow || pd ? null : nextOf(l.sub) || null; return ow ? { t: 'اختبار ' + ow.t, go: () => unitTest(ow) } : pd ? { t: 'ثبّتها', go: () => catchUp(l.sub, pd) } : nx ? { t: 'الحصة الجاية', nx, go: () => lesson(nx) } : { t: 'ادخل محاكاة الاختبار', go: () => mock(l.sub) }; };
+const onward = l => { const ow = owed(l.sub), pd = !ow && pairDue(l.sub), nx = ow || pd ? null : nextOf(l.sub) || null; return ow ? { t: 'اختبار ' + ow.t, go: () => unitTest(ow) } : pd ? { t: 'ثبّتها', go: () => catchUp(l.sub, pd) } : nx ? { t: 'الحصة الجاية', nx, go: () => lesson(nx) } : last(l.sub); };
 async function explain(x, k, r) { // كل مرة أسلوب: مثال من حياته، ثم القاعدة والحل بصوت عالي، ثم الأسهل ومعه الجواب
   const l = x.l, i = x.q ? 'q' + x.i : '*', ez = l.beats.filter(b => b.easy), rule = l.beats.findIndex(b => b.k == 'r'); now = { l, i: 0 };
   if (k % 3 == 0) await fromLife(l, i, r);
@@ -441,11 +449,12 @@ const unitTestOld = guard(async u => {
 function spread(ls, n, get) { const B = shuffle(ls).map(l => shuffle(get(l))).filter(a => a.length), o = []; while (o.length < n && B.some(a => a.length)) for (const a of B) if (a.length && o.length < n) o.push(a.pop()); return o; }
 const unitTest = guard(async u => {
   if (!FULL.has(u.sub)) return unitTestOld(u);
-  const r = enter('اختبار: ' + u.t, u.sub), ref = x => x.l.id + (x.opts ? 'q' + x.l.qs.indexOf(x) : 'f' + x.l.tf.indexOf(x)), all = u.lessons.flatMap(l => [...l.qs, ...(l.tf || [])]), K = P.kick?.k == u.key ? P.kick : null, old = K ? K.a.map(c => all.find(x => ref(x) == c)) : [];
-  const keep = old.length && old.every(Boolean), Q = spread(u.lessons, u.now ? 8 : 7, l => l.qs), T = spread(u.lessons, 3, l => l.tf || []).slice(0, 10 - Q.length), A = keep ? old : shuffle([...Q, ...T]), N = A.length, R = keep ? K.r : A.map(() => null), tries = new Map(); lock(true); now = { l: u.lessons[0], i: 0, raw: true };
+  const r = enter('اختبار: ' + u.t, u.sub), BK = u.all ? (await theBank(u.sub))?.m : null, RD = BK ? part(BK, 'q').filter(x => x.q.split(' // ').length > 2) : [], ref = x => BK ? x.key : x.l.id + (x.opts ? 'q' + x.l.qs.indexOf(x) : 'f' + x.l.tf.indexOf(x)), all = BK ? [...part(BK, 'q'), ...part(BK, 'tf')] : u.lessons.flatMap(l => [...l.qs, ...(l.tf || [])]), K = P.kick?.k == u.key ? P.kick : null, old = K ? K.a.map(c => all.find(x => ref(x) == c)) : [];
+  const keep = old.length && old.every(Boolean), Q = BK ? [...rot(u.sub, RD, 1), ...rot(u.sub, part(BK, 'q').filter(x => !RD.includes(x)), RD.length ? 14 : 15)] : spread(u.lessons, u.all ? 15 : u.now ? 8 : 7, l => l.qs), T = BK ? rot(u.sub, part(BK, 'tf'), 5) : spread(u.lessons, u.all ? 5 : 3, l => l.tf || []).slice(0, (u.all ? 20 : 10) - Q.length), A = keep ? old : shuffle([...Q, ...T]), N = A.length, R = keep ? K.r : A.map(() => null), tries = new Map(); lock(true); now = { l: u.lessons[0], i: 0, raw: true };
   const store = () => { P.kick = { k: u.key, a: A.map(ref), r: R }; P.exam[u.key] = Math.max(P.exam[u.key] || 0, Math.min(99, Math.round(R.filter(v => v === 1).length / N * 100))); save(); bar(R.filter(v => v === 1).length / N); };
   add(`<div class="move"><strong>ركلات ترجيح! ⚽</strong><span>${esc(u.t)}</span><span class="s" style="font-size:.7em">${keep ? 'نكمل من وين وقفنا' : ar(N) + ' ركلات. كل جواب صح قول، وسجّلها كلها تفوز بالكأس 🏆'}</span></div>`); chime('done'); await react('abu', r); await react('focus', r); await g('g_slow_0', r); await press1('أنا جاهز أسدد!', r);
-  if (!keep && !u.now) {
+  if (BK && !keep) { used(u.sub, A); store(); }
+  if (!keep && !u.now && !u.all) {
     wipe(); chat('📄', 'طلّع أوراقك واقراها', 'اللي كتبته هو اللي بيجيك في الاختبار'); await g('g_paper_0', r); await sleep(5000, r); await press1('قريتها، جاهز!', r);
     wipe(); chat('🔥', 'تسخين قبل التسديد', 'أسئلة خفيفة وأنا معك'); await sleep(900, r); for (const x of shuffle(u.lessons.filter(l => l.qs.length)).slice(0, P.exam[u.key] > 0 && P.exam[u.key] < 70 ? 5 : 3).map(l => shuffle(l.qs)[0])) await light(x, r);
   }
@@ -461,8 +470,13 @@ const unitTest = guard(async u => {
     for (const i of two) if (!await shoot(i)) miss.push(i);
   }
   delete P.kick; if (u.now) seal(u); else P.exam[u.key] = 100; P.sit = (P.sit || 0) + 6e5; P.sitAt = Date.now(); save(); lock(false); $('#pause').hidden = true; wipe(); now = null; const d = add(`<div class="end"><div class="stamp cup">🏆</div><div class="g">الكأس لك يا بو صافي!</div><div>${ar(N)} من ${ar(N)}</div><div class="s" style="font-size:.66em">${esc(u.t)} · كؤوسك ${ar(Math.max(1, Object.entries(P.exam).filter(([k, v]) => /-u/.test(k) && v == 100).length))}</div></div>`); yay(d.querySelector('.cup')); setTimeout(() => d.isConnected && yay(d.querySelector('.cup')), 600); chime('done'); ctx = { l: u.lessons[0], i: 0 };
-  const nx = onward(u.lessons[0]); mood('proud', 6000); await g('g_cup_0', r); await sleep(900, r); await lastPage(u, hard.map(i => A[i]), r); await prize(r); await askBreak(nx, u.sub, r);
+  const nx = onward(u.lessons[0]); mood('proud', 6000); await g('g_cup_0', r); await sleep(900, r); if (u.all) await grasp(u, A, new Set(hard), r); await lastPage(u, hard.map(i => A[i]), r); await prize(r); await askBreak(nx, u.sub, r);
 });
+// بعد الاختبار الشامل: كل وحدة وكم ضبط منها من أول مرة. الناقص يراجعه بكرة
+async function grasp(u, A, bad, r) {
+  const M = S[u.sub].units.map(x => { const I = A.flatMap((q, i) => x.lessons.includes(q.l) ? [i] : []); return { t: x.t, n: I.length, ok: I.filter(i => !bad.has(i)).length }; }).filter(x => x.n);
+  (P.grasp ||= {})[u.sub] = M; save(); wipe(); now = null; add(`<span class="tag g">فهمك للمادة</span><div class="res grasp">${M.map(x => `<div><span>${esc(x.t)}</span><b>${x.ok == x.n ? 'ممتاز ⭐' : x.ok / x.n >= .6 ? 'كويس 👍' : 'نراجعها بكرة 📌'}</b></div>`).join('')}</div>`); await sleep(1500, r); await press1('يلا نكمل', r);
+}
 // ما يتسرع: الخيارات تنفتح بعد ما ياخذ وقت يقرا السؤال
 function hold(box, q) { const n = Math.min(7000, 2200 + q.length * 45), t = document.createElement('div'); t.className = 'slow'; t.textContent = '👀 اقرأ السؤال كامل أول'; box.classList.add('wait'); box.before(t); setTimeout(() => { box.classList.remove('wait'); t.classList.add('go'); }, n); }
 async function quiet(x, r, top = '') { // سؤال اختبار بدون تلميح ولا رد
@@ -585,7 +599,7 @@ async function before(l, i, r) {
   now = { l, i };
 }
 const DARE = ['أتحداك تحلها! 🔥', 'هذي للأبطال بس 💪', 'أتحداك! ورّني قوتك 🔥', 'صعبة، وأنت أصعب منها 😎']; let dare = 0;
-const showQ = (x, box) => { add(`${box ? `<span class="tag e dare">${DARE[dare++ % DARE.length]}</span>` : ''}${lines(x.q)}${pic(x)}<div id="opts"></div>`); const b = $('#opts'); if (x.opts.every(o => o.length < 15)) b.className = 'tiny'; buttons(b, x.opts); return b; };
+const showQ = (x, box) => { add(`${box ? `<span class="tag e dare">${DARE[dare++ % DARE.length]}</span>` : ''}${lines(x.q)}${pic(x)}<div id="opts"></div>`); const b = $('#opts'); if (x.opts.every(o => o.length < 15)) b.className = 'tiny'; if (x.key && x.q.split(' // ').length > 2) [...b.parentNode.querySelectorAll('.ln')].at(-1)?.classList.add('rdq'); buttons(b, x.opts); return b; };
 /* أسئلة التدريب بنفس السلّم: تلميح، ثم مثال من حياته ويعيد الحل، ثم الحل مشروح ويرجع السؤال لين يتقنه.
    في الاختبار (hints = false) ما فيه مساعدة */
 async function quiz(qs, r, { hints, from = 0, n = qs.length }) {
@@ -940,7 +954,7 @@ const gym = guard(async s => {
 const mock = guard(async s => {
   const L = S[s].lessons, r = enter('محاكاة ' + SUB[s], s), pick = (a, n) => rot(s, a, n); P.sub = s; now = { l: L[0], i: 0, raw: true }; lock(true);
   const pp = S[s].paper, M = pp ? { mc: 15, tf: 8, pt: 3, min: 150 } : { mc: 16, tf: 10, pt: 7, min: 60 }, K = (await theBank(s))?.m, mine = pp && !K ? pick(pp.mc, 9) : [], tf0 = L.flatMap(l => l.tf || []), es = L.flatMap(l => l.es || []);
-  alive(r); const qs = K ? pick(part(K, 'q'), M.mc) : shuffle([...mine, ...pick(L.flatMap(l => l.qs).filter(q => !mine.some(x => x.l == q.l)), M.mc - mine.length)]), tf = K ? pick(part(K, 'tf'), M.tf) : pp ? shuffle([...pick(pp.tf, 6), ...pick(tf0, 2)]) : pick(tf0, 10), w = pp ? [...pick(K ? part(K, '=') : pp.fill, 8), ...pick(pp.es, 3)] : S[s].more.length ? [...pick(es, 1), ...pick(S[s].more, 1)] : pick(es, 2);
+  alive(r); const RD = K ? part(K, 'q').filter(x => x.q.split(' // ').length > 2) : [], qs = K ? [...pick(RD, 2), ...pick(part(K, 'q').filter(x => !RD.includes(x)), M.mc - Math.min(2, RD.length))] : shuffle([...mine, ...pick(L.flatMap(l => l.qs).filter(q => !mine.some(x => x.l == q.l)), M.mc - mine.length)]), tf = K ? pick(part(K, 'tf'), M.tf) : pp ? shuffle([...pick(pp.tf, 6), ...pick(tf0, 2)]) : pick(tf0, 10), w = pp ? [...pick(K ? part(K, '=') : pp.fill, 8), ...pick(pp.es, 3)] : S[s].more.length ? [...pick(es, 1), ...pick(S[s].more, 1)] : pick(es, 2);
   used(s, [...qs, ...tf, ...w]); add(`<div>${lines(pp ? 'محاكاة الاختبار: ٤٠ درجة // ١٥ اختياري + ٨ صح وخطأ + ٨ أكمل الفراغ + ٣ مسائل // جهّز ورقة وقلم' : 'محاكاة الاختبار: ٤٠ درجة // ١٦ اختياري + ١٠ صح وخطأ + ٢ مقالي // جهّز ورقة وقلم')}</div>`); await g('g_mock', r); await press1('ابدأ الاختبار', r); busyMic(true);
   let left = M.min * 60; const clock = setInterval(() => { if (r !== run) return clearInterval(clock); if (!paused && left > 0) left--; $('#title').textContent = `محاكاة ${SUB[s]} · ${ar(String(Math.floor(left / 60)).padStart(2, '0'))}:${ar(String(left % 60).padStart(2, '0'))}`; }, 1000);
   const N = qs.length + tf.length + w.length, res = await quiz(qs, r, { hints: false, n: N }); let A = res.first, B = 0, C = 0, D = 0; const bad = [], miss = [];
@@ -1075,9 +1089,9 @@ function home() {
   run++; asking++; hush(); $('#ask').disabled = false; $('#class').hidden = true; $('#home').hidden = false; const s = P.sub, L = S[s].lessons, d = L.filter(l => P.done[l.id]).length, at = P.at && BY[P.at.id]?.sub == s && P.at.i > 1 ? BY[P.at.id] : null, ow = owed(s), pd = !ow && pairDue(s), nx = at || (ow || pd ? null : nextOf(s)), any = Object.keys(P.done).length; document.body.dataset.sub = s;
   const tot = Object.values(S).reduce((a, x) => a + x.lessons.length, 0), f = Object.values(S).flatMap(x => x.lessons).filter(l => P.done[l.id]).length / tot; $('#home').style.setProperty('--sun', Math.sqrt(f).toFixed(3));
   $('#hi').textContent = at ? 'نكمل من وين وقفنا' : ow ? 'خلصت الدروس! باقي اختبارها' : nx ? (any ? 'رجع البطل! حصتك الجاية' : 'يا هلا يا بطل! أول حصة') : 'خلصت كل حصص المادة!'; $('#next').textContent = nx ? nx.t : ow ? 'اختبار ' + ow.t : 'جاهز لمحاكاة الاختبار؟'; $('#go').innerHTML = ICON.play + `<span>${at ? 'كمّل الحصة' : nx ? 'ابدأ الحصة' : ow ? 'ابدأ الاختبار' : 'ابدأ المحاكاة'}</span>`;
-  const final = () => mock(s);
+  const wh = !nx && !ow && !pd && whole(s), final = () => last(s).go(); if (wh) { $('#hi').textContent = 'خلصت كل الدروس! باقي خطوتين'; $('#next').textContent = 'اختبار المادة كاملة، ثم المحاكاة'; $('#go').innerHTML = ICON.play + `<span>${P.kick?.k == wh.key ? 'كمّل الاختبار' : 'ابدأ الاختبار الشامل'}</span>`; }
   const cu = FULL.has(s) && sofar(s), first = cu && UPTO[s] && P.upto?.[s] == null; if (first) { $('#hi').textContent = 'أول شي: نثبّت اللي أخذته'; $('#next').textContent = cu.u.t; $('#go').innerHTML = ICON.play + `<span>${P.kick?.k == cu.u.key ? 'كمّل الاختبار' : P.cu ? 'كمّل التثبيت' : 'ثبّتها، ثم اختبار ١٠ من ١٠'}</span>`; }
-  if (!first && !at && pd) { $('#hi').textContent = 'خلصت وحدتين! نثبّتها قبل ما نكمل'; $('#next').textContent = pd.t; $('#go').innerHTML = ICON.play + '<span>ثبّتها، ثم اختبار ١٠ من ١٠</span>'; }
+  if (!first && !at && pd) { $('#hi').textContent = 'وقت التثبيت! نثبّتها قبل ما نكمل'; $('#next').textContent = pd.t; $('#go').innerHTML = ICON.play + '<span>ثبّتها، ثم اختبار ١٠ من ١٠</span>'; }
   $('#go').onclick = () => first ? catchUp(s) : !at && pd ? catchUp(s, pd) : at ? lesson(at, P.at.i) : nx ? lesson(nx) : ow ? unitTest(ow) : final();
   const D = DAYS[today()], pl = $('#plan'); pl.hidden = !(D || (today() > 20820 && today() < 20826)); pl.innerHTML = D ? `<b>مادة اليوم: ${SUB[D]}</b><small>خلص الحصص، ثم ادخل محاكاة الاختبار</small>` : '<b>أسبوع الاختبارات</b><small>امسك مادة بكرة: خريطة الإنقاذ، ثم المحاكاة، ثم «قوّي نفسك»</small>';
   $('#goal').hidden = !!D; $('#outs').textContent = P.out?.d == today() ? `طلعت من الحصة اليوم: ${ar(P.out.n)}` : ''; const t = P.day?.d == today() ? P.day.n : 0, streak = P.day && P.day.d >= today() - 1 ? P.day.s : 0;

@@ -25,7 +25,7 @@ k sh,ch,ph
 b الكلمة الإنجليزية مثل الليغو. كل حرف له صوت، نركب الأصوات، وتنقرا. @ c + a + t = cat
 f جرّب معي. cat، قطة. dog، كلب. bed، سرير. @ pic 🐱:cat,🐶:dog,🛏️:bed
 r أحيانًا حرفين يصيرون صوت واحد. sh، نقول ش. مثل fish، سمكة. @ sh = ش // fish
-r وch، نقول تش. مثل chair، كرسي. وph، نقول ف. مثل phone، جوال. @ ch = تش // chair // ph = ف // phone
+r وch، نقول تش. مثل chair، كرسي. وph، نقول ف. مثل phone، جوال. @ ch = تش // chair // ph = ف // phone // th = ث أو ذ // three // this
 t ship، سفينة. وش صوت أولها؟ @ ship @ *ش | س @ sh = ش @@ شوف أولها: s وh جنب بعض. الاثنين سوا، ش. @ sh = ش
 r وغالبًا حرف e في آخر الكلمة ساكت. bike، بايك. make، ميك. @ bike // make // لكن: he, she, we ننطقها
 t نقراها كيف؟ @ bike @ *بايك | بايكي @ e الأخيرة ساكتة @@ آخرها e، والـ e في الآخر نايمة، ما تتكلم. بايك. @ bike 🤫
@@ -43,11 +43,11 @@ k usually,now,ing
 b شي تسويه كل يوم، وشي تسويه الحين. بالإنجليزي كل واحد له شكل. @ كل يوم // الآن
 f usually، يعني عادة. I usually ride my bike، عادة أركب دراجتي. وnow، يعني الحين. I am riding my bike، أنا راكبها الحين. @ cmp usually كل يوم|now الآن;I ride|I am riding;She rides|She is riding
 r شي كل يوم؟ الفعل مثل ما هو. I ride، أنا أركب. ومع هو وهي نزيد حرف s. She rides، هي تركب. @ I ride // She rides
-r شي الحين؟ قطعتين: am أو is أو are، وبعدها الفعل ومعه ing. @ I am riding // She is riding // They are riding
+r شي الحين؟ قطعتين: am أو is أو are، وبعدها الفعل ومعه ing. @ I am riding // She is riding // They are riding // ride ← riding (نحذف e)
 g وعلامات تنقذك. شفت now أو Look؟ اختر ing. شفت usually أو every day؟ اختر الفعل العادي. @ now / Look ← ing // usually / every day ← عادي
 t مطر الحين! @ It ___ at the moment. @ rains | *is raining @ at the moment = الآن @@ at the moment يعني الحين. والحين يبي ing. @ الآن ← ing
 t وكل يوم؟ @ She usually ___ to school. @ *walks | is walking @ usually ← فعل عادي مع s @@ usually يعني عادة. والعادة ما تبي ing. @ usually ← walks
-x الفخ: تنسى الـ s مع he وshe. @ She ride ✗ // She rides ✓
+x الفخ: تنسى الـ s مع he وshe. @ She ride ✗ // She rides ✓ // النفي: She isn't riding // She doesn't ride
 w وكلمات الوحدة. agree، يوافق. in a minute، بعد دقيقة. no problem، ما فيه مشكلة. @ agree يوافق // in a minute بعد دقيقة // no problem لا مشكلة
 m نحل وحدة كاملة. He, play, football, now. نشوف now: يعني الحين. نبي is مع ing. He is playing football now. @ He ___ (play) football now. // now → is + ing // He is playing football now. ✓
 g ولو قال every day: كل يوم. فعل عادي مع s. He plays football every day. @ He plays football every day. ✓
@@ -62,7 +62,7 @@ k er,est,than
 f tall، طويل. taller، أطول من واحد. the tallest، الأطول من الكل. لاحظ آخرها: er، ثم est. @ stairs tall طويل:er,taller أطول:est,the tallest الأطول
 r اثنين، er وبعدها than. الكل، the وبعدها est. @ اثنان ← longer than // الكل ← the longest
 t أحمد وخالد، اثنين بس. @ Ahmed is ___ than Khaled. @ *taller | the tallest @ than ← er @@ شفت than؟ صاحبتها er دايم. @ than ← er
-r والكلمة الطويلة ما تزيد لها. نقول more. more interesting. @ more interesting // the most interesting
+r والكلمة الطويلة ما تزيد لها. نقول more. more interesting. @ more interesting // the most interesting // للعلم: early → earlier → the earliest // big → bigger → the biggest
 m نقارن ثلاث أشياء. السيكل بطيء، السيارة أسرع، الطيارة أسرع شي. fast, faster, the fastest. @ bike: fast // car: faster than a bike // plane: the fastest
 g وفيه كلمات شاذة تحفظها. good, better, the best. وbad, worse, the worst. @ للعلم: good → better → the best // bad → worse → the worst
 j A train is ___ than a bus. @ fast | *faster | fastest | the fastest @ than @ 23 @ شفت than؟ يعني نقارن اثنين. القطار والباص. | fastest للأول على الكل. أشطبها، وأشطب أختها. | اثنين بس، يعني er. faster!
@@ -72,7 +72,7 @@ s * | تقارن سيارتين لعبة. الحمرا أسرع من الزرق�
 # e0c|المستقبل: will و going to و might|٩
 k will,going to,might
 f نتكلم عن بكرة. متأكد؟ will. مخطط ومجهز؟ going to. يمكن؟ might. @ stairs will أكيد:أقوى,going to خطة:أقوى,might يمكن
-g اسمع الفرق. I will help you، بساعدك. I am going to travel، بسافر، وشنطتي جاهزة. I might sleep، يمكن أنام. @ I will help you. // I am going to travel. // I might sleep.
+g اسمع الفرق. I will help you، بساعدك. I am going to travel، بسافر، وشنطتي جاهزة. I might sleep، يمكن أنام. @ I will help you. // I am going to travel. // I might sleep. // I may sleep. (may مثل might)
 t أنت مخطط وجاهز. @ I ___ visit my grandma. I have a plan. @ might | *am going to @ خطة ← going to @@ عندك خطة؟ يعني مو يمكن. @ plan ← going to
 x الفخ: going to لازم قبلها am أو is أو are. @ I going to ✗ // I am going to ✓
 q I'm not sure. I ___ go to the park. @ am going to | *might | will | am @ مو متأكد، يعني يمكن. @ not sure ← might @ أنا مو متأكد. يمكن أروح الحديقة.
@@ -86,7 +86,7 @@ f ثلاث قطع نركبها. الشي، ثم is أو are، ثم eaten. Insect
 r شي واحد، خذ is. أكثر من واحد، خذ are. @ واحد ← is // كثير ← are
 t جرّب. The tortoise، واحدة. @ The tortoise ___ found here. @ *is | are @ سلحفاة واحدة ← is @@ سلحفاة وحدة. واحد معه is. @ 1 → is
 t Butterflies، فراشات كثير. @ Butterflies ___ seen here. @ is | *are @ آخرها s جمع ← are @@ آخرها s، يعني كثير. والكثير معه are. @ butterflies → are
-r احفظ ثلاث كلمات بس. eaten، انأكل. seen، انشاف. found، انوجد. بهالثلاث تحل الدرس. @ eaten يؤكل // seen يُرى // found يوجد
+r احفظ ثلاث كلمات. eaten، انأكل. seen، انشاف. found، انوجد. والباقي أغلبه نزيد له آخر الكلمة ed. مثل hunted، انصاد. @ eaten يؤكل // seen يُرى // found يوجد // والباقي + ed: hunted يُصاد // studied يُدرس
 t Insects are، وبعدها إيش؟ @ Insects are ___ @ eat | *eaten @ بعد are نأخذ الشكل الثالث @@ نبي الشكل الثالث، آخره en. eaten. @ eat → ate → eaten
 x الفخ: eat أو ate. ارفضهم! مع فعل الأكل، بعد is وare نختار eaten. @ are eat ✗ // are ate ✗ // are eaten ✓ // are seen ✓
 g تبي تنفي؟ زيد not. They aren't seen in winter، ما تنشاف في الشتا. تبي تسأل؟ ابدا بـ are. @ They aren't seen in winter. // Are they found here?
@@ -98,7 +98,7 @@ q The tortoise ____ in the desert. @ are found | *is found | is find | found is 
 q معنى كلمة extinct: @ مخلوق | جناح | *منقرض | بري @ مثل الديناصور. @ Dinosaurs are extinct. @ extinct. حيوان راح، وما عاد فيه منه.
 s t0,t1 | باب الفصل: واحد يدخل، نقول is. مجموعة تدخل، نقول are. @ 1 → is // 2, 3, 4 → are @@ The cat، وحدة، is. Cats، آخرها s، كثير، are. @ The cat is … // Cats are … @@ شوف أول كلمة. آخرها s؟ are. ما فيها؟ is. @ ‑s → are
 s q2 | الديناصورات كانت تمشي على الأرض. وينها الحين؟ راحت كلها. @ 🦖 ✗ @@ ما بقي ولا واحد. نقول عنها: extinct. @ extinct = لم يبقَ منه شيء @@ منقرض. اربط الكلمة بصورة الديناصور دايم. @ 🦖 extinct = منقرض
-s * | عندك قفل يفتح بقطعتين: الأولى is أو are، والثانية الشكل الثالث. @ 🔑 is / are + الشكل الثالث @@ نجرّب: Fish, eat, by sharks. كثير، are. وeat شكلها الثالث eaten. @ Fish are eaten by sharks. @@ ما تنفع قطعة لحالها، ولا eat ولا ate. see تصير seen، وfind تصير found. @ eat → eaten // see → seen // find → found
+s * | عندك قفل يفتح بقطعتين: الأولى is أو are، والثانية الشكل الثالث. @ 🔑 is / are + الشكل الثالث @@ نجرّب: Fish, eat, by sharks. كلمة by تقول لك مين اللي سواها. والسمك كثير، are. وeat شكلها الثالث eaten. @ Fish are eaten by sharks. // by = بواسطة @@ ما تنفع قطعة لحالها، ولا eat ولا ate. see تصير seen، وfind تصير found. @ eat → eaten // see → seen // find → found
 # e2|جمل المكان: Where clauses|١٧
 k where,is,المكان
 f كلمات المكان. desert، صحراء. nest، عش. ocean، محيط. @ pic 🏜️:desert,🪺:nest,🌊:ocean
@@ -127,12 +127,12 @@ f المقال عن بيوت الحيوانات. ثلاث بيئات: water، م
 r في الصحراء: camels جمال، وsnakes ثعابين. في الغابة: insects حشرات، وtigers نمور. وفي الموية: fish سمك، وsharks قروش. @ desert: camels, snakes // forest: insects, tigers // water: fish, sharks
 t وين تلقى camels؟ @ Camels live in the ___ @ forest | *desert @ الجمل في الصحراء @@ camel جمل. ووين تشوف الجمل؟ بين الرمال! @ 🐪 🏜️
 r وحل القطعة الإنجليزية نفس العربية. اقرا السؤال، خذ أهم كلمة، ودورها في النص. @ السؤال ← أهم كلمة ← أبحث عنها ← الجواب بجانبها
-t What animals live in rivers? وش الكلمة اللي تدورها؟ @ What animals live in rivers? @ what | *rivers @ rivers هي المفتاح @@ what موجودة في كل سؤال. الكلمة الخاصة هي المفتاح. @ 🔑 rivers
+t What animals live in rivers? وش الكلمة اللي تدورها؟ @ Camels live in the desert. // Small fish live in rivers. // What animals live in rivers? @ what | *rivers @ rivers هي المفتاح @@ what موجودة في كل سؤال. الكلمة الخاصة هي المفتاح. @ 🔑 rivers
 b وقصة الوحدة: Fun in the Park. Oli وأخته Amber في الحديقة. قال Oli وهو يمزح: ديناصور! ضحكت Amber، وقالت: لا، هذي سلحفاة. @ It's a dinosaur? No, it's a tortoise! 🐢
-m نحل سؤال كامل. How many types of homes does it describe? أهم كلمة: types، أنواع. نعد: water، desert، forest. ثلاثة. @ How many types of homes? // water, desert, forest // Three types. ✓
+m نحل سؤال كامل. How many types of homes does it describe? أهم كلمة: types، أنواع. نعد: water، desert، forest. ثلاثة. @ Some animals live in water. // Some live in the desert. // Some live in the forest. // How many types of homes? // Three types. ✓
 r وكلمات السؤال: what وش، where وين، who مين، how many كم، why ليش. @ what ماذا // where أين // who من // how many كم // why لماذا
 j Camels live in the ___ @ water | *desert | forest | river @ Camels @ 03 @ camels، جمال. أغمض عيوني وأتخيل. وين الجمل؟ | في الموية؟ لا، يغرق! أشطب water وriver. | أشوفه بين الرمال. desert، صحراء!
-q Which environment is hot and dry? // environment = بيئة ، hot = حارة ، dry = جافة @ water | forest | *desert | river @ hot يعني حار. @ desert صحراء @ أي مكان حار وناشف؟
+q The forest has many trees. // The desert is hot and dry. // Which environment is hot and dry? // environment = بيئة ، hot = حارة ، dry = جافة @ water | forest | *desert | river @ hot يعني حار. @ desert صحراء @ أي مكان حار وناشف؟
 q Sharks live in ___ environments. @ desert-based | forest-based | *water-based | city @ shark قرش. @ water-based مائية @ القرش وين يعيش؟
 q What did Oli and Amber see in the park? @ a dinosaur | *a tortoise | a shark | a camel @ شكله مثل الديناصور، بس بطيء. @ tortoise سلحفاة @ في القصة، وش شافوا أولي وأمبر في الحديقة؟
 s q0,t0 | بنجهز شنطة لرحلة البر. حر، وما فيه موية. وش المكان؟ @ ☀️ + 🚱 @@ hot يعني حار، وdry يعني جاف. رمال، وجمال، وثعابين. @ hot حار ، dry جاف @@ هذي الصحراء، desert. @ 🏜️ desert
@@ -153,7 +153,7 @@ t والحين النص الثاني، شي بيصير بكرة. @ If you don't 
 g وتقدر تقلبها. وإذا قلبتها، شيل الفاصلة. @ We feel better if we rest.
 r كيف تعرف أي نوع؟ اسأل: دايم؟ بدون will. بعدين؟ حط will. @ دائمًا ← بدون will // سيحدث ← will
 t الثلج، إذا سخنته يذوب. دايم ولا بعدين؟ @ If you heat ice, it ___ @ *melts | will melting @ حقيقة دائمة @@ الثلج دايم يذوب. ودايم بدون will. @ always → melts
-w وكلمات زيادة. pharmacy، صيدلية. elbow، كوع. knee، ركبة. @ pharmacy صيدلية // elbow كوع // knee ركبة
+w وكلمات زيادة. pharmacy، صيدلية. elbow، كوع. knee، ركبة. @ pharmacy صيدلية // elbow كوع // knee ركبة // toe إصبع القدم // sore مؤلم // burn يحرق
 e يجيك فراغ. شوف: هو جنب if؟ خلاص، ما فيه will. @ Student Book ص ٢٤
 j If it ___, we will play inside. @ will rain | rained | *rains | raining @ If @ 01 @ أول كلمة if. وأتذكر الفخ على طول! | will ما تجلس جنب if. أشطبها. وrained شي راح. أشطبها. | أبي فعل عادي. rains! سهلة، صح؟
 q If you don't sleep, you ____ tired tomorrow. @ are being | were | *will be | been @ tomorrow يعني مستقبل. @ مستقبل ← will + فعل @ إذا ما نمت، بتكون تعبان بكرة.
@@ -191,7 +191,7 @@ r er في الآخر، شخص. writer، كاتب. waiter، جرسون. @ + er = 
 r وful، يعني مليان. helpful، مليان مساعدة. @ + ful = مليء بـ // helpful
 t اللي يكتب قصص؟ @ يكتب القصص @ *writer | writing @ er ← شخص @@ شخص، يعني آخرها er. مثل teacher. @ teach → teacher // write → writer
 t وصديق يساعدك دايم؟ @ My friend is very ___ @ helper | *helpful @ very + صفة @@ very يعني جدًا. ونقول: متعاون جدًا. @ very helpful
-b وقصة الوحدة: Pancakes. فهد وعمر سووا فطور لأهلهم، بالحليب والفواكه والبهارات. @ Pancakes for Breakfast 🥞
+b وقصة الوحدة: Pancakes. فهد وعمر سووا فطور لأهلهم، بالحليب والفواكه والبهارات. @ Pancakes for Breakfast 🥞 // milk, fruit, nuts, and spices
 x الفخ: vegetable خضار، وvegetarian شخص ما ياكل لحم. @ vegetable خضار // vegetarian نباتي
 m أمس: The waiter, help, us. ماضي: helped. وبعدها He is very، نبي صفة: helpful. @ Yesterday (أمس) the waiter helped us. // He is very helpful.
 g القاعدة: بعد very أو is تجي الصفة ful. وشخص يسوي الشي، er. @ is / very + ‑ful // person + ‑er
@@ -214,7 +214,7 @@ g for two years، مدة سنتين. since 2020، من عام ألفين وعش�
 t خمس سنين، مدة ولا بداية؟ @ ___ five years @ *for | since @ خمس سنوات مدة @@ تقدر تقول مدة خمس سنين؟ إيه. المدة for. @ مدة → for
 t ويوم الأحد؟ @ ___ Sunday @ for | *since @ الأحد نقطة بداية @@ تقول مدة الأحد؟ ما تركب! تقول من الأحد. since. @ من → since
 x الفخ: since two years. غلط! سنتين مدة، لازم for. @ since two years ✗ // for two years ✓
-g وإذا تبي تسأل كم لك؟ تقول: How long have you played? @ How long have you played?
+g وإذا تبي تسأل كم لك؟ تقول: How long have you played? @ How long have you played? // How long has she played? // How long + have / has + من؟ + الفعل
 w instrument، آلة موسيقية. invitation، دعوة. bored، طفشان. @ instrument آلة موسيقية // invitation دعوة // bored يشعر بالملل
 e يجيك فراغ: for ولا since؟ عدد سنين أو أيام، for. تاريخ أو يوم، since. @ Student Book ص ٣٦
 j We have lived here ___ 2020. @ for | *since | ago | in @ 2020 @ 02 @ أطالع اللي بعد الفراغ. ألفين وعشرين. هذي مدة، ولا بداية؟ | for للمدة، مثل خمس سنين. أشطبها. وago ما تجي مع have. أشطبها. | سنة البداية، معها since. وخلاص!
@@ -230,11 +230,11 @@ r عندنا كلمتين. just، يعني توّه، قبل شوي. وnever، �
 b توّك رجعت البيت: I just returned. في كتابك، بعد just فعل ماضي عادي. @ I just returned.
 t جرّب. هي توّها رجعت من المدرسة. @ She just ___ from school. @ return | *returned @ just + ماضٍ @@ just يعني توّه، والشي خلص. نبي ماضي، آخره ed. @ return + ed
 f وnever لها مكان ثابت. بين has والفعل. She has never seen it. ما شافتها أبد. @ lego من؟:She,has / have:has,أبدًا:never,الشكل الثالث:seen,الباقي:the pyramids
-t ما زرت الأهرام ولا مرة. @ I have ___ visited the pyramids. @ just | *never @ ولا مرة ← never @@ ولا مرة، أبد. وأبد يعني never. @ 0 times → never
+t ما زرت الأهرام ولا مرة. @ I have ___ visited the pyramids. I want to go! @ just | *never @ ولا مرة ← never @@ ولا مرة، أبد. وأبد يعني never. @ 0 times → never
 x الفخ الأول: never نفي جاهز. لا تزيد معها not. @ haven't never ✗ // have never ✓
 x والثاني: مكانها. have أول، وبعدها never. @ I never have seen ✗ // I have never seen ✓
 t أي وحدة صح؟ @ اختر الصحيح @ *He has never seen it. | He never has seen it. @ has ثم never @@ الترتيب: has أول، وبعدها never. مثل القطار. @ 🚂 has → never → seen
-g وشي تكرره لين اليوم، نفس الشي، have مع الشكل الثالث. @ I have visited them every summer.
+g وشي تكرره لين اليوم، نفس الشي، have مع الشكل الثالث. @ I have visited them every summer. // الشكل الثالث: see → seen // fly → flown // ride → ridden
 w midnight، نص الليل. poetry، شعر. @ midnight منتصف الليل // poetry شعر
 e يجيك فعل بين قوسين وتعدله. دور قبله: just، حطه ماضي. never، حط الشكل الثالث. @ Student Book ص ٤١
 j I have ___ seen a whale. I want to! @ just | ago | *never | yesterday @ want @ 13 @ يقول: أبي أشوف الحوت. يعني ما شافه للحين. | yesterday وago ما يجون مع have. أشطبهم. | ما شافه أبدًا. وأبدًا يعني never!
@@ -277,7 +277,7 @@ t شوف اللي بعد الفراغ، فيه ing. @ ___ I was sleeping, they c
 t وهنا القصير بعد الفراغ. @ I was eating ___ the phone rang. @ while | *when @ rang قصير ← when @@ rang رنة قصيرة. والقصير when. @ 📞 → when
 r وواحد معه was. والجمع وyou معهم were. @ I / he / she / it → was // you / we / they → were
 x الفخ: تشوف while وتنسى ing. while وing أصحاب، دايم مع بعض. @ while = ing
-w engineer، مهندس. cybersecurity analyst، محلل أمن سيبراني، مثل أخوك! @ robotics engineer مهندس روبوتات // cybersecurity analyst محلل أمن سيبراني
+w engineer، مهندس. cybersecurity analyst، محلل أمن سيبراني، مثل أخوك! @ robotics engineer مهندس روبوتات // cybersecurity analyst محلل أمن سيبراني // AI specialist مختص ذكاء اصطناعي // satellite قمر صناعي // Earth الأرض // space الفضاء
 e يجيك: اختر while أو when. دور على ing. لقيتها بعد الفراغ؟ while. @ Student Book ص ٤٨
 j While I ___, the phone rang. @ slept was | *was sleeping | am sleeping | were sleeping @ While @ 20 @ while، يعني بينما. شي كان شغال، وجاه شي قطعه. | am للحين، والتلفون رن وخلص. أشطبها. وslept was مقلوبة. أشطبها. | ومع I نقول was. was sleeping!
 q They were traveling ____ we recorded a video. @ what | *when | who | which @ recorded قصير. @ when + ماضٍ بسيط @ كانوا مسافرين، لمن صورنا الفيديو.
@@ -313,14 +313,14 @@ b fire، نار. fighter، مقاتل. لزقهم: firefighter، رجل إطفا
 f وخذ منها. website، موقع. airplane، طيارة. cell phone، جوال. @ pic 🌐:website,✈️:airplane,📱:cell phone
 t police، ومعها إيش؟ @ police ___ @ *station | plane @ مركز الشرطة @@ station يعني محطة. محطة الشرطة! @ police + station
 t air، ومعها إيش؟ @ air ___ @ site | *plane @ طائرة @@ air هوا. وش اللي يطير في الهوا؟ @ ✈️
-b ونص الوحدة مهم مرة. رسالة وصلت كأنها من قريبه، وطلعت من حرامي! هذا اسمه phishing. @ phishing = رسالة مزيفة تسرق معلوماتك
+b وقصة الوحدة. رنا وصلتها رسالة كأنها من قريبها، ويمكن تكون من حرامي! هذا اسمه phishing. @ phishing = رسالة مزيفة تسرق معلوماتك
 r القاعدة: رسالة غريبة؟ لا تضغط الرابط. ولا تعطي أحد الـ password. وعلّم أهلك. @ لا تضغط الرابط // لا تعطِ كلمة المرور // أخبر أهلك
 b وفي القصة، Amal وزميلاتها شافوا رائدة فضاء زارت المدرسة. كل مهنة لها قيمة! @ قصة الوحدة (للعلم): A Special Visitor at School 👩‍🚀
 x الفخ: الترتيب. firefighter، مو fighterfire. @ firefighter ✓
 m نفكك كلمات طويلة. businesswoman: business شغل، woman حرمة. سيدة أعمال! ما عاد تخوفك. @ business + woman = businesswoman سيدة أعمال
 g وfirefighter، fire truck، fire station. كلهم من عايلة النار. @ firefighter // fire truck // fire station
 j rain + coat =  @ coat rain | *raincoat | rainy | umbrella @ + @ 30 @ كلمتين نلصقهم. rain مطر، وcoat معطف. | umbrella مظلة، مالها دخل. أشطبها. وcoat rain مقلوبة. أشطبها. | نلصقهم بالترتيب. raincoat، معطف المطر!
-q web + ___ = website @ *site | phone | truck | plane @ موقع. @ web + site @ web مع وش، تصير موقع؟
+q web + ___ = موقع إلكتروني @ *site | phone | truck | plane @ موقع. @ web + site @ web مع وش، تصير موقع؟
 q A message that tries to steal your information is ___ @ fishing | *phishing | writing | a website @ تنكتب ph. @ phishing تصيّد إلكتروني @ رسالة نصّاب يبي يسرق معلوماتك. وش اسمها؟
 q fire + truck = @ firefighter | *fire truck | truck fire | airplane @ سيارة الإطفاء. @ fire truck سيارة إطفاء @ fire نار، وtruck شاحنة. ركّبهم مع بعض.
 s q1 | جاك واحد يصيد سمك. يحط طعم حلو، والسمكة تاكله وتنمسك! @ 🎣 🐟 @@ والحرامي يرسل لك رسالة: مبروك فزت، اضغط هنا! هذا الطعم، وأنت السمكة. @ 📱 «اضغط هنا!» ⚠️ @@ اسمها phishing، مثل fishing صيد، بس تنكتب ph. لا تضغط، وعلّم أهلك. @ phishing 🚫
@@ -333,7 +333,7 @@ g الأولى: وين يعيش؟ The camel lives in the desert. @ The camel liv
 g الثانية: كيف المكان؟ The desert is hot and dry. @ The desert is hot and dry.
 g الثالثة: وش ياكل؟ It eats plants. @ It eats plants.
 g والرابعة: وش يقدر يسوي؟ It can walk on the sand. @ It can walk on the sand. // بعد can الفعل بدون s
-t جرّب. وين تعيش السمكة؟ @ The fish ___ in the sea. @ *lives | live @ واحدة ← lives @@ السمكة وحدة. نزيد s. @ The fish lives in the sea.
+t جرّب. وين تعيش السمكة؟ @ A fish ___ in the sea. @ *lives | live @ واحدة ← lives @@ السمكة وحدة. نزيد s. @ A fish lives in the sea.
 m ورحلتك؟ أمس، يعني ماضي. Yesterday, I visited the beach. We played and ate lunch. I was happy. @ Yesterday, I visited the beach. // We played and ate lunch. // I was happy. // الماضي: visited ، played ، ate
 x الفخ: تنسى الحرف الكبير في البداية، والنقطة في النهاية. @ the camel lives ✗ // The camel lives. ✓
 q The camel ___ in the desert. @ live | *lives | living | are live @ الجمل واحد. @ The camel واحد ← lives @ الجمل واحد، ويعيش هناك دايم. وش الفعل؟
@@ -369,7 +369,7 @@ g الثالثة: كيف كان طعمه؟ The pizza was delicious. @ The pizza 
 g والأخيرة: وش شعوركم؟ We were happy. @ We were happy. // I was ، We were
 t جرّب. حنا مجموعة، وكنا مبسوطين. @ We ___ happy. @ *were | was @ We ← were // I ← was @@ واحد نقول واز. وكثير نقول وير. وحنا كثير. @ I was // We were
 x الفخ: تكتب الفعل حاضر، والرحلة صارت الأسبوع الماضي. @ Last week, we go ✗ // Last week, we went ✓
-q My family ___ to a restaurant. @ go | *went | goes | going @ راحوا وخلصوا، يعني ماضي. @ go في الماضي ← went @ عائلتي راحت المطعم. وش ماضي قو؟
+q Last week, my family ___ to a restaurant. @ go | *went | goes | going @ راحوا وخلصوا، يعني ماضي. @ go في الماضي ← went @ عائلتي راحت المطعم. وش ماضي قو؟
 q We ___ happy. @ was | *were | am | is @ حنا مجموعة، وكان. @ We ← were @ حنا كنا مبسوطين. واز ولا وير؟
 s t0,q0,q1,* | رحتوا المطعم، والكل جوعان! @ 👨‍👩‍👦 ← 🍽️ @@ طلبتوا بيتزا، وطعمها لذيذ، والكل مبسوط. @ 🍕 ← 😋 ← 😊 @@ أربع جمل: وين رحنا؟ وش أكلنا؟ كيف طعمه؟ وش شعورنا؟ @ وين؟ ← أكل؟ ← طعم؟ ← شعور؟ ✓
 # w3|الكتابة: رسالة لصديق عن هواياتك|٣٩
@@ -389,7 +389,7 @@ g ووش لقيت؟ I opened the door and found a gift. @ I opened the door and 
 g وش شعوري؟ I was happy. @ I was happy.
 t أمس فتحت الباب. @ Yesterday, I ___ the door. @ *opened | open @ yesterday ← ماضٍ + ed @@ أمس يعني ماضي. نزيد ed. @ open ← opened
 q Yesterday, I ___ a message. @ get | *got | gets | getting @ أمس، يعني ماضي. @ get في الماضي ← got @ وصلتني أمس. وش ماضي get؟
-s t0,q0,* | وصلتك رسالة غريبة: افتح الباب! تفتح، وتلقى هدية. @ 📱 ← 🚪 ← 🎁 @@ نحكيها مثل سالفة: وش صار أول؟ وبعدين؟ وفي الآخر؟ @ أولًا ← ثم ← أخيرًا @@ وكلها ماضي، لأنها صارت وخلصت. @ الأفعال كلها ماضية ✓
+s t0,q0,* | أبوك أرسل لك رسالة غريبة: افتح الباب! تفتح، وتلقى هدية. بس لو الرقم غريب، لا تسوي اللي فيها. @ 📱 ← 🚪 ← 🎁 @@ نحكيها مثل سالفة: وش صار أول؟ وبعدين؟ وفي الآخر؟ @ أولًا ← ثم ← أخيرًا @@ وكلها ماضي، لأنها صارت وخلصت. @ الأفعال كلها ماضية ✓
 # w7|الكتابة: إجازة وموقف غريب|٥٣
 k went,saw,when
 b يجيك: اكتب موقف غريب صار لك. نحكيه مثل السالفة: كنت أسوي شي، وفجأة صار شي! @ vacation ← إجازة // plane ← طائرة // man ← رجل
@@ -400,7 +400,7 @@ g والأخيرة: وش صار في النهاية؟ The plane came back. @ The
 t جرّب. كنت مرتاح، ولمّا شفت الطيارة. وش كلمة لمّا؟ @ I was resting ___ I saw a plane. @ *when | who @ when ← لمّا @@ وِن تربط شيئين صاروا مع بعض: كنت أسوي كذا، لمّا صار كذا. @ كنت … when … صار
 x الفخ: الشي الطويل ياخذ واز مع آي إن جي. والمفاجأة ماضي عادي. @ طويل ← was resting // مفاجأة ← saw
 q I was resting when I ___ a plane. @ see | *saw | sees | seeing @ المفاجأة صارت وخلصت. ماضي. @ see في الماضي ← saw @ كنت مرتاح ولمّا شفت طيارة. وش ماضي سي؟
-q The plane ___ back. @ come | *came | comes | coming @ رجعت وخلصت. ماضي. @ come في الماضي ← came @ الطيارة رجعت. وش ماضي كَم؟
+q Yesterday, the plane ___ back. @ come | *came | comes | coming @ رجعت وخلصت. ماضي. @ come في الماضي ← came @ الطيارة رجعت. وش ماضي كَم؟
 s t0,q0,q1,* | أنت على البحر، منسدح ومرتاح. @ 🏖️ 😎 @@ فجأة! طيارة صغيرة تطير قريب منك، ورجال يأشر لها. @ ✈️ 👋 @@ كذا أي سالفة: وين كنت؟ وش كنت تسوي؟ وفجأة وش صار؟ وفي النهاية؟ @ وين؟ ← كنت؟ ← فجأة! ← النهاية ✓
 # w8|وصفة الكتابة: أي موضوع يجيك|٥٣
 k I like,yesterday,happy

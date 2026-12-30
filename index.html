@@ -134,6 +134,8 @@ button:active{transform:scale(.97)}:focus-visible{outline:3px solid #0a6ea8;outl
 .mem{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.mem button{height:clamp(62px,12.5vh,104px);border-radius:14px;border:2.5px solid #ffffff38;background:#2f6b5a;cursor:pointer;transition:transform .16s var(--out),background .16s}.mem button:active{transform:scale(.95)}.mem i{font-style:normal;font-size:clamp(30px,6.5vh,50px);line-height:1;opacity:0;transition:opacity .12s}.mem .op{background:#fbf7e8}.mem .op i{opacity:1}.mem .ok{background:#bfeab9}
 .sheet .two2{display:grid;gap:6px 28px}@media(min-width:760px){.sheet .two2:has(>div+div){grid-template-columns:1.15fr 1fr}}.sheet .hd{color:#b42318;display:block}.sheet .qa{color:#1d2f3a}
 .sheet .w::after{display:none}.sheet .a{margin-bottom:.15em}
+.grasp{display:grid;gap:.25em;font-size:.62em;width:min(100%,24em);margin-inline:auto;padding-bottom:3.4em}.grasp div{display:flex;justify-content:space-between;gap:1.2em;border-bottom:1px solid #ffffff2b;padding-block:.12em}.grasp b{white-space:nowrap}
+.rdq{color:var(--y)}
 </style>
 </head>
 <body>
@@ -286,10 +288,10 @@ footer.rights{text-align:center;font-size:13px;color:var(--soft);margin-top:46px
     <button class="big" id="ask"></button></footer>
 </div>
 
-<script src="data-math.js?v=9a7ea8cdd9"></script><script src="data-science.js?v=9a7ea8cdd9"></script><script src="data-arabic.js?v=9a7ea8cdd9"></script><script src="data-english.js?v=9a7ea8cdd9"></script>
-<script src="notify.js?v=9a7ea8cdd9"></script><script src="data-exam.js?v=9a7ea8cdd9"></script><script src="en.js?v=9a7ea8cdd9"></script><script src="voice.js?v=9a7ea8cdd9"></script><script src="figures.js?v=9a7ea8cdd9"></script><script src="app.js?v=9a7ea8cdd9"></script>
+<script src="data-math.js?v=cc85aae2aa"></script><script src="data-science.js?v=cc85aae2aa"></script><script src="data-arabic.js?v=cc85aae2aa"></script><script src="data-english.js?v=cc85aae2aa"></script>
+<script src="notify.js?v=cc85aae2aa"></script><script src="data-exam.js?v=cc85aae2aa"></script><script src="en.js?v=cc85aae2aa"></script><script src="voice.js?v=cc85aae2aa"></script><script src="figures.js?v=cc85aae2aa"></script><script src="app.js?v=cc85aae2aa"></script>
 <script>
-{ const V = '9a7ea8cdd9', look = async () => { const c = document.querySelector('#class'); if (document.hidden || (c && !c.hidden)) return; try { const n = (await (await fetch('version.txt?t=' + Date.now(), { cache: 'no-store' })).text()).trim(); if (/^[0-9a-f]{10}$/.test(n) && n != V && sessionStorage.up != n) { sessionStorage.up = n; location.replace(location.pathname + '?u=' + n); } } catch {} };
+{ const V = 'cc85aae2aa', look = async () => { const c = document.querySelector('#class'); if (document.hidden || (c && !c.hidden)) return; try { const n = (await (await fetch('version.txt?t=' + Date.now(), { cache: 'no-store' })).text()).trim(); if (/^[0-9a-f]{10}$/.test(n) && n != V && sessionStorage.up != n) { sessionStorage.up = n; location.replace(location.pathname + '?u=' + n); } } catch {} };
   look(); setInterval(look, 6e4); document.addEventListener('visibilitychange', look); addEventListener('click', () => setTimeout(look, 1500)); }
 </script>
 </body>
