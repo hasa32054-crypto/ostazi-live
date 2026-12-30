@@ -331,7 +331,7 @@ async function before(l, i, r) {
   for (; from < j; from++) { const x = l.beats[from]; now = { l, i: from }; stage(l, x); wipe(); await perform(draw(x), x.say, l.id, from, l, r); await sleep(900, r); }
   now = { l, i };
 }
-const showQ = (x, box) => { add(`${box ? '<span class="tag e">قوية</span>' : ''}${lines(x.q)}<div id="opts"></div>`); const b = $('#opts'); if (x.opts.every(o => o.length < 15)) b.className = 'tiny'; buttons(b, x.opts); return b; };
+const showQ = (x, box) => { add(`${box ? '<span class="tag e">قوية</span>' : ''}${lines(x.q)}${pic(x)}<div id="opts"></div>`); const b = $('#opts'); if (x.opts.every(o => o.length < 15)) b.className = 'tiny'; buttons(b, x.opts); return b; };
 /* أسئلة التدريب بنفس السلّم: تلميح، ثم مثال من حياته ويعيد الحل، ثم الحل مشروح ويرجع السؤال لين يتقنه.
    في الاختبار (hints = false) ما فيه مساعدة */
 async function quiz(qs, r, { hints, from = 0, n = qs.length }) {
@@ -519,9 +519,19 @@ for (const s in SUB) {
     if (row[0] == 'w') (l ? l.es : S[s].more).push({ q: a, steps: b.split(' | '), l }); else l?.tf.push({ q: a, ok: row[0] == '+', fix: b, l });
   }
 }
+/* محاكاة على شكل ورقة الأستاذ (window.PAPER): «?» اختياري، «+» و«-» صح وخطأ، «=» أكمل الفراغ، «!» مسألة بخطواتها. وبعد «##» رسم */
+for (const s in SUB) {
+  if (!window.PAPER?.[s]) continue; const p = S[s].paper = { mc: [], tf: [], fill: [], es: [] };
+  window.PAPER[s].trim().split('\n').forEach((row, n) => {
+    const k = row[0], a = row.slice(2).split(' @ '), l = BY[a.at(-1)], [q, f] = a[0].split(' ## '), x = { q, fig: f, l, i: 'p' + n, key: 'p' + n }; if (!l) return;
+    if (k == '?') { const o = a[1].split(' | '); p.mc.push({ ...x, opts: o.map(y => y.replace(/^\*/, '')), ok: o.find(y => y[0] == '*').slice(1), hint: a[2], why: a[2] }); }
+    else if (k == '+' || k == '-') p.tf.push({ ...x, ok: k == '+', fix: a[2] ? a[1] : '' }); else p[k == '=' ? 'fill' : 'es'].push({ ...x, steps: a[1].split(' | '), fill: k == '=' });
+  });
+}
+const pic = x => x.fig ? `<div class="qf">${fig(x.fig)}</div>` : '';
 const press1 = (label, r) => new Promise((ok, no) => { let hit = false; main(label, () => { if (paused) resume(); hit = true; }); (async () => { while (!hit) { await tick(50); alive(r); } mode = null; askMode(); ok(); })().catch(no); });
 async function truth(x, r, hints) { // عبارة: صح ولا خطأ؟
-  wipe(); now = { l: x.l, i: 0, q: { q: x.q, opts: ['صح', 'خطأ'] }, raw: !hints }; add(`<span class="tag s">صح أو خطأ؟</span>${lines(x.q)}<div id="opts" class="two"></div>`);
+  wipe(); now = { l: x.l, i: 0, q: { q: x.q, opts: ['صح', 'خطأ'] }, raw: !hints }; add(`<span class="tag s">صح أو خطأ؟</span>${lines(x.q)}${pic(x)}<div id="opts" class="two"></div>`);
   const box = $('#opts'); let hit = null; box.innerHTML = '<button data-o="1">صح ✓</button><button data-o="">خطأ ✗</button>';
   box.onclick = e => { const b = e.target.closest('button'); if (b && !hit) { if (paused) resume(); hit = b; cut(); liveStop(); } }; const mic = hints ? answerMic(ink.lastElementChild, box, r) : null; while (!hit) { await tick(50); alive(r); } mic?.off();
   const ok = !!hit.dataset.o == x.ok; if (!hints) { hit.style.background = '#ffffff2e'; await sleep(260, r); return ok; }
@@ -529,13 +539,13 @@ async function truth(x, r, hints) { // عبارة: صح ولا خطأ؟
 }
 // مقالي: يحل على ورقته، ثم يشوف الحل النموذجي خطوة خطوة ويعلّم على اللي كتبه صح
 async function essay(x, r, hints) {
-  wipe(); now = { l: x.l || S[P.sub].lessons[0], i: 0, q: { q: x.q, opts: [] }, raw: !hints }; const e = add(`<span class="tag e">سؤال مقالي</span>${lines(x.q)}<div class="paper">حلّه على ورقتك</div>`);
+  wipe(); now = { l: x.l || S[P.sub].lessons[0], i: 0, q: { q: x.q, opts: [] }, raw: !hints }; const e = add(`<span class="tag e">${x.fill ? 'أكمل الفراغ' : 'سؤال مقالي'}</span>${lines(x.q)}${pic(x)}<div class="paper">حلّه على ورقتك</div>`);
   if (hints) { // يحل لوحده أول. تعلّق؟ بعد نص دقيقة الأستاذ يعطيه أول خطوة بس، والباقي عليه
     let on = true; (async () => { await sleep(3e4, r); if (!on || x.steps.length < 2) return; const row = document.createElement('div'); row.className = 'row'; row.innerHTML = '<button class="ghost">ساعدني في البداية</button>'; e.append(row); fit(e); center(row);
       row.firstChild.onclick = () => { const h = document.createElement('div'); h.className = 'hint'; h.innerHTML = `<i>${ar(1)}</i><span>${lines(x.steps[0])}</span>`; gloss(h); row.replaceWith(h); fit(e); center(h); }; })().catch(() => {});
     await press1('خلصت', r); on = false; e.querySelector('.row')?.remove(); await tellMe(x, e, r); wipe();
   } else { await press1('خلصت', r); wipe(); } now.raw = false;
-  const d = add(`<span class="tag g">الحل النموذجي</span><div class="sol">${x.steps.map((s, i) => `<button class="a" style="--i:${i}" aria-pressed="false"><i></i><span>${lines(s)}</span></button>`).join('')}</div>`), all = [...d.querySelectorAll('.sol button')]; if (hints) d.style.setProperty('--st', '1.5s'); fit(d);
+  const d = add(`<span class="tag g">${x.fill ? 'الجواب' : 'الحل النموذجي'}</span><div class="sol">${x.steps.map((s, i) => `<button class="a" style="--i:${i}" aria-pressed="false"><i></i><span>${lines(s)}</span></button>`).join('')}</div>`), all = [...d.querySelectorAll('.sol button')]; if (hints) d.style.setProperty('--st', '1.5s'); fit(d);
   d.querySelector('.sol').onclick = e => { const b = e.target.closest('button'); if (b) b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') != 'true'); }; if (hints) await g('g_model', r);
   await press1('خلصت المقارنة', r); const n = all.filter(b => b.getAttribute('aria-pressed') == 'true').length;
   if (n < all.length && hints) { all.forEach(b => b.classList.toggle('need', b.getAttribute('aria-pressed') != 'true')); await g('g_rew', r); await press1('كتبتها، كمّل', r); }
@@ -574,22 +584,24 @@ function near(x, t) {
   if (end?.length && x.l?.sub == 'math') return end.every(n => said.includes(n)); const w = [...new Set(words(x.steps.map(y => y.split('←').at(-1)).join(' ')))], h = new Set(words(t)); return w.length > 0 && w.filter(k => h.has(k)).length >= Math.max(2, w.length * .5);
 }
 const extras = async (l, r) => { for (const x of l.es || []) { P.es = { ...P.es, [l.id]: Math.round(await essay(x, r, true) * 100) }; save(); } };
-/* المحاكاة: ٤٠ درجة. ١٦ اختياري (درجة)، و١٠ صح وخطأ (درجة)، ومقاليان (٧ درجات). بدون تلميح، وبوقت، ثم مراجعة كل غلط */
+/* المحاكاة: ٤٠ درجة، بدون تلميح، وبوقت، ثم مراجعة كل غلط.
+   العام: ١٦ اختياري (درجة)، و١٠ صح وخطأ (درجة)، ومقاليان (٧ درجات)، ساعة. ورقة الأستاذ: ١٥ اختياري، و٨ صح وخطأ، و٨ أكمل، و٣ مسائل (٣ درجات)، ساعتان ونص */
 const mock = guard(async s => {
   const L = S[s].lessons, r = enter('محاكاة ' + SUB[s], s), pick = (a, n) => shuffle(a).slice(0, n); P.sub = s; now = { l: L[0], i: 0, raw: true }; lock(true);
-  const one = shuffle(L.map(l => pick(l.qs, 1)[0]).filter(Boolean)), rest = shuffle(L.flatMap(l => l.qs).filter(q => !one.includes(q))), qs = [...one, ...rest].slice(0, 16), tf = pick(L.flatMap(l => l.tf || []), 10), es = L.flatMap(l => l.es || []), w = S[s].more.length ? [...pick(es, 1), ...pick(S[s].more, 1)] : pick(es, 2);
-  add(`<div>${lines('محاكاة الاختبار: ٤٠ درجة // ١٦ اختياري + ١٠ صح وخطأ + ٢ مقالي // جهّز ورقة وقلم')}</div>`); await g('g_mock', r); await press1('ابدأ الاختبار', r); busyMic(true);
-  let left = 3600; const clock = setInterval(() => { if (r !== run) return clearInterval(clock); if (!paused && left > 0) left--; $('#title').textContent = `محاكاة ${SUB[s]} · ${ar(String(Math.floor(left / 60)).padStart(2, '0'))}:${ar(String(left % 60).padStart(2, '0'))}`; }, 1000);
-  const N = qs.length + tf.length + w.length, res = await quiz(qs, r, { hints: false, n: N }); let A = res.first, B = 0, C = 0; const bad = [];
+  const pp = S[s].paper, M = pp ? { mc: 15, tf: 8, pt: 3, min: 150 } : { mc: 16, tf: 10, pt: 7, min: 60 }, L1 = shuffle(L.map(l => pick(l.qs, 1)[0]).filter(Boolean)), rest = shuffle(L.flatMap(l => l.qs).filter(q => !L1.includes(q))), mine = pp ? pick(pp.mc, 11) : [], tf0 = L.flatMap(l => l.tf || []), es = L.flatMap(l => l.es || []);
+  const qs = [...shuffle([...mine, ...[...L1.filter(q => !mine.some(x => x.l == q.l)), ...rest].slice(0, M.mc - mine.length)])], tf = pp ? shuffle([...pick(pp.tf, 6), ...pick(tf0, 2)]) : pick(tf0, 10), w = pp ? [...pick(pp.fill, 8), ...pick(pp.es, 3)] : S[s].more.length ? [...pick(es, 1), ...pick(S[s].more, 1)] : pick(es, 2);
+  add(`<div>${lines(pp ? 'محاكاة الاختبار: ٤٠ درجة // ١٥ اختياري + ٨ صح وخطأ + ٨ أكمل الفراغ + ٣ مسائل // جهّز ورقة وقلم' : 'محاكاة الاختبار: ٤٠ درجة // ١٦ اختياري + ١٠ صح وخطأ + ٢ مقالي // جهّز ورقة وقلم')}</div>`); await g('g_mock', r); await press1('ابدأ الاختبار', r); busyMic(true);
+  let left = M.min * 60; const clock = setInterval(() => { if (r !== run) return clearInterval(clock); if (!paused && left > 0) left--; $('#title').textContent = `محاكاة ${SUB[s]} · ${ar(String(Math.floor(left / 60)).padStart(2, '0'))}:${ar(String(left % 60).padStart(2, '0'))}`; }, 1000);
+  const N = qs.length + tf.length + w.length, res = await quiz(qs, r, { hints: false, n: N }); let A = res.first, B = 0, C = 0, D = 0; const bad = [], miss = [];
   for (const [i, x] of tf.entries()) { bar((qs.length + i) / N); await truth(x, r, false) ? B++ : bad.push(x); }
-  for (const [i, x] of w.entries()) { bar((qs.length + tf.length + i) / N); C += Math.round(await essay(x, r, false) * 14) / 2; }
-  clearInterval(clock); busyMic(false); lock(false); $('#title').textContent = 'محاكاة ' + SUB[s]; const total = A + B + C, pc = Math.round(total / 40 * 100), key = s + '-mock'; P.exam[key] = Math.max(P.exam[key] || 0, pc); save(); wipe(); bar(1); $('#pause').hidden = true; now = { l: L[0], i: 0 };
-  const weak = [...new Set([...res.wrong.map(x => x.l), ...bad.map(x => x.l)])], good = total >= 38, row = (t, a, b) => `<div><span>${t}</span><b>${ar(a)} من ${ar(b)}</b></div>`;
-  const d = add(`<div class="score"><strong class="${good ? 'g' : 'y'}">${ar(total)}<small> من ٤٠</small></strong><div class="parts">${row('اختياري', A, 16)}${row('صح وخطأ', B, 10)}${row('مقالي', C, 14)}</div><p>${good ? 'ممتاز! أنت جاهز للاختبار.' : 'هدفنا ٣٨ من ٤٠. نراجع أخطاءك، ثم تعيد المحاكاة بأسئلة جديدة.'}</p></div><div class="row"></div>`);
+  for (const [i, x] of w.entries()) { bar((qs.length + tf.length + i) / N); const v = await essay(x, r, false); if (v < 1) miss.push(x); if (x.fill) D += v == 1 ? 1 : 0; else C += Math.round(v * M.pt * 2) / 2; }
+  clearInterval(clock); busyMic(false); lock(false); $('#title').textContent = 'محاكاة ' + SUB[s]; const total = A + B + C + D, pc = Math.round(total / 40 * 100), key = s + '-mock'; P.exam[key] = Math.max(P.exam[key] || 0, pc); save(); wipe(); bar(1); $('#pause').hidden = true; now = { l: L[0], i: 0 };
+  const weak = [...new Set([...res.wrong.map(x => x.l), ...bad.map(x => x.l), ...miss.map(x => x.l)].filter(Boolean))].slice(0, 5), good = total >= 38, row = (t, a, b) => `<div><span>${t}</span><b>${ar(a)} من ${ar(b)}</b></div>`;
+  const d = add(`<div class="score"><strong class="${good ? 'g' : 'y'}">${ar(total)}<small> من ٤٠</small></strong><div class="parts">${row('اختياري', A, M.mc)}${row('صح وخطأ', B, M.tf)}${pp ? row('أكمل الفراغ', D, 8) + row('مسائل', C, 9) : row('مقالي', C, 14)}</div><p>${good ? 'ممتاز! أنت جاهز للاختبار.' : 'هدفنا ٣٨ من ٤٠. نراجع أخطاءك، ثم تعيد المحاكاة بأسئلة جديدة.'}</p></div><div class="row"></div>`);
   weak.forEach(l => { const b = document.createElement('button'); b.className = 'ghost'; b.textContent = l.t; b.onclick = () => lesson(l); d.lastElementChild.append(b); });
-  if (weak.length) main('نراجع أخطائي', () => fixes(s, res.wrong, bad)); else main('رجوع للحصص', () => home()); if (good) yay(d.querySelector('strong')); await g(good ? 'g_high' : 'g_low', r);
+  if (weak.length || miss.length) main('نراجع أخطائي', () => fixes(s, res.wrong, bad, miss)); else main('رجوع للحصص', () => home()); if (good) yay(d.querySelector('strong')); await g(good ? 'g_high' : 'g_low', r);
 });
-const fixes = guard(async (s, wrong, bad) => { const r = enter('مراجعة أخطائي', s); now = { l: (wrong[0] || bad[0]).l, i: 0 }; for (const x of bad) await truth(x, r, true); if (wrong.length) await quiz(wrong, r, { hints: true }); stamp('راجعت كل أخطائك', 'الحين أعد المحاكاة، وبتشوف الفرق'); main('أعد المحاكاة', () => mock(s)); });
+const fixes = guard(async (s, wrong, bad, miss = []) => { const r = enter('مراجعة أخطائي', s); now = { l: (wrong[0] || bad[0] || miss[0]).l || S[s].lessons[0], i: 0 }; for (const x of bad) await truth(x, r, true); for (const x of miss) await essay(x, r, true); if (wrong.length) await quiz(wrong, r, { hints: true }); stamp('راجعت كل أخطائك', 'الحين أعد المحاكاة، وبتشوف الفرق'); main('أعد المحاكاة', () => mock(s)); });
 
 
 /* ---------- زر السؤال: صوت بصوت ----------
