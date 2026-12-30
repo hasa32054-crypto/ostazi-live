@@ -100,6 +100,11 @@ button:active{transform:scale(.97)}:focus-visible{outline:3px solid #0a6ea8;outl
 .stp{display:flex;gap:14px;align-items:flex-start;padding:10px 14px;border:2.5px solid #ffffff24;border-radius:18px;margin-block:8px;font-size:max(1em,17px);opacity:.55;transition:opacity .3s,border-color .3s}.stp>i{font-style:normal;flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#ffffff24;font-size:.8em}.stp.cur{opacity:1;border-color:var(--y)}.stp.cur>i{background:var(--y);color:#23372f}
 .stp.good,.stp.fixed{opacity:1}.stp.good{border-color:var(--g)}.stp.good>i{background:var(--g);color:#12302a}.stp.fixed{border-color:#ffd9a0}.stp.fixed>i{background:#ffd9a0;color:#23372f}.stp small,.sol button small{display:block;font:600 .72em/1.5 var(--ui);color:var(--y)}.stp .ln{margin:0}
 .say1{font-size:.86em}.beat:has(.end .idk),.beat:has(.end)+.idk{padding-bottom:84px}.beat:has(.end):has(.idk) .stamp{width:min(18vh,120px);height:auto}.beat:has(.end):has(.idk){padding-bottom:84px}.beat:has(.end) .idk{min-height:46px;margin-top:8px;font-size:17px}
+.brk .bell{font-style:normal;font-size:3em;display:inline-block;transform-origin:50% 10%}.brk strong{line-height:1.35}
+.fix .q{font-size:.72em;margin-block:10px}
+.shout{position:absolute;z-index:7;bottom:calc(100% + 4px);inset-inline-start:92px;padding:9px 18px;border-radius:20px 20px 20px 4px;background:#fffdf6;color:#17313a;font:800 clamp(17px,2.2vw,22px)/1.4 var(--ui);box-shadow:0 8px 24px #0b2b3a40;animation:pop .35s var(--spring) both;pointer-events:none;white-space:nowrap}
+.gift small{display:block;font:600 .85em/1.5 var(--ui);color:var(--y)}
+@media(prefers-reduced-motion:reduce){.shout{animation:none}}
 </style>
 </head>
 <body>
@@ -252,10 +257,10 @@ footer.rights{text-align:center;font-size:13px;color:var(--soft);margin-top:46px
     <button class="big" id="ask"></button></footer>
 </div>
 
-<script src="data-math.js?v=97887602ee"></script><script src="data-science.js?v=97887602ee"></script><script src="data-arabic.js?v=97887602ee"></script><script src="data-english.js?v=97887602ee"></script>
-<script src="notify.js?v=97887602ee"></script><script src="data-exam.js?v=97887602ee"></script><script src="en.js?v=97887602ee"></script><script src="voice.js?v=97887602ee"></script><script src="figures.js?v=97887602ee"></script><script src="app.js?v=97887602ee"></script>
+<script src="data-math.js?v=8e6d27c9d0"></script><script src="data-science.js?v=8e6d27c9d0"></script><script src="data-arabic.js?v=8e6d27c9d0"></script><script src="data-english.js?v=8e6d27c9d0"></script>
+<script src="notify.js?v=8e6d27c9d0"></script><script src="data-exam.js?v=8e6d27c9d0"></script><script src="en.js?v=8e6d27c9d0"></script><script src="voice.js?v=8e6d27c9d0"></script><script src="figures.js?v=8e6d27c9d0"></script><script src="app.js?v=8e6d27c9d0"></script>
 <script>
-{ const V = '97887602ee', look = async () => { const c = document.querySelector('#class'); if (document.hidden || (c && !c.hidden)) return; try { const n = (await (await fetch('version.txt?t=' + Date.now(), { cache: 'no-store' })).text()).trim(); if (/^[0-9a-f]{10}$/.test(n) && n != V && sessionStorage.up != n) { sessionStorage.up = n; location.replace(location.pathname + '?u=' + n); } } catch {} };
+{ const V = '8e6d27c9d0', look = async () => { const c = document.querySelector('#class'); if (document.hidden || (c && !c.hidden)) return; try { const n = (await (await fetch('version.txt?t=' + Date.now(), { cache: 'no-store' })).text()).trim(); if (/^[0-9a-f]{10}$/.test(n) && n != V && sessionStorage.up != n) { sessionStorage.up = n; location.replace(location.pathname + '?u=' + n); } } catch {} };
   look(); setInterval(look, 6e4); document.addEventListener('visibilitychange', look); addEventListener('click', () => setTimeout(look, 1500)); }
 </script>
 </body>
