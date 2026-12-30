@@ -277,7 +277,7 @@ t Victor has played ___ he was three. @ Victor has played ___ he was three. @ fo
 x الفخ: I collection stamps. لا! الفعل بدون ion. @ I collection ✗ // I collect stamps ✓ // stamps = طوابع
 m نحولها كاملة. reflect، يفكر أو ينعكس: reflection. react، يتفاعل: reaction. educate: education. @ reflect ينعكس → reflection انعكاس // react يتفاعل → reaction ردّ فعل // educate يعلّم → education تعليم
 g وفي الجملة: قبل الاسم تجي a أو an أو the أو my. my collection. وبعد I تجي الفعل. I collect. @ my / the / a → collection // I → collect
-j invite → ___ @ inviter | inviting | *invitation | invited @ → @ 13 @ السهم يقول: حوّل الفعل إلى اسم. invite يعني يدعو. | inviting وinvited أفعال. أشطبهم. | والاسم آخره ion. invitation، يعني دعوة!
+j invite → دعوة: ___ @ inviter | inviting | *invitation | invited @ → @ 13 @ السهم يقول: حوّل الفعل إلى اسم. invite يعني يدعو. | inviting وinvited أفعال. أشطبهم. | والاسم آخره ion. invitation، يعني دعوة!
 q collect → مجموعة: ___ @ collecting | *collection | collector | collected @ زيد ion. @ collect + ion @ collect يعني يجمع. ونبي كلمة مجموعة.
 q I got an ___ to the party. @ inviter | invited | *invitation | inviting @ بعد an نبي اسم. @ invitation دعوة (inviter هو الشخص الداعي) @ جتني بطاقة دعوة للحفلة. نبي كلمة دعوة.
 q What instrument does Victor play? // instrument = آلة موسيقية @ drums | *the violin | piano | oud @ له أوتار وقوس. @ violin كمان @ في القصة، فيكتور وش يعزف؟

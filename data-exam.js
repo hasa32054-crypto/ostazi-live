@@ -498,7 +498,7 @@ window.WRITE = `
 ~ركّب كلمة: كرسي | ch=تش | air=إير
 @e0
 وش يسوي علي الحين؟ | Ali=علي | is playing=يلعب الآن | football=كرة القدم | now.=الآن
-ووش يسوي كل يوم؟ | Ali=علي | plays=يلعب دائمًا | football=كرة القدم | every day.=كل يوم
+ووش يسوي كل يوم؟ | Ali=علي | plays=يلعب (عادةً) | football=كرة القدم | every day.=كل يوم
 @e0b
 علي أطول من عمر | Ali=علي | is=يكون | taller=أطول | than=من | Omar.=عمر
 علي الأطول من بين الكل | Ali=علي | is=يكون | the tallest=الأطول | boy.=ولد
