@@ -72,6 +72,23 @@ button:active{transform:scale(.97)}:focus-visible{outline:3px solid #0a6ea8;outl
 .tally{position:relative;display:inline-block;letter-spacing:.08em;margin-inline:.15em;direction:ltr}.tally::after{content:'';position:absolute;inset-inline:-3px;top:50%;height:2.5px;border-radius:2px;background:currentColor;transform:rotate(-14deg)}
 
 .qf .bars{height:128px}.qf .fig svg{max-height:200px}.qf .fig{margin-block:4px}
+
+/* كتابة الإنجليزي قطعة قطعة */
+.want{font-size:1.02em;line-height:1.5;color:var(--y);font-weight:700}.tip{font:600 .6em/1.6 var(--ui);color:var(--dim)}
+.brickline{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;min-height:76px;padding:12px;border:3px dashed var(--line);border-radius:18px;margin-block:10px}.brickline.done{border:3px solid var(--g);background:#8fe08a1c}
+.bricks{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.bricks button,.brick{display:inline-grid;justify-items:center;gap:0;padding:8px 14px;border-radius:14px;font-size:.78em;line-height:1.35}.bricks button{min-height:64px;background:#ffffff14;border:2px solid #ffffff40;color:var(--w)}.brick{padding:4px 6px;animation:pop .3s var(--spring) both}
+.bricks b,.brick b{font-weight:700}.bricks em,.brick em{font:600 .72em/1.5 var(--ui);color:var(--y)}.bricks button:disabled{opacity:.18}.bricks .next{border-color:var(--y);background:#ffdf6b2e;animation:lamp .5s var(--spring) both}.bricks .nope{animation:nope .35s var(--out)}@keyframes nope{25%{transform:translateX(-7px)}60%{transform:translateX(6px)}}
+.para{display:grid;gap:12px;font-size:.8em}.para small{font:600 .76em/1.5 var(--ui);color:var(--y)}.para p{margin:0;text-align:left;cursor:pointer}.tip{margin-top:14px}.starts{display:grid;grid-template-columns:1fr 1fr;gap:2px 18px;direction:ltr;margin-block:8px;font-size:.72em}.starts small{grid-column:1/-1;direction:rtl;font:600 .85em/1.6 var(--ui);color:var(--dim)}.starts p{margin:0;text-align:left;color:var(--s)}
+
+/* «ما عرفت»، وفخ الاختبار */
+.idk{display:block;margin:14px auto 4px;min-height:52px;padding:8px 26px;border-radius:99px;border:2.5px solid #ffffff66;background:#ffffff14;color:var(--w);font:700 19px var(--ui);animation:pop .45s var(--spring) both}
+.trapin{display:grid;justify-items:center;gap:6px;text-align:center;margin:auto}.trapin i{font-style:normal;font-size:2.2em;animation:lamp .5s var(--spring) both}.trapin strong{font-size:1.5em;color:var(--y);line-height:1.35}.trapin span{color:var(--r);font-weight:700}
+.tapme button:not(:disabled){border-color:var(--y)}
+.beat:has(.paper),.beat:has(.sol),.beat:has(.brickline),.beat:has(.para){padding-bottom:84px}
+/* الغلط لونه هادي، بدون أحمر ولا شطب عنيف */
+#opts .no{border-color:#ffd9a0;color:#ffe9c9;text-decoration:none;opacity:.6;animation:none}
+#opts .cut::before{background:#ffd9a0;height:3px}
 </style>
 </head>
 <body>

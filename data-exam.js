@@ -124,7 +124,7 @@ w اكتب ٠٫٣٥ في صورة كسر اعتيادي في أبسط صورة. 
 @m17b
 + [١/٤] = ٠٫٢٥
 - [٢/٥] = ٠٫٢٥ @ [٢/٥] = [٤/١٠] = ٠٫٤
-w اكتب [٣/٥] في صورة كسر عشري. @ أجعل المقام ١٠ ← أضرب البسط والمقام في ٢ | [٣/٥] = [٦/١٠] | الناتج ← ٠٫٦
+w اكتب [٩/٢٠] في صورة كسر عشري. @ أجعل المقام ١٠٠ ← أضرب البسط والمقام في ٥ | [٩/٢٠] = [٤٥/١٠٠] | الناتج ← ٠٫٤٥
 @m18
 + نقيس المسافة بين مدينتين بالكيلومتر.
 - نقيس طول القلم بالمتر. @ بالسنتمتر.
@@ -144,11 +144,11 @@ w حوّل: ٣٫٥ م إلى سم، و ٤٢٠٠ مل إلى لتر. @ من كب�
 @x1
 + التمثيل بالخطوط مناسب لشيء يتغير مع الوقت.
 - العبارة ٨ + ٦ عبارة جبرية. @ عبارة عددية، لأن ما فيها حرف.
-w قطع سالم ٣ كلم يوم الأحد، و٥ يوم الاثنين، و٨ يوم الثلاثاء، و١٢ يوم الأربعاء. إذا استمر النمط، كم يقطع يوم الخميس؟ @ الزيادة: +٢ ، +٣ ، +٤ | الزيادة التالية ← +٥ | ١٢ + ٥ = ١٧ كلم
+w قطع سالم ٢ كلم يوم الأحد، و٥ يوم الاثنين، و٩ يوم الثلاثاء، و١٤ يوم الأربعاء. إذا استمر النمط، كم يقطع يوم الخميس؟ @ الزيادة: +٣ ، +٤ ، +٥ | الزيادة التالية ← +٦ | ١٤ + ٦ = ٢٠ كلم
 @x2
 + ٣ كجم = ٣٠٠٠ جم
 - ثلثا العدد ٣٠ هو ١٥ @ ٣٠ ÷ ٣ = ١٠ ، ١٠ × ٢ = ٢٠
-w كتلة خروف ٥٠ كجم، وكتلة عصفور ٣٠ جم. بكم جرامًا تزيد كتلة الخروف؟ @ ٥٠ × ١٠٠٠ = ٥٠٠٠٠ جم | ٥٠٠٠٠ − ٣٠ = ٤٩٩٧٠ جم
+w كتلة خروف ٥٠ كجم، وكتلة عصفور ٣٠ جم. بكم جرامًا تزيد كتلة الخروف على كتلة العصفور؟ @ ٥٠ × ١٠٠٠ = ٥٠٠٠٠ جم | ٥٠٠٠٠ − ٣٠ = ٤٩٩٧٠ جم
 `,
 science: `
 @s0
@@ -350,102 +350,102 @@ english: `
 @eA
 + نقول: She is my sister.
 - نقول: They is happy. @ They are happy.
-w أكمل ثم اكتب الجملة (am / are): 1) I ___ happy. 2) They ___ in the school. @ أنا = I وصديقها am ← I am happy. | هم = They وصديقها are ← They are in the school.
+w أكمل ثم اكتب الجملتين // am / are // I ___ happy. // They ___ in the school. @ مع I نكتب am // I am happy. | مع They نكتب are // They are in the school.
 @eB
 + الحرفان sh ينطقان: ش
 - الحرفان ph ينطقان: ب @ ph = ف ، مثل phone
-w اكتب كلمة فيها sh وكلمة فيها ch، مع المعنى. @ sh مثل: fish سمكة | ch مثل: chair كرسي
+w اكتب كلمة فيها sh، وكلمة فيها ch @ sh تنطق ش // fish = سمكة | ch تنطق تش // chair = كرسي
 @e0
 + كلمة now تعني الآن، ويأتي معها ing
 - نقول: She ride her bike every day. @ She rides (نزيد s مع she)
-w اختر (is playing / plays): 1) Ali ___ football now. 2) Ali ___ football every day. @ now يعني الآن ← is + ing: Ali is playing football now. | every day يعني كل يوم، وعلي واحد ← Ali plays football every day.
+w اختر ثم اكتب // is playing / plays // Ali ___ football now. // Ali ___ football every day. @ now يعني الآن // Ali is playing football now. | every day يعني كل يوم // Ali plays football every day.
 @e0b
 + نقول: My car is faster than your car.
 - نقول: She is the taller of all. (of all = من الكل) @ the tallest (مع the نستخدم est)
-w اختر (taller / tallest): 1) Ali is ___ than Omar. 2) Ali is the ___ boy. @ مع than نزيد er ← Ali is taller than Omar. | مع the نزيد est ← Ali is the tallest boy.
+w اختر ثم اكتب // taller / tallest // Ali is ___ than Omar. // Ali is the ___ boy. @ مع than نكتب er // Ali is taller than Omar. | مع the نكتب est // Ali is the tallest boy.
 @e0c
 + كلمة might تعني يمكن
 - نقول: I going to travel. @ I am going to travel. (نزيد am)
-w اختر (will / might / am going to): 1) I have a plan. I ___ travel. 2) I'm not sure. I ___ sleep. 3) I am sure. I ___ help you. @ plan يعني خطة ← I am going to travel. | not sure يعني غير متأكد ← I might sleep. | sure يعني متأكد ← I will help you.
+w اختر ثم اكتب // will / might / am going to // I have a plan. I ___ travel. // I'm not sure. I ___ sleep. // I am sure. I ___ help you. @ عندي خطة // I am going to travel. | مو متأكد // I might sleep. | متأكد // I will help you.
 @e1
 + نقول: Fish are eaten by sharks.
 - نقول: The tortoise are found in the desert. @ The tortoise is found (سلحفاة واحدة)
-w رتّب ثم اكتب (ابدأ بـ Insects = الحشرات): eaten / by birds / are / Insects @ أبدأ بالشيء، وحرفه كبير ← Insects | جمع ← are | ثم الباقي ← Insects are eaten by birds.
+w رتّب الكلمات واكتب الجملة // eaten / by birds / are / Insects @ نبدأ بالحشرات، وحرفها كبير // Insects | الحشرات كثيرة، يعني are // Insects are | ونكمل // Insects are eaten by birds.
 @e2
 + كلمة where تستخدم للمكان
 - نقول: The nest is who birds sleep. @ The nest is where birds sleep. (العش مكان)
-w رتّب ثم اكتب (ابدأ بالمكان The desert = الصحراء): camels / The desert / where / is / live @ المكان أولًا ← The desert | ثم is where | ثم مين ووش يسوي ← The desert is where camels live.
+w رتّب الكلمات واكتب الجملة // camels / The desert / where / is / live @ نبدأ بالمكان // The desert | بعده is where // The desert is where | ونكمل // The desert is where camels live.
 @e9
 + معنى desert: صحراء
 - أسماك القرش sharks تعيش في الغابة @ sharks live in water (في الماء)
-w أجب بجملة كاملة (desert / water / forest): Where do camels live? @ where تسأل عن المكان: أين تعيش الجمال؟ | أعيد كلمات السؤال ← Camels live | أكمل بالمكان ← Camels live in the desert.
+w أجب بجملة كاملة // Where do camels live? @ السؤال: أين تعيش الجمال؟ // Camels live | نكمل بالمكان // Camels live in the desert.
 @e3
 + لا نضع will بعد if مباشرة
 - نقول: If you will fall, you will break your arm. @ If you fall (بدون will)
-w أكمل (stay home = أبقى في البيت / play = ألعب): If it rains, I will ___ @ الجزء الأول شرط: إذا أمطرت | بعد will فعل عادي بدون زيادة | مثال ← If it rains, I will stay home.
+w أكمل الجملة // If it rains, I will ___ @ بعد will فعل عادي بدون زيادة // stay home = أبقى في البيت | الجملة كاملة // If it rains, I will stay home.
 @e4
 + نقول: a few eggs لأن البيض يُعد
 - نقول: a few milk @ a little milk (الحليب لا يُعد)
-w ضع a few أو a little: 1) ___ apples (تفاح) 2) ___ salt (ملح) 3) ___ cookies (بسكوت) @ التفاح يُعد ← a few apples | الملح لا يُعد ← a little salt | البسكويت يُعد ← a few cookies
+w اكتب a few أو a little // ___ apples // ___ salt // ___ cookies @ التفاح نقدر نعدّه // a few apples | الملح ما نقدر نعدّه // a little salt | البسكويت نقدر نعدّه // a few cookies
 @e10
 + كلمة writer تعني كاتب
 - كلمة helpful تعني مساعد (اسم شخص) @ helpful صفة: متعاون. والشخص: helper
-w اكتب من الفعل teach اسم الشخص، ثم ضعه في جملة. @ الشخص نزيد له er ← teacher | جملة ← My teacher is helpful.
+w حوّل الفعل إلى اسم الشخص، ثم ضعه في جملة // teach @ الشخص نزيد له er // teacher = معلم | الجملة // My teacher is helpful.
 @e5
 + نقول: for two years
 - نقول: since five days @ for five days (مدة ← for)
-w ضع for أو since: 1) ___ 2020 2) ___ three days 3) ___ Monday @ سنة محددة، بداية ← since 2020 | عدد أيام، مدة ← for three days | يوم محدد، بداية ← since Monday
+w اكتب for أو since // ___ 2020 // ___ three days // ___ Monday @ سنة، يعني نقطة بداية // since 2020 | مدة // for three days | يوم، يعني نقطة بداية // since Monday
 @e6
 + كلمة never تعني: أبدًا
 - نقول: I never have seen a pyramid. @ I have never seen a pyramid.
-w رتّب ثم اكتب (ابدأ بـ She = هي، وflown = طارت): never / has / She / flown @ مين أولًا ← She | has قبل never ← She has never | ثم الفعل ← She has never flown.
+w رتّب الكلمات واكتب الجملة // never / has / She / flown @ نبدأ بـ She // She | بعدها has never // She has never | ثم الفعل // She has never flown.
 @e11
 + من collect نكوّن: collection
 - نقول: I collection stamps. @ I collect stamps. (بعد I فعل)
-w حوّل إلى اسم: invent ، invite ، educate @ invent + ion ← invention اختراع | invite نحذف e ونزيد ation ← invitation دعوة | educate نحذف e ← education تعليم
+w حوّل كل فعل إلى اسم // invent // invite // educate @ نزيد ion // invention = اختراع | نحذف e ونزيد ation // invitation = دعوة | نحذف e ونزيد ion // education = تعليم
 @e7
 + بعد while يأتي was أو were مع ing
 - نقول: They was sleeping. @ They were sleeping. (كثير ← were)
-w اختر (was watching / rang): I ___ TV when the phone ___. @ الحدث الطويل ← was + ing: I was watching TV | الحدث القصير، ماضٍ ← the phone rang | الجملة ← I was watching TV when the phone rang.
+w اختر ثم اكتب // was watching / rang // I ___ TV when the phone ___. @ الحدث الطويل // I was watching TV | الحدث القصير // the phone rang | الجملة كاملة // I was watching TV when the phone rang.
 @e8
 + نستخدم who للإنسان
 - نقول: The car who is red. @ The car which is red. (السيارة شيء)
-w ضع who أو which: 1) The man ___ helped us 2) The book ___ I read @ الرجل إنسان ← The man who helped us | الكتاب شيء ← The book which I read
+w اكتب who أو which // The man ___ helped us // The book ___ I read @ الرجل إنسان، يعني who // The man who helped us | الكتاب شيء، يعني which // The book which I read
 @e12
 + كلمة firefighter تعني رجل إطفاء
 - إذا وصلتني رسالة غريبة أضغط الرابط @ لا أضغط، وأخبر أهلي. هذا phishing
-w كوّن كلمتين: fire (نار) / air (هوا) / truck (شاحنة) / plane (طيارة) @ fire + truck ← fire truck سيارة إطفاء | air + plane ← airplane طائرة
+w ركّب كلمتين // fire + truck // air + plane @ نار وشاحنة // fire truck = سيارة إطفاء | هواء وطائرة // airplane = طائرة
 @P
-w اكتب ثلاث جمل عن نفسك: اسمك، وعمرك، وماذا تحب. @ الاسم ← My name is Ali. | العمر ← I am eleven years old. | أحب ← I like football.
-w اكتب ثلاث جمل عن حيوان تحبه. @ ما هو؟ ← I like camels. | أين يعيش؟ ← Camels live in the desert. | صفه ← They are big and strong.
-w اكتب ثلاث جمل عن مهنة تحلم بها. @ المهنة ← I want to be a firefighter. | ماذا يعمل؟ ← Firefighters help people. | لماذا؟ ← They are very brave.
+w اكتب ٣ جمل عن نفسك: اسمك، وعمرك، ووش تحب @ اسمي // My name is Ali. | عمري // I am twelve years old. | أحب // I like football.
+w اكتب ٣ جمل عن حيوان تحبه @ وش هو؟ // I like camels. | وين يعيش؟ // Camels live in the desert. | كيف شكله؟ // They are big and strong.
+w اكتب ٣ جمل عن مهنة تحلم بها @ وش تبي تصير؟ // I want to be a firefighter. | وش يسوي؟ // Firefighters help people. | ليش تحبهم؟ // They are very brave.
 @w1
 + تبدأ الجملة الإنجليزية بحرف كبير وتنتهي بنقطة.
 - نكتب: Yesterday, I visit the beach. @ I visited (أمس يعني ماضٍ)
-w اكتب ٤ جمل عن الجمل وبيئته. ابدأ بـ The camel lives @ The camel lives in the desert. | The desert is hot and dry. | It eats plants. | It can walk on the sand.
+w اكتب ٤ جمل عن الجمل وبيئته // The camel lives … @ وين يعيش؟ // The camel lives in the desert. | كيف المكان؟ // The desert is hot and dry. | وش ياكل؟ // It eats plants. | وش يقدر يسوي؟ // It can walk on the sand.
 @w2
 + كلمة delicious تعني لذيذ.
 - ماضي eat هو eated. @ ماضي eat هو ate
-w اكتب ٤ جمل عن تجربتك مع الأكل. ابدأ بـ I love @ I love pizza. | Last week, I ate pizza with my family. | It was delicious. | I was happy.
+w اكتب ٤ جمل عن تجربتك مع الأكل // I love … @ وش تحب؟ // I love pizza. | متى أكلته، ومع مين؟ // Last week, I ate pizza with my family. | كيف طعمه؟ // It was delicious. | وش شعورك؟ // I was happy.
 @w3
 + عبارة used to لشيء كان في الماضي وتغيّر.
 - نقول: I used to played football. @ I used to play football. (الفعل بعد to بدون زيادة)
-w اكتب رسالة لصديقك عن هواياتك (قبل والآن). ابدأ بـ Hi Ali @ Hi Ali, | I used to play video games. | Now, I like reading. | What do you like?
+w اكتب رسالة لصديقك عن هواياتك، قبل والآن // Hi Ali, … @ السلام // Hi Ali, | قبل // I used to play video games. | الحين // Now, I like reading. | سؤال في الآخر // What do you like?
 @w4
 + كلمة message تعني رسالة.
 - نقول: Yesterday, I open the door. @ I opened (أمس يعني ماضٍ)
-w اكتب ٤ جمل عن رسالة غريبة وصلتك. ابدأ بـ Yesterday, I got @ Yesterday, I got a message. | It said: Open the door! | I opened the door and found a gift. | I was happy.
+w اكتب ٤ جمل عن رسالة غريبة وصلتك // Yesterday, I got … @ وش وصلك؟ // Yesterday, I got a message. | وش مكتوب فيها؟ // It said: Open the door! | وش سويت؟ // I opened the door and found a gift. | وش شعورك؟ // I was happy.
 `
 };
 // محاكاة على شكل ورقة الأستاذ
 window.PAPER = {
 math: `
 ? اكتب ٣^٤ في صورة حاصل ضرب العامل في نفسه: @ ٤ × ٤ × ٤ | *٣ × ٣ × ٣ × ٣ | ٣ × ٤ | ١٢ @ الأس يقول كم مرة نكرر الأساس. @ m2
-? قطعت سارة ٣ كلم الأحد، و٥ الاثنين، و٨ الثلاثاء، و١٢ الأربعاء. إذا استمر النمط، كم تقطع الخميس؟ @ *١٧ | ١٦ | ١٥ | ٢٠ @ الزيادة ٢ ثم ٣ ثم ٤ ثم ٥ ← ١٢ + ٥ = ١٧ @ x1
+? قطعت سارة ٥ كلم الأحد، و٧ الاثنين، و١٠ الثلاثاء، و١٤ الأربعاء. إذا استمر النمط، كم تقطع الخميس؟ @ ١٨ | ١٧ | ٢٠ | *١٩ @ الزيادة ٢ ثم ٣ ثم ٤ ثم ٥ ← ١٤ + ٥ = ١٩ @ x1
 ? ما التمثيل الأنسب لدرجات الحرارة خلال أسبوع؟ @ الأعمدة | *الخطوط | النقاط | الجدول @ شيء يتغير مع الوقت ← الخطوط @ m6
-? ما التمثيل الأنسب لعرض الرياضات المفضلة لدى طلاب الفصل؟ @ *الأعمدة | الخطوط | القطاع | الأهرام @ نقارن بين أشياء ← الأعمدة @ m6
+? ما التمثيل الأنسب لعرض الرياضات المفضلة لدى طلاب الفصل؟ @ *الأعمدة | الخطوط | النقاط على خط الأعداد | الوسيط @ نقارن بين أشياء ← الأعمدة @ m6
 ? ثمن القلم ٣ ريالات، والدفتر ٥، والمسطرة ٢. العبارة التي تمثل ثمن ٤ أقلام ودفترين و٣ مساطر: @ ٤ + ٢ + ٣ | *٤ × ٣ + ٢ × ٥ + ٣ × ٢ | ٣ + ٥ + ٢ | ٤ × ٥ + ٢ × ٣ @ العدد × الثمن لكل نوع، ثم نجمع @ m3
-? حدد العبارة المختلفة عن العبارات الثلاث الأخرى: @ ٥س | *٩ + ٤ | أ + ٧ | س ص @ الوحيدة بدون حرف @ x1
+? حدد العبارة المختلفة عن العبارات الثلاث الأخرى: @ ٥س | *٩ + ٤ | أ + ٧ | ٣ص @ الوحيدة بدون حرف @ x1
 ? من الرسم، أي حيوانين عمرهما متساوٍ؟ ## bars قط:15,أرنب:9,كلب:15,حصان:25 @ *القط والكلب | الأرنب والحصان | القط والأرنب | الكلب والحصان @ ١٥ و ١٥ @ m6
 ? من الرسم، كم طالبًا معه أقل من ٨ ريالات؟ ## dots 5,5,6,7,7,8,8,8,9 @ ٣ | *٥ | ٦ | ٨ @ ٥ مرتين، ٦ مرة، ٧ مرتين ← ٥ طلاب @ m6b
 ? القياسات: ١٢ ، ٧ ، ٩ ، ١٢ ، ٥ ، ١٢ ، ١٥. أي مقياسين متساويان؟ @ *المنوال والوسيط | المدى والوسيط | المدى والمنوال | المتوسط والمدى @ الترتيب ٥ ، ٧ ، ٩ ، ١٢ ، ١٢ ، ١٢ ، ١٥ ← الوسيط ١٢ والمنوال ١٢ @ m8
@@ -464,27 +464,111 @@ math: `
 + من الرسم، رصيد نورة في الشهر الثالث ٢٠٠ ## trend الأول:100,الثاني:150,الثالث:200,الرابع:250 @ m6
 - الصيغة التحليلية للعدد ٤٢٫٠٠٨ هي (٤ × ١٠٠) + (٢ × ١٠) + (٨ × ٠٫٠٠١) @ الصحيح: (٤ × ١٠) + (٢ × ١) + (٨ × ٠٫٠٠١) @ m9
 - ٧٫٠٠٥ أكبر من ٧٫٠٥ @ ٧٫٠٠٥ أصغر، لأن ٧٫٠٥ = ٧٫٠٥٠ @ m9b
-- ناتج ٠٫٦ ÷ ٠٫٠٢ = ٣ @ ٦٠ ÷ ٢ = ٣٠ @ m13b
+- [٣/٥] أصغر من [١/٢] @ [٣/٥] = [٦/١٠] و [١/٢] = [٥/١٠] ، فـ [٣/٥] أكبر @ m16b
 + بيع ٨٫٥ آلاف كتاب و ٣٫٢ آلاف مجلة، فالفرق بينهما ٥٫٣ آلاف. @ m11
 + القاسم المشترك الأكبر للعددين ٤٢ و ٥٦ هو ١٤ @ m14
-- [١٢/١٨] في أبسط صورة هو [٦/٩] @ أبسط صورة [٢/٣] @ m14b
+- [١١/٢٠] في صورة كسر عشري هو ٠٫١١ @ [١١/٢٠] = [٥٥/١٠٠] = ٠٫٥٥ @ m17b
 + المضاعف المشترك الأصغر للعددين ٦ و ٨ هو ٢٤ @ m16
 - ٣ كلم = ٣٠٠ م @ ٣ كلم = ٣٠٠٠ م @ m19
-= عددان أوليان مجموعهما ٢٤ هما ... @ ٥ + ١٩ = ٢٤ ✓ (ويصح أيضًا ٧ + ١٧ أو ١١ + ١٣) @ m1
+= عددان أوليان مجموعهما ٢٤، أحدهما ٥، والآخر هو ... @ ٢٤ − ٥ = ١٩ ، و ١٩ عدد أولي ✓ @ m1
 = وفّر سالم ١٢٠ ريالًا، ونواف ٨٥، وفهد ٦٤. يزيد ما وفره سالم ونواف معًا على ما وفره فهد بمقدار ... @ ١٢٠ + ٨٥ = ٢٠٥ | ٢٠٥ − ٦٤ = ١٤١ ريالًا @ n21
 = ألوان السيارات: ب س ف ب س ب ف ب س ب // ب = أبيض ، س = أسود ، ف = فضي // تزيد البيضاء على السوداء بمقدار ... @ البيضاء ٥ ، السوداء ٣ | ٥ − ٣ = ٢ @ n21
-= سعر الكيلو ٠٫٤٦٨ ريال. السعر مقربًا إلى أقرب هللة هو ... @ الهللة جزء من مئة | ٠٫٤٦٨ ← ٠٫٤٧ ريال @ m10
-= توفر ريم ٢٥ ريالًا كل أسبوع. العبارة التي تمثل ما توفره في ن أسبوع هي ... @ ٢٥ × ن ← ٢٥ن @ m4
-= كتاب من ٣٠ صفحة. قرأ ماجد [٢/٣] منه، وقرأ ياسر ١٨ صفحة. من قرأ أكثر؟ ... @ ٣٠ ÷ ٣ = ١٠ | ١٠ × ٢ = ٢٠ صفحة | ماجد أكثر، لأن ٢٠ أكبر من ١٨ @ x2
+= سعر الكيلو ٠٫٤٦٨ ريال. السعر مقربًا إلى أقرب هللة هو ... ريال @ الهللة جزء من مئة | ٠٫٤٦٨ ← ٠٫٤٧ ريال @ m10
+= توفر ريم ٢٥ ريالًا كل أسبوع. العبارة التي تمثل ما توفره في عدد ن من الأسابيع هي ... @ ٢٥ × ن ← ٢٥ن @ m4
+= كتاب من ٤٠ صفحة. قرأ ماجد [٣/٤] منه، وقرأ ياسر ٢٨ صفحة. من قرأ أكثر؟ ... @ ٤٠ ÷ ٤ = ١٠ | ١٠ × ٣ = ٣٠ صفحة | ماجد أكثر، لأن ٣٠ أكبر من ٢٨ @ x2
 = ٤ كلم = ... سم @ ٤ × ١٠٠٠ = ٤٠٠٠ م | ٤٠٠٠ × ١٠٠ = ٤٠٠٠٠٠ سم @ m19
 = العدد الذي إذا ضربته في ٥ ثم أضفت ٩ يصبح ٤٤ هو ... @ ٤٤ − ٩ = ٣٥ | ٣٥ ÷ ٥ = ٧ @ x2
 = [٧/٤] في صورة عدد كسري = ... @ ٧ ÷ ٤ = ١ والباقي ٣ | ١ و [٣/٤] @ m15
 = المتوسط الحسابي للأعداد ٦ ، ٨ ، ١٠ ، ٤ هو ... @ المجموع ٢٨ | ٢٨ ÷ ٤ = ٧ @ m7
-! قدّر ناتج ٤٦٫٨ + ٢٣٫٤ بالحد الأدنى، ثم أوجد ناتج ١٢٫٣ × ٤ @ ٤٠ + ٢٠ = ٦٠ | ١٢٣ × ٤ = ٤٩٢ | نرجع خانة واحدة ← ٤٩٫٢ @ m10b
+! أ) قدّر ناتج ٤٦٫٨ + ٢٣٫٤ بالحد الأدنى. // ب) أوجد ناتج ١٢٫٣ × ٤ @ أ) ٤٠ + ٢٠ = ٦٠ | ب) ١٢٣ × ٤ = ٤٩٢ | نرجع خانة واحدة ← ٤٩٫٢ @ m10b
 ! رتّب تصاعديًا: ٣١٫٦ ، ٣١٫٠٦ ، ٣٢٫١ ، ٣١٫٦٥ @ نكمل بالأصفار: ٣١٫٦٠ ، ٣١٫٠٦ ، ٣٢٫١٠ ، ٣١٫٦٥ | الترتيب ← ٣١٫٠٦ ، ٣١٫٦ ، ٣١٫٦٥ ، ٣٢٫١ @ m9b
 ! كتلة فيل ٤٠٠٠ كجم، وكتلة عصفور ٢٠ جم. بكم جرامًا تزيد كتلة الفيل على كتلة العصفور؟ @ ٤٠٠٠ × ١٠٠٠ = ٤٠٠٠٠٠٠ جم | ٤٠٠٠٠٠٠ − ٢٠ = ٣٩٩٩٩٨٠ جم @ m18b
 ! اشترت أمل قميصين، ثمن الواحد ٢٩٫٩٥ ريالًا، و ٤ أقلام، ثمن الواحد ٤٫٧٥ ريالات. هل يكفيها ١٠٠ ريال؟ @ ٢ × ٣٠ = ٦٠ | ٤ × ٥ = ٢٠ | ٦٠ + ٢٠ = ٨٠ ← نعم، يكفيها ١٠٠ @ m10b
 ! أوجد القاسم المشترك الأكبر للعددين ٢٤ و ٣٦، ثم بسّط [٢٤/٣٦] @ القاسم المشترك الأكبر ١٢ | ٢٤ ÷ ١٢ = ٢ ، و ٣٦ ÷ ١٢ = ٣ | أبسط صورة [٢/٣] @ m14b
-! درجات خالد: ٨ ، ٦ ، ٩ ، ٦ ، ١١. أوجد المتوسط والوسيط والمنوال والمدى. @ المتوسط ← ٤٠ ÷ ٥ = ٨ | الوسيط ← ٨ | المنوال ← ٦ | المدى ← ١١ − ٦ = ٥ @ m8
+! درجات خالد: ٨ ، ٦ ، ٩ ، ٦ ، ١١. أوجد المتوسط والوسيط والمنوال والمدى. @ المتوسط ← ٤٠ ÷ ٥ = ٨ | الترتيب ٦ ، ٦ ، ٨ ، ٩ ، ١١ ← الوسيط ٨ | المنوال ← ٦ | المدى ← ١١ − ٦ = ٥ @ m8
 `
 };
+// كتابة الإنجليزي قطعة قطعة
+window.WRITE = `
+@eA
+وش تقول إذا أنت سعيد؟ | I=أنا | am=أكون | happy.=سعيد
+وين هم؟ | They=هم | are=يكونون | in=في | the school.=المدرسة
+@eB
+~ركّب كلمة: سمكة | fi=في | sh=ش
+~ركّب كلمة: كرسي | ch=تش | air=إير
+@e0
+وش يسوي علي الحين؟ | Ali=علي | is playing=يلعب الآن | football=كرة القدم | now.=الآن
+ووش يسوي كل يوم؟ | Ali=علي | plays=يلعب دائمًا | football=كرة القدم | every day.=كل يوم
+@e0b
+علي أطول من عمر | Ali=علي | is=يكون | taller=أطول | than=من | Omar.=عمر
+علي الأطول من بين الكل | Ali=علي | is=يكون | the tallest=الأطول | boy.=ولد
+@e0c
+عندك خطة. وش ناوي تسوي؟ | I=أنا | am going to=ناوي | travel.=أسافر
+مو متأكد. يمكن تنام | I=أنا | might=ربما | sleep.=أنام
+متأكد إنك بتساعده | I=أنا | will=سوف | help=أساعد | you.=أنت
+@e1
+مين ياكل الحشرات؟ الطيور | Insects=الحشرات | are eaten=تُؤكل | by=بواسطة | birds.=الطيور
+@e2
+الصحراء مكان تعيش فيه الجمال | The desert=الصحراء | is where=هي المكان حيث | camels=الجمال | live.=تعيش
+@e9
+أين تعيش الجمال؟ | Camels=الجمال | live=تعيش | in=في | the desert.=الصحراء
+@e3
+إذا أمطرت، وش بتسوي؟ | If=إذا | it rains,=أمطرت | I will=أنا سوف | stay home.=أبقى في البيت
+@e4
+كم تفاحة (نقدر نعدّها) | a few=عدد قليل من | apples=تفاح
+شوي ملح (ما نقدر نعدّه) | a little=القليل من | salt=ملح
+كم بسكوتة (نقدر نعدّها) | a few=عدد قليل من | cookies=بسكويت
+@e10
+~ركّب كلمة: معلّم | teach=يُدرّس | er=الشخص
+كيف معلمك؟ | My teacher=معلمي | is=يكون | helpful.=متعاون
+@e5
+من سنة ٢٠٢٠ (بداية) | since=منذ | 2020=٢٠٢٠
+كم المدة؟ ثلاثة أيام | for=لمدة | three days=ثلاثة أيام
+من يوم الاثنين (بداية) | since=منذ | Monday=الاثنين
+@e6
+عمرها ما ركبت طيارة | She=هي | has=قد | never=أبدًا | flown.=طارت
+@e11
+~ركّب كلمة: اختراع | invent=يخترع | ion=تصير اسم
+~ركّب كلمة: دعوة (نشيل e من invite) | invit=يدعو | ation=تصير اسم
+~ركّب كلمة: تعليم (نشيل e من educate) | educat=يعلّم | ion=تصير اسم
+@e7
+وش كنت تسوي لما رن الجوال؟ | I=أنا | was watching=كنت أشاهد | TV=التلفاز | when=عندما | the phone=الهاتف | rang.=رنّ
+@e8
+الرجل الذي ساعدنا (إنسان) | The man=الرجل | who=الذي، للإنسان | helped=ساعد | us=نا (نحن)
+الكتاب الذي قرأته (شيء) | The book=الكتاب | which=الذي، للشيء | I=أنا | read=قرأت
+@e12
+~ركّب كلمة: طائرة | air=هواء | plane=طائرة
+سيارة إطفاء | fire=نار | truck=شاحنة
+@P0
+وش اسمك؟ | My name=اسمي | is=يكون | Ali.=علي
+كم عمرك؟ | I am=أنا | twelve=١٢ | years old.=سنة من العمر
+وش تحب؟ | I=أنا | like=أحب | football.=كرة القدم
+@P1
+وش الحيوان اللي تحبه؟ | I=أنا | like=أحب | camels.=الجمال
+وين يعيش؟ | Camels=الجمال | live=تعيش | in=في | the desert.=الصحراء
+كيف شكله؟ | They=هم | are=يكونون | big=كبيرة | and=و | strong.=قوية
+@P2
+وش تبي تصير؟ | I=أنا | want to be=أريد أن أكون | a firefighter.=رجل إطفاء
+وش يسوي رجل الإطفاء؟ | Firefighters=رجال الإطفاء | help=يساعدون | people.=الناس
+ليش تحبهم؟ | They=هم | are=يكونون | very=جدًا | brave.=شجعان
+@w1
+وين يعيش الجمل؟ | The camel=الجمل | lives=يعيش | in=في | the desert.=الصحراء
+كيف الصحراء؟ | The desert=الصحراء | is=تكون | hot=حارة | and=و | dry.=جافة
+وش ياكل؟ | It=هو | eats=يأكل | plants.=النباتات
+وش يقدر يسوي؟ | It can=هو يقدر | walk=يمشي | on=على | the sand.=الرمل
+@w2
+وش أكلك المفضل؟ | I=أنا | love=أحب كثيرًا | pizza.=البيتزا
+متى أكلت، ومع مين؟ | Last week,=الأسبوع الماضي | I ate=أنا أكلت | pizza=البيتزا | with=مع | my family.=عائلتي
+كيف كان طعمه؟ | It=هو | was=كان | delicious.=لذيذًا
+وش كان شعورك؟ | I=أنا | was=كنت | happy.=سعيدًا
+@w3
+سلّم على صديقك | Hi=أهلًا | Ali,=علي
+وش كنت تسوي قبل؟ | I=أنا | used to=كنت (قبل) | play=ألعب | video games.=ألعاب الفيديو
+ووش تحب الحين؟ | Now,=الآن | I=أنا | like=أحب | reading.=القراءة
+اسأله عن هوايته | What=ماذا | do you=أنت | like?=تحب
+@w4
+وش وصلك أمس؟ | Yesterday,=أمس | I got=أنا وصلتني | a message.=رسالة
+وش مكتوب فيها؟ | It said:=مكتوب فيها | Open=افتح | the door!=الباب
+وش سويت؟ ووش لقيت؟ | I opened=أنا فتحت | the door=الباب | and=و | found=وجدت | a gift.=هدية
+وش كان شعورك؟ | I=أنا | was=كنت | happy.=سعيدًا
+`;

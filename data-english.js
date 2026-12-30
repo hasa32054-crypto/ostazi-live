@@ -132,7 +132,7 @@ b وقصة الوحدة: Fun in the Park. Oli وأخته Amber في الحديق
 m نحل سؤال كامل. How many types of homes does it describe? أهم كلمة: types، أنواع. نعد: water، desert، forest. ثلاثة. @ How many types of homes? // water, desert, forest // Three types. ✓
 r وكلمات السؤال: what وش، where وين، who مين، how many كم، why ليش. @ what ماذا // where أين // who من // how many كم // why لماذا
 j Camels live in the ___ @ water | *desert | forest | river @ Camels @ 03 @ camels، جمال. أغمض عيوني وأتخيل. وين الجمل؟ | في الموية؟ لا، يغرق! أشطب water وriver. | أشوفه بين الرمال. desert، صحراء!
-q Which environment (بيئة) is hot (حارة) and dry (جافة)? @ water | forest | *desert | river @ hot يعني حار. @ desert صحراء @ أي مكان حار وناشف؟
+q Which environment is hot and dry? // environment = بيئة ، hot = حارة ، dry = جافة @ water | forest | *desert | river @ hot يعني حار. @ desert صحراء @ أي مكان حار وناشف؟
 q Sharks live in ___ environments. @ desert-based | forest-based | *water-based | city @ shark قرش. @ water-based مائية @ القرش وين يعيش؟
 q What did Oli and Amber see in the park? @ a dinosaur | *a tortoise | a shark | a camel @ شكله مثل الديناصور، بس بطيء. @ tortoise سلحفاة @ في القصة، وش شافوا أولي وأمبر في الحديقة؟
 s q0,t0 | بنجهز شنطة لرحلة البر. حر، وما فيه موية. وش المكان؟ @ ☀️ + 🚱 @@ hot يعني حار، وdry يعني جاف. رمال، وجمال، وثعابين. @ hot حار ، dry جاف @@ هذي الصحراء، desert. @ 🏜️ desert
@@ -141,13 +141,13 @@ s q1 | نرتب الحيوانات في بيوتها. القرش وين يسبح
 s * | في الحديقة، بنت صغيرة شافت شي أخضر، له راس طويل. خافت وقالت: ديناصور! @ 😱 dinosaur? @@ قال أخوها: طالعي ظهره، عليه قوقعة، ويمشي ببطء. @ قوقعة + بطيء @@ سلحفاة! tortoise. القصة كلها عن هالغلطة. @ 🐢 tortoise
 # w1|الكتابة: حيوان وبيئته، ورحلة|١٨
 k lives,hot,visited
-b يجيك: اكتب عن حيوان وبيئته. أربع جمل تكفي. @ animal ← حيوان // environment ← بيئة
-g الأولى: وين يعيش؟ The camel lives in the desert. @ The camel lives in the desert.
+b يجيك: اكتب عن حيوان وبيئته. أربع جمل تكفي. @ animal ← حيوان // environment ← بيئة // trip ← رحلة
+g الأولى: وين يعيش؟ The camel lives in the desert. @ The camel lives in the desert. // الجمل واحد ← live + s
 g الثانية: كيف المكان؟ The desert is hot and dry. @ The desert is hot and dry.
 g الثالثة: وش ياكل؟ It eats plants. @ It eats plants.
-g والرابعة: وش يقدر يسوي؟ It can walk on the sand. @ It can walk on the sand.
+g والرابعة: وش يقدر يسوي؟ It can walk on the sand. @ It can walk on the sand. // بعد can الفعل بدون s
 t جرّب. وين تعيش السمكة؟ @ The fish ___ in the sea. @ *lives | live @ واحدة ← lives @@ السمكة وحدة. نزيد s. @ The fish lives in the sea.
-m ورحلتك؟ أمس، يعني ماضي. Yesterday, I visited the beach. We played and ate lunch. I was happy. @ Yesterday, I visited the beach. // We played and ate lunch. // I was happy.
+m ورحلتك؟ أمس، يعني ماضي. Yesterday, I visited the beach. We played and ate lunch. I was happy. @ Yesterday, I visited the beach. // We played and ate lunch. // I was happy. // الماضي: visited ، played ، ate
 x الفخ: تنسى الحرف الكبير في البداية، والنقطة في النهاية. @ the camel lives ✗ // The camel lives. ✓
 q The camel ___ in the desert. @ live | *lives | living | are live @ الجمل واحد. @ The camel واحد ← lives @ الجمل واحد، ويعيش هناك دايم. وش الفعل؟
 s t0,q0,* | الفقرة مثل الليغو. ما تبنيها مرة وحدة. @ 🧱 جملة + جملة + جملة @@ قطعة: مين؟ وقطعة: وين؟ وقطعة: كيف؟ @ مَن؟ // أين؟ // كيف؟ @@ ركبتهم؟ صارت فقرة! @ جملة فوق جملة = فقرة ✓
@@ -219,7 +219,7 @@ g نبدأ: وش أحب؟ I love pizza. @ I love pizza.
 g متى أكلت، ومع مين؟ Last week, I ate pizza with my family. @ Last week, I ate pizza with my family.
 g كيف طعمه؟ It was delicious. @ It was delicious.
 g وش شعوري؟ I was happy. @ I was happy.
-t الأسبوع اللي راح. ماضي! @ Last week, I ___ pizza. @ eat | *ate @ last week ← ماضٍ @@ eat الحين. وate راح وخلص. @ eat ← ate
+t الأسبوع اللي راح. ماضي! @ Last week, I ___ pizza. @ eat | *ate @ last week ← ماضٍ: eat ← ate ، go ← went @@ eat الحين. وate راح وخلص. @ eat ← ate
 q Last week, we ___ to a restaurant. @ go | *went | goes | going @ last week، يعني ماضي. @ go في الماضي ← went @ الأسبوع الماضي رحنا. وش ماضي go؟
 s t0,q0,* | أمك تسألك: وش أكلت؟ وكيف طعمه؟ @ 🍕 ؟ @@ تقول: بيتزا، ولذيذة. خلاص، عندك جملتين! @ ماذا أكلت؟ // كيف طعمه؟ @@ نزيد: مع مين؟ ووش شعوري؟ وتمت الفقرة. @ مع مَن؟ // ما شعوري؟ ✓
 ## ٣|Interests|٤٤
@@ -269,26 +269,26 @@ s * | عندك علبة فيها كروت لاعبين، وكل يوم تزيد 
 # e11|من الفعل إلى الاسم: ‑ion|٣٨
 k ion,فعل,اسم
 f invite، يعزم. واسمها invitation، دعوة. انتبه، هذي فيها ation. @ flow invite يدعو>- e + ation>invitation دعوة
-r collect، يجمع: collection، مجموعة. invent، يخترع: invention، اختراع. @ collect → collection // invent → invention // correct → correction
+r collect، يجمع: collection، مجموعة. invent، يخترع: invention، اختراع. @ collect يجمع → collection مجموعة // invent يخترع → invention اختراع // correct يصحّح → correction تصحيح
 r واللي آخره e، نشيل الـ e. educate, education. @ educate → education
 t invent، نبي الاسم. @ The phone is a great ___ @ invent | *invention @ بعد a great نحتاج اسمًا @@ نقول: اختراع عظيم. والاختراع شي، فيبي ion. @ شيء ← ion
-b وقصة الوحدة عن Victor. يحب الكمان من عمره ثلاث سنين، ومحد يهتم. فجأة الكمان غنى! وصار نجم. وانتبه: since يعني منذ، وبعدها متى بدا. @ Victor has played the violin since he was three. 🎻 // since ← متى بدأ (منذ عمر ٣) // for ← كم المدة (for three years)
+b وقصة الوحدة عن Victor. يحب الكمان من عمره ثلاث سنين، ومحد يهتم. فجأة الكمان غنى! وصار نجم. وانتبه: since يعني منذ، وبعدها متى بدا. @ Victor has played the violin since he was three. 🎻 // since ← متى بدأ (منذ عمر ٣) // for ← كم المدة // for three years = لمدة ٣ سنوات
 t Victor has played ___ he was three. @ Victor has played ___ he was three. @ for | *since @ نقطة بداية ← since @@ بدا من عمره ثلاث. نقطة بداية، يعني since. @ ● ─────► الآن
-x الفخ: I collection stamps. لا! الفعل بدون ion. @ I collection ✗ // I collect stamps ✓
-m نحولها كاملة. reflect، يفكر أو ينعكس: reflection. react، يتفاعل: reaction. educate: education. @ reflect → reflection // react → reaction // educate → education
+x الفخ: I collection stamps. لا! الفعل بدون ion. @ I collection ✗ // I collect stamps ✓ // stamps = طوابع
+m نحولها كاملة. reflect، يفكر أو ينعكس: reflection. react، يتفاعل: reaction. educate: education. @ reflect ينعكس → reflection انعكاس // react يتفاعل → reaction ردّ فعل // educate يعلّم → education تعليم
 g وفي الجملة: قبل الاسم تجي a أو an أو the أو my. my collection. وبعد I تجي الفعل. I collect. @ my / the / a → collection // I → collect
 j invite → ___ @ inviter | inviting | *invitation | invited @ → @ 13 @ السهم يقول: حوّل الفعل إلى اسم. invite يعني يدعو. | inviting وinvited أفعال. أشطبهم. | والاسم آخره ion. invitation، يعني دعوة!
 q collect → مجموعة: ___ @ collecting | *collection | collector | collected @ زيد ion. @ collect + ion @ collect يعني يجمع. ونبي كلمة مجموعة.
-q I got an ___ to the party. @ inviter | invited | *invitation | inviting @ بعد an نبي اسم. @ invitation دعوة @ جتني بطاقة دعوة للحفلة. نبي كلمة دعوة.
-q What instrument does Victor play? @ drums | *the violin | piano | oud @ له أوتار وقوس. @ violin كمان @ في القصة، فيكتور وش يعزف؟
+q I got an ___ to the party. @ inviter | invited | *invitation | inviting @ بعد an نبي اسم. @ invitation دعوة (inviter هو الشخص الداعي) @ جتني بطاقة دعوة للحفلة. نبي كلمة دعوة.
+q What instrument does Victor play? // instrument = آلة موسيقية @ drums | *the violin | piano | oud @ له أوتار وقوس. @ violin كمان @ في القصة، فيكتور وش يعزف؟
 s t1 | تعلمت السباحة من عمر خمس سنين. من، يعني نقطة بداية. @ ● من عمر ٥ @@ I have swum since I was five. since، من. @ since I was five @@ since وبعدها متى بدا. وfor وبعدها كم المدة. @ since ← متى // for ← كم
 s q2 | آلة على الكتف، ولها قوس يمسحون فيه عليها. @ 🎻 @@ مو طبل، ولا عود. اسمها violin، كمان. @ violin = كمان @@ وفي القصة الكمان غنى، وصار فيكتور نجم. @ Victor → 🎻
-s * | عندك كلمتين: ألعب، ولعبة. الأولى حركة، والثانية شي. @ فعل ← حركة // اسم ← شيء @@ بالإنجليزي نزيد ion. discuss يناقش، discussion نقاش. act، action. @ discuss → discussion // act → action @@ شفت قبل الفراغ a أو an أو great؟ نبي شي، يعني ion. واللي آخره e، نشيلها. @ a / an → ‑ion
+s * | عندك كلمتين: ألعب، ولعبة. الأولى حركة، والثانية شي. @ فعل ← حركة // اسم ← شيء @@ بالإنجليزي نزيد ion. discuss يناقش، discussion نقاش. act، action. @ discuss يناقش → discussion نقاش // act يتصرّف → action تصرّف @@ شفت قبل الفراغ a أو an أو great؟ نبي شي، يعني ion. واللي آخره e، نشيلها. @ قبل الفراغ a / an / great ← نحتاج اسمًا آخره ‑ion // آخره e؟ نحذفها
 # w3|الكتابة: رسالة لصديق عن هواياتك|٣٩
 k used to,now,like
 g نبدأ بالسلام. Hi Ali. @ Hi Ali,
-g قبل: I used to play video games. @ I used to play video games.
-g والحين: Now, I like reading. @ Now, I like reading.
+g قبل: I used to play video games. @ I used to play video games. // بعد used to الفعل بدون زيادة
+g والحين: Now, I like reading. @ Now, I like reading. // مع I ← like بدون s
 g ونختم بسؤال: What do you like? @ What do you like?
 t شي كنت تسويه، وراح. @ I ___ play with toys. @ *used to | now @ used to = كنت @@ used to يعني كنت. شي قديم. @ قبل ← used to
 q Now, I ___ reading books. @ *like | likes | liked | liking @ الحين، ومع I. @ I ← like بدون s @ أنا أحب الحين. وش الفعل مع I؟
@@ -357,9 +357,9 @@ s q1 | جاك واحد يصيد سمك. يحط طعم حلو، والسمكة ت
 s * | تركيب ليغو. كلمتين صغار تعرفهم، تلزقهم، تطلع كلمة جديدة. @ 🧱 + 🧱 @@ bed سرير، room غرفة: bedroom، غرفة نوم. foot قدم، ball كورة: football. @ bed + room // foot + ball @@ قل الكلمتين بالعربي، وشوف وش يطلع معنى مفهوم. @ معنى ١ + معنى ٢ = الكلمة
 # w4|الكتابة: رسالة غريبة وصلتك|٥٣
 k message,opened,found
-g أمس وصلتني رسالة. Yesterday, I got a message. @ Yesterday, I got a message.
+g أمس وصلتني رسالة. Yesterday, I got a message. @ Yesterday, I got a message. // get ← got
 g وش قالت؟ It said: Open the door! @ It said: Open the door!
-g ووش لقيت؟ I opened the door and found a gift. @ I opened the door and found a gift.
+g ووش لقيت؟ I opened the door and found a gift. @ I opened the door and found a gift. // open ← opened // find ← found
 g وش شعوري؟ I was happy. @ I was happy.
 t أمس فتحت الباب. @ Yesterday, I ___ the door. @ *opened | open @ yesterday ← ماضٍ + ed @@ أمس يعني ماضي. نزيد ed. @ open ← opened
 q Yesterday, I ___ a message. @ get | *got | gets | getting @ أمس، يعني ماضي. @ get في الماضي ← got @ وصلتني أمس. وش ماضي get؟

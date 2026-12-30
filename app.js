@@ -118,7 +118,7 @@ function script(text) {
   let k = -1; const len = parts.map(x => x.length + 3), T = len.reduce((a, b) => a + b, 0);
   return f => { onSay?.(f); if (!mute) return; let c = Math.max(0, Math.min(.999, f)) * T, i = 0; while (c > len[i]) c -= len[i++]; const el = $('#cap'); if (i !== k) { k = i; el.innerHTML = parts[i].split(/([A-Za-z][^\u0600-\u06FF]*[A-Za-z.!?]|[A-Za-z])/).map((x, j) => { const w = x.trim().split(/\s+/).filter(Boolean).map(y => `<span>${esc(y)}</span>`); return j % 2 ? `<bdi dir="ltr">${w.join(' ')}</bdi>` : w.join(' '); }).join(' '); } let n = 0; for (const w of el.querySelectorAll('span')) { w.className = n <= c || f >= 1 ? 'on' : ''; n += w.textContent.length + 1; } };
 }
-const G = { g_in: 'يا هلا والله يا بطل! أنا أستاذك. بشرح لك خطوة صغيرة، وأسألك سؤال سهل، وبعدها نكمل. وإذا ما فهمت أي شي، اضغط الزر وكلمني.', g_s1: 'صح عليك!', g_s2: 'أيوه، بالضبط!', g_s3: 'ممتاز!', g_s4: 'صح! شفت كيف سهلة؟', g_re: 'ولا يهمك. خلني أعيدها لك، وركز معي.', g_sh: 'عادي جدًا. شوف الجواب معي على السبورة.', g_quiz: 'الحين دورك! بعطيك أسئلة نفس أسئلة الاختبار. خذ راحتك، واقرا الخيارات كلها.', g_ok1: 'كفو عليك! صح.', g_ok2: 'ممتاز! إجابة صحيحة.', g_ok3: 'يا سلام عليك! بالضبط كذا.', g_ok4: 'صح يا بطل! كذا نجيب الدرجة كاملة.', g_no: 'قريب! بس مو هذي. خذ تلميح.', g_sol: 'ولا يهمك، الغلط هنا أحسن من الغلط في الاختبار. شوف الحل معي على السبورة.', g_again: 'رجعنا للسؤال اللي غلطت فيه. أنا متأكد إنك بتحله الحين.', g_done: 'خلصت الحصة! فخور فيك. ارتاح شوي، والحصة الجاية تنتظرك.', g_exam: 'هذا اختبار، نفس جو المدرسة. ما فيه تلميحات. اقرا السؤال مرتين، وتوكل على الله.', g_high: 'ما شاء الله! درجة عالية. أنت جاهز.', g_low: 'بداية طيبة. طلعت لك الدروس اللي تحتاج مراجعة، نعيدها وترجع أقوى.', g_essay: 'هذا سؤال مقالي. خذ ورقة وقلم، واكتب الحل بخطواته. وإذا خلصت، اضغط الزر.', g_model: 'قارن حلك بحلي. كل خطوة كتبتها صح، اضغط عليها.', g_rew: 'اللي ما كتبته، اكتبه الحين على ورقتك. كذا يثبت في راسك.', g_mock: 'هذي محاكاة الاختبار، مثل يوم الاختبار بالضبط. اختياري، وصح وخطأ، ومقالي. سمّ بالله، وابدأ.', g_easy: 'ولا يهمك. أبسطها لك أكثر، ركز معي.', g_easy2: 'قريب! خذها بطريقة أسهل.', g_warm: 'قبل ما نبدأ، سؤال سريع من دروسنا اللي راحت. نشوف ذاكرتك!', g_warm2: 'نحمّي المخ أول! تتذكر هذي؟', g_teach: 'الحين أنت الأستاذ، وأنا الطالب! اضغط الزر، واشرح لي الدرس بكلامك.', g_tok: 'الله عليك! شرحك وصلني. أنت فاهم الدرس.', g_tpart: 'حلو! وباقي شي بسيط ما قلته، شوفه على السبورة.', g_key: 'وهذي زبدة الدرس. اقراها معي مرة وحدة.', g_map: 'هذي خريطة الإنقاذ. بمر معك على كل الدروس، واحد واحد. القواعد والفخاخ بس. يلا!', g_mapend: 'وكذا راجعنا المادة كلها. أنت جاهز بإذن الله.', g_goal: 'كفو! حققت هدف اليوم.', g_all: 'ما شاء الله تبارك الله! خلصت المادة كلها.', g_ans: 'سؤال حلو! شوف معي على السبورة.', g_s5: 'يا سلام على الذكاء!', g_s6: 'كذا الشغل!', g_rev: 'هذي مراجعة اليوم. أسئلة قليلة، وتثبّت كل شي.', g_ok_0: 'والله إنك دندوون!', g_ok_1: 'كفووو! صح.', g_ok_2: 'ياخي رجّال!', g_ok_3: 'صح! مخك شغّال اليوم.', g_ok_4: 'أيوه! قريت السؤال زين، وجبتها.', g_ok_5: 'الله الله! ركزت، وطلعت صح.', g_ok_6: 'صح عليك يا دندوون!', g_ok_7: 'هذي ما يحلها إلا الكبار، وحليتها!', g_ok_8: 'يا سلام! كذا التفكير.', g_ok_9: 'صح! ولا تردد بعد.', g_back_0: 'شفت؟ قبل شوي غلطت فيها، والحين كسرتها!', g_back_1: 'هذا اللي أبيه! ما استسلمت، وجبتها.', g_back_2: 'والله إنك دندوون! رجعت لها، وحليتها.', g_back_3: 'الغلط علّمك، والحين فهمت. كفو!', g_s3_0: 'ثلاث صح ورا بعض! وش فطورك اليوم؟', g_s3_1: 'ثلاثة ورا بعض! ياخي رجّال والله.', g_s5_0: 'خمسة ورا بعض! خلاص، خذ السبورة، وأنا أجلس مكانك!', g_no_0: 'عادي ياخي! كلنا نغلط. تعال نفكر مع بعض.', g_no_1: 'لا تزعل. الغلط هذا يعلّمنا. شوف معي.', g_no_2: 'قريب مرة! لا تستعجل، خذ نفس.', g_no_3: 'هذا فخ، ووقع فيه كثير قبلك! بوريك كيف تطلع منه.', g_cut_0: 'هذا اللي اخترته، احذفه. وهذا بعد، احذفه. بقى اثنين بس. ركز هنا.', g_cut_1: 'نشطب هذا، ونشطب هذا. شفت؟ صارت أسهل. طالع السؤال.', g_wait_0: 'محتار؟ ولا يهمك. بشطب لك واحد غلط، وركز على الباقي.', g_third_0: 'هذا السؤال متعب، أدري. بس ما راح أخليك. نحلها سوا.', g_story_0: 'قبل الدرس، اسمع هالسالفة. قصيرة، وبتفهّمك الدرس كله.', g_story_1: 'خل الكتاب على جنب شوي. عندي لك سالفة.', g_story_2: 'اجلس، وخذ راحتك. بقول لك سالفة صغيرة.', g_link_0: 'فهمت السالفة؟ هذا هو الدرس! والحين نشوفه خطوة خطوة.', g_link_1: 'شفت؟ الدرس كله كذا. يلا نفصّله سوا.', g_model_0: 'الحين طالعني وأنا أحل. بفكر بصوت عالي، عشان تشوف كيف أفكر.', g_model_1: 'قبل ما تحل، شوفني أنا أحل وحدة.', g_l1_0: 'دورك! نبدأ بالخفيف. خيارين بس، وأنا أقرا لك السؤال.', g_l1_1: 'يلا يا بطل! خيارين بس، سهلة عليك.', g_l2_0: 'سخّنّا! الحين نضرب في الثقيل. أربع خيارات، مثل الاختبار. وأنت قدها.', g_l2_1: 'جاهز للثقيل؟ نفس الفكرة، بس خيارات أكثر. اقرا، واشطب، واختار.', g_l3_0: 'صح ولا خطأ؟ اقرا العبارة كلها، لا تستعجل. فيها كلمة وحدة تخدعك.', g_end_0: 'كفووو يا بو صافي! خلصت الدرس، وأنت فاهمه.', g_end_1: 'ياخي رجّال! درس كامل، وما وقفت.', g_end_2: 'والله إنك دندوون! اليوم صرت أقوى من أمس.', g_end_3: 'كفو كفو يا بو صافي! لو بيدي، أعطيك الدرجة الكاملة.', g_end_4: 'خلصناه! وأنا فخور فيك، والله.', g_end_5: 'الله عليك يا بو صافي! الدرس هذا صار في جيبك.', g_hard_0: 'كفووو يا بو صافي! كان صعب، وغلطت، ورجعت، وحليت. هذا البطل الصح.', g_hard_1: 'الدرس هذا تعّبنا شوي، بس ما استسلمت. وهذا أهم من كل شي.', g_hi_0: 'هلا والله باللي يفرحني! جاهز؟', g_hi_1: 'نوّرت يا بو صافي! يلا نبدأ.', g_hi_2: 'هلا وغلا! السبورة تنتظرك.', g_w1_0: 'آخر مرحلة، المقالي. خذ ورقة وقلم، وحلها. وأنا معك، إذا تعلقت، أعطيك خطوة.', g_w2_0: 'خلصت؟ حلو. كم الجواب؟ اضغط المايك، وقله لي.', g_w2_1: 'يلا، سمّعني جوابك. اضغط المايك، وتكلم.', g_w3_0: 'صح عليك! هذا هو الجواب. تعال نراجع الخطوات.', g_w3_1: 'والله إنك دندوون! جوابك صح. شوف الحل كامل.', g_w4_0: 'مو هذا. ولا يهمك، تعال نحلها سوا على السبورة، خطوة خطوة.', g_w5_0: 'ما سمعتك زين. قلها مرة ثانية، وأنا أسمعك.', g_med_0: 'حلو! نطلع درجة. هذي المتوسطة. صح ولا خطأ؟ اقرا العبارة كلها، لا تستعجل.', g_brk_0: 'ممتاز يا بو صافي! خلصنا النص الأول، وجاوبت أسئلته. يلا قم، صحصح!', g_brk_1: 'كفو! النص الأول في جيبك. قوم من مكانك، بنتحرك شوي!', g_act_0: 'نط ثلاث نطات! يلا، عد معي!', g_act_1: 'صفّق خمس صفقات، وبقوة! يلا، عد معي!', g_act_2: 'المس أصابع رجولك ثلاث مرات! يلا، عد معي!', g_act_3: 'اركض في مكانك، وعد لين عشرة! أسرع، أسرع!', g_goq_0: 'صحصحت؟ يلا نكمل؟ سمّعني صوتك!', g_goq_1: 'الحين مخك صاحي! قلها بصوت عالي: يلا نكمل!', g_gor_0: 'سمعتك يا وحش! يلا نكمل.', g_gor_1: 'هذا الحماس اللي أبيه! يلا نكمل.', g_say_0: 'يلا يا بو صافي، جاوبني بصوتك. اضغط جاوب، وتكلم.', g_say_1: 'دورك! اضغط جاوب، وقلها لي.', g_rest_0: 'تعبت؟ قم، واشرب موية، وتمطّط شوي. وأنا أنتظرك هنا.' };
+const G = { g_in: 'يا هلا والله يا بطل! أنا أستاذك. بشرح لك خطوة صغيرة، وأسألك سؤال سهل، وبعدها نكمل. وإذا ما فهمت أي شي، اضغط الزر وكلمني.', g_s1: 'صح عليك!', g_s2: 'أيوه، بالضبط!', g_s3: 'ممتاز!', g_s4: 'صح! شفت كيف سهلة؟', g_re: 'ولا يهمك. خلني أعيدها لك، وركز معي.', g_sh: 'عادي جدًا. شوف الجواب معي على السبورة.', g_quiz: 'الحين دورك! بعطيك أسئلة نفس أسئلة الاختبار. خذ راحتك، واقرا الخيارات كلها.', g_ok1: 'كفو عليك! صح.', g_ok2: 'ممتاز! إجابة صحيحة.', g_ok3: 'يا سلام عليك! بالضبط كذا.', g_ok4: 'صح يا بطل! كذا نجيب الدرجة كاملة.', g_no: 'قريب! بس مو هذي. خذ تلميح.', g_sol: 'ولا يهمك، الغلط هنا أحسن من الغلط في الاختبار. شوف الحل معي على السبورة.', g_again: 'رجعنا للسؤال اللي غلطت فيه. أنا متأكد إنك بتحله الحين.', g_done: 'خلصت الحصة! فخور فيك. ارتاح شوي، والحصة الجاية تنتظرك.', g_exam: 'هذا اختبار، نفس جو المدرسة. ما فيه تلميحات. اقرا السؤال مرتين، وتوكل على الله.', g_high: 'ما شاء الله! درجة عالية. أنت جاهز.', g_low: 'بداية طيبة. طلعت لك الدروس اللي تحتاج مراجعة، نعيدها وترجع أقوى.', g_essay: 'هذا سؤال مقالي. خذ ورقة وقلم، واكتب الحل بخطواته. وإذا خلصت، اضغط الزر.', g_model: 'قارن حلك بحلي. كل خطوة كتبتها صح، اضغط عليها.', g_rew: 'اللي ما كتبته، اكتبه الحين على ورقتك. كذا يثبت في راسك.', g_mock: 'هذي محاكاة الاختبار، مثل يوم الاختبار بالضبط. اختياري، وصح وخطأ، ومقالي. سمّ بالله، وابدأ.', g_easy: 'ولا يهمك. أبسطها لك أكثر، ركز معي.', g_easy2: 'قريب! خذها بطريقة أسهل.', g_warm: 'قبل ما نبدأ، سؤال سريع من دروسنا اللي راحت. نشوف ذاكرتك!', g_warm2: 'نحمّي المخ أول! تتذكر هذي؟', g_teach: 'الحين أنت الأستاذ، وأنا الطالب! اضغط الزر، واشرح لي الدرس بكلامك.', g_tok: 'الله عليك! شرحك وصلني. أنت فاهم الدرس.', g_tpart: 'حلو! وباقي شي بسيط ما قلته، شوفه على السبورة.', g_key: 'وهذي زبدة الدرس. اقراها معي مرة وحدة.', g_map: 'هذي خريطة الإنقاذ. بمر معك على كل الدروس، واحد واحد. القواعد والفخاخ بس. يلا!', g_mapend: 'وكذا راجعنا المادة كلها. أنت جاهز بإذن الله.', g_goal: 'كفو! حققت هدف اليوم.', g_all: 'ما شاء الله تبارك الله! خلصت المادة كلها.', g_ans: 'سؤال حلو! شوف معي على السبورة.', g_s5: 'يا سلام على الذكاء!', g_s6: 'كذا الشغل!', g_rev: 'هذي مراجعة اليوم. أسئلة قليلة، وتثبّت كل شي.', g_ok_0: 'والله إنك دندوون!', g_ok_1: 'كفووو! صح.', g_ok_2: 'ياخي رجّال!', g_ok_3: 'صح! مخك شغّال اليوم.', g_ok_4: 'أيوه! قريت السؤال زين، وجبتها.', g_ok_5: 'الله الله! ركزت، وطلعت صح.', g_ok_6: 'صح عليك يا دندوون!', g_ok_7: 'هذي ما يحلها إلا الكبار، وحليتها!', g_ok_8: 'يا سلام! كذا التفكير.', g_ok_9: 'صح! ولا تردد بعد.', g_back_0: 'شفت؟ قبل شوي غلطت فيها، والحين كسرتها!', g_back_1: 'هذا اللي أبيه! ما استسلمت، وجبتها.', g_back_2: 'والله إنك دندوون! رجعت لها، وحليتها.', g_back_3: 'الغلط علّمك، والحين فهمت. كفو!', g_s3_0: 'ثلاث صح ورا بعض! وش فطورك اليوم؟', g_s3_1: 'ثلاثة ورا بعض! ياخي رجّال والله.', g_s5_0: 'خمسة ورا بعض! خلاص، خذ السبورة، وأنا أجلس مكانك!', g_no_0: 'عادي ياخي! كلنا نغلط. تعال نفكر مع بعض.', g_no_1: 'لا تزعل. الغلط هذا يعلّمنا. شوف معي.', g_no_2: 'قريب مرة! لا تستعجل، خذ نفس.', g_no_3: 'هذا فخ، ووقع فيه كثير قبلك! بوريك كيف تطلع منه.', g_cut_0: 'هذا اللي اخترته، احذفه. وهذا بعد، احذفه. بقى اثنين بس. ركز هنا.', g_cut_1: 'نشطب هذا، ونشطب هذا. شفت؟ صارت أسهل. طالع السؤال.', g_wait_0: 'محتار؟ ولا يهمك. بشطب لك واحد غلط، وركز على الباقي.', g_third_0: 'هذا السؤال متعب، أدري. بس ما راح أخليك. نحلها سوا.', g_story_0: 'قبل الدرس، اسمع هالسالفة. قصيرة، وبتفهّمك الدرس كله.', g_story_1: 'خل الكتاب على جنب شوي. عندي لك سالفة.', g_story_2: 'اجلس، وخذ راحتك. بقول لك سالفة صغيرة.', g_link_0: 'فهمت السالفة؟ هذا هو الدرس! والحين نشوفه خطوة خطوة.', g_link_1: 'شفت؟ الدرس كله كذا. يلا نفصّله سوا.', g_model_0: 'الحين طالعني وأنا أحل. بفكر بصوت عالي، عشان تشوف كيف أفكر.', g_model_1: 'قبل ما تحل، شوفني أنا أحل وحدة.', g_l1_0: 'دورك! نبدأ بالخفيف. خيارين بس، وأنا أقرا لك السؤال.', g_l1_1: 'يلا يا بطل! خيارين بس، سهلة عليك.', g_l2_0: 'سخّنّا! الحين نضرب في الثقيل. أربع خيارات، مثل الاختبار. وأنت قدها.', g_l2_1: 'جاهز للثقيل؟ نفس الفكرة، بس خيارات أكثر. اقرا، واشطب، واختار.', g_l3_0: 'صح ولا خطأ؟ اقرا العبارة كلها، لا تستعجل. فيها كلمة وحدة تخدعك.', g_end_0: 'كفووو يا بو صافي! خلصت الدرس، وأنت فاهمه.', g_end_1: 'ياخي رجّال! درس كامل، وما وقفت.', g_end_2: 'والله إنك دندوون! اليوم صرت أقوى من أمس.', g_end_3: 'كفو كفو يا بو صافي! لو بيدي، أعطيك الدرجة الكاملة.', g_end_4: 'خلصناه! وأنا فخور فيك، والله.', g_end_5: 'الله عليك يا بو صافي! الدرس هذا صار في جيبك.', g_hard_0: 'كفووو يا بو صافي! كان صعب، وغلطت، ورجعت، وحليت. هذا البطل الصح.', g_hard_1: 'الدرس هذا تعّبنا شوي، بس ما استسلمت. وهذا أهم من كل شي.', g_hi_0: 'هلا والله باللي يفرحني! جاهز؟', g_hi_1: 'نوّرت يا بو صافي! يلا نبدأ.', g_hi_2: 'هلا وغلا! السبورة تنتظرك.', g_w1_0: 'آخر مرحلة، المقالي. خذ ورقة وقلم، وحلها. وأنا معك، إذا تعلقت، أعطيك خطوة.', g_w2_0: 'خلصت؟ حلو. كم الجواب؟ اضغط المايك، وقله لي.', g_w2_1: 'يلا، سمّعني جوابك. اضغط المايك، وتكلم.', g_w3_0: 'صح عليك! هذا هو الجواب. تعال نراجع الخطوات.', g_w3_1: 'والله إنك دندوون! جوابك صح. شوف الحل كامل.', g_w4_0: 'مو هذا. ولا يهمك، تعال نحلها سوا على السبورة، خطوة خطوة.', g_w5_0: 'ما سمعتك زين. قلها مرة ثانية، وأنا أسمعك.', g_med_0: 'حلو! نطلع درجة. هذي المتوسطة. صح ولا خطأ؟ اقرا العبارة كلها، لا تستعجل.', g_brk_0: 'ممتاز يا بو صافي! خلصنا النص الأول، وجاوبت أسئلته. يلا قم، صحصح!', g_brk_1: 'كفو! النص الأول في جيبك. قوم من مكانك، بنتحرك شوي!', g_act_0: 'نط ثلاث نطات! يلا، عد معي!', g_act_1: 'صفّق خمس صفقات، وبقوة! يلا، عد معي!', g_act_2: 'المس أصابع رجولك ثلاث مرات! يلا، عد معي!', g_act_3: 'اركض في مكانك، وعد لين عشرة! أسرع، أسرع!', g_goq_0: 'صحصحت؟ يلا نكمل؟ سمّعني صوتك!', g_goq_1: 'الحين مخك صاحي! قلها بصوت عالي: يلا نكمل!', g_gor_0: 'سمعتك يا وحش! يلا نكمل.', g_gor_1: 'هذا الحماس اللي أبيه! يلا نكمل.', g_say_0: 'يلا يا بو صافي، جاوبني بصوتك. اضغط جاوب، وتكلم.', g_say_1: 'دورك! اضغط جاوب، وقلها لي.', g_fin_0: 'دندددوون يا بو صافييي! خلصت الدرس، وأنت فاهمه!', g_fin_1: 'دندددوون يا بو صافييي! والله إنك بطل!', g_fin_2: 'دندددوون! كفو، كفو، كفو يا بو صافي! الدرس صار في جيبك!', g_name_0: 'كفو يا بو صافي!', g_name_1: 'ممتاز يا بو صافي!', g_name_2: 'صح عليك يا بو صافي!', g_name_3: 'يا سلام يا بو صافي!', g_name_4: 'أسطورة يا بو صافي!', g_name_5: 'وحش يا بو صافي!', g_name_6: 'بطل يا بو صافي!', g_name_7: 'رجّااال يا بو صافي!', g_name_8: 'وحشش يا بو صافي! فهمتها.', g_trap_0: 'أبو صافييي! ركّززز معي هنا! هذا فخ الاختبار.', g_trap_1: 'يا بو صافي، ركّز! هنا يلعبون عليك.', g_abu_0: 'يا بو صافي!', g_dunno_0: 'عادي يا بو صافي! كلنا هنا نتعلم. تعال أسهلها لك.', g_dunno_1: 'ما عرفت؟ ولا يهمك يا بو صافي. كلنا نتعلم. شوف، أسهل من كذا.', g_build_0: 'نركب الجملة سوا. اضغط القطع بالترتيب.', g_whole_0: 'اقرأها كاملة، واكتبها في ورقتك.', g_prove_0: 'آخر خطوة يا بو صافي. ثلاث أسئلة، تثبت إنك فاهم.', g_redo_0: 'ما ضبطت؟ نشرحها أسهل، ونعيدها. ما نطلع إلا وأنت فاهم.', g_rest_0: 'تعبت؟ قم، واشرب موية، وتمطّط شوي. وأنا أنتظرك هنا.' };
 const g = (id, r) => say(id, 0, G[id], r), any = (...a) => a[Math.floor(Math.random() * a.length)];
 
 /* ---------- السبورة ---------- */
@@ -168,10 +168,23 @@ const guard = f => (...a) => f(...a).catch(e => { if (e !== STOP) { console.erro
 /* ---------- إحساس الأستاذ ----------
    لكل موقف كم ردة فعل (g_<الموقف>_<رقم>)، وما يعيد نفس الجملة مرتين ورا بعض */
 const POOL = {}; for (const k in G) { const m = k.match(/^g_([a-z]+\d?)_\d+$/); if (m) (POOL[m[1]] ||= []).push(k); } POOL.ok.push('g_s2', 'g_s4', 'g_s5', 'g_ok3', 'g_ok4');
-const lastSaid = {}; let hot = 0; // كم إجابة صح ورا بعض
+for (const k in POOL) if (k != 'fin') { const a = POOL[k].filter(x => !/دندوون/.test(G[x])); if (a.length) POOL[k] = a; } POOL.name.push(...POOL.ok.filter(x => /صافي/.test(G[x])));
+const bag = {}, lastSaid = {}; let hot = 0; // كم إجابة صح ورا بعض
 const mood = (c, ms = 2600) => { const T = $('#ledge .teacher'); T.classList.add(c); setTimeout(() => T.classList.remove(c), ms); };
-const react = (k, r) => { const a = POOL[k], p = a.length > 1 ? any(...a.filter(x => x != lastSaid[k])) : a[0]; lastSaid[k] = p; return g(p, r); };
-const praise = (r, back) => { hot++; mood('proud'); return react(back ? 'back' : hot == 3 ? 's3' : hot == 5 ? 's5' : 'ok', r); };
+// كل جمل الموقف تمر أول، وبعدها ترجع من جديد
+const react = (k, r) => { if (!bag[k]?.length) { bag[k] = shuffle(POOL[k]); if (bag[k].length > 1 && bag[k][0] == lastSaid[k]) bag[k].push(bag[k].shift()); } const p = lastSaid[k] = bag[k].shift(); return g(p, r); };
+// كل مدح فيه «يا بو صافي»
+const praise = async (r, back) => { hot++; mood('proud'); const k = back ? 'back' : hot == 3 ? 's3' : hot == 5 ? 's5' : hot % 2 ? 'name' : 'ok'; await react(k, r); if (!/صافي/.test(G[lastSaid[k]])) await react('abu', r); };
+/* ---------- «ما عرفت» ----------
+   ساكت دقيقة؟ يطلع له الزر. ضغطه، أو مرت ٣ دقايق بدون كلام ولا جواب: الأستاذ يطمّنه ويسهّلها. كلام الأستاذ والمايك ما ينحسبون */
+const STUCK = window.STUCK || [60, 180];
+function dunno(beat, r) {
+  let n = 0, b = null; const s = { hit: false, off() { clearInterval(t); b?.remove(); b = null; } };
+  const t = setInterval(() => {
+    if (r !== run) return s.off(); if (paused || $('#ledge .teacher').classList.contains('talk')) return; if (ink.querySelector('.say.on,.mic.on')) { n = 0; return; }
+    if (++n >= STUCK[0] && !b) { b = document.createElement('button'); b.className = 'idk'; b.textContent = 'ما عرفت'; b.onclick = () => { if (paused) resume(); cut(); liveStop(); s.hit = true; }; beat.append(b); fit(beat); center(b); } if (n >= STUCK[1]) s.hit = true;
+  }, 1000); return s;
+}
 const comfort = r => { hot = 0; mood('care', 4200); return react('no', r); };
 // كشاف: يسلّط الضوء على الكلمة المهمة، والباقي يخفت
 function spot(beat, key) {
@@ -189,12 +202,12 @@ function saidWhich(t, opts) { // أي خيار قال؟ يرجع رقمه أو -
   const m = Math.max(...score); if (m >= .5 && score.filter(x => x === m).length == 1) return score.indexOf(m); return ORD.findIndex((re, i) => i < opts.length && re.test(q));
 }
 function answerMic(beat, box, r) {
-  if (!micOK || !(dict || SR)) return { off() {} }; let h = null, dead = false;
+  if (!micOK || !(dict || SR)) return { off() {} }; let h = null, dead = false, no = 0;
   const b = document.createElement('button'); b.className = 'say'; const face = on => { b.innerHTML = `<i>${on ? WAVES : ICON.mic}</i><span>${on ? 'أسمعك… خلصت؟' : 'جاوب'}</span>`; b.classList.toggle('on', on); busyMic(on); }; face(false); beat.append(b); fit(beat); center(beat);
   b.onclick = async () => {
     if (h) return h.end(); if (paused) resume(); cut(); liveStop(); session('auto'); let t = '', bad = false; try { h = hear(x => { if (r === run && !dead) cap(x.slice(-90)); }, 1300); face(true); t = await h.done; } catch { bad = true; } h = null; session('playback'); if (dead || r !== run) return; face(false);
     if (bad) { micOK = false; b.remove(); cap('المايك مقفل. اضغط على الجواب بإصبعك.'); return; }
-    const o = [...box.children].filter(x => !x.disabled), i = t ? saidWhich(t, o.map(x => x.dataset.o === '1' ? 'صح صحيح ايوه' : x.dataset.o === '' ? 'خطا غلط لا' : x.dataset.o)) : -1; if (i >= 0) { cap('قلت: ' + t.slice(0, 60)); o[i].click(); } else cap(t ? `سمعت: «${t.slice(0, 40)}». قلها مرة ثانية، أو اضغط على الجواب.` : 'ما سمعتك زين. قرّب من المايك، وقلها مرة ثانية.');
+    const o = [...box.children].filter(x => !x.disabled), i = t ? saidWhich(t, o.map(x => x.dataset.o === '1' ? 'صح صحيح ايوه' : x.dataset.o === '' ? 'خطا غلط لا' : x.dataset.o)) : -1; if (i >= 0) { cap('قلت: ' + t.slice(0, 60)); o[i].click(); } else if (++no > 1) { cap('ولا يهمك، المايك ما التقطها. اضغط على الجواب بإصبعك.'); box.classList.add('tapme'); } else cap(t ? `سمعت: «${t.slice(0, 40)}». قلها مرة ثانية، أو اضغط على الجواب.` : 'ما سمعتك زين. قرّب من المايك، وقلها مرة ثانية.');
   };
   return { off() { dead = true; h?.end(); busyMic(false); b.remove(); } };
 }
@@ -244,7 +257,7 @@ const review = guard(async () => {
 /* ---------- الحصة ---------- */
 const PAUSE = { r: 1000, x: 1000, f: 1000, m: 1400 };
 const lesson = guard(async (l, from = 0) => {
-  warm(l); const r = (P.at = P.at?.id == l.id ? P.at : { id: l.id, i: 0 }, enter(l.t, l.sub)), n = l.beats.length + l.qs.length * 2 + 4; now = { l, i: 0 }; lock(true);
+  warm(l); const r = (P.at = P.at?.id == l.id ? P.at : { id: l.id, i: 0 }, enter(l.t, l.sub)), n = l.beats.length + l.qs.length * 2 + 4; now = { l, i: 0 }; lock(true); const t0 = Date.now();
   add(`<span class="ln big1">${fmt(l.t)}</span><span class="ln s" style="--i:1;font-size:.7em">الكتاب ص ${l.p}</span>`); await sleep(900, r);
   if (!Object.keys(P.done).length && !P.met) { P.met = 1; save(); await g('g_in', r); }
   if (!from) { if (P.day?.d != today() && Object.keys(P.done).length) { mood('proud'); await react('hi', r); } await recall(l, r); await story(l, r); }
@@ -256,6 +269,7 @@ const lesson = guard(async (l, from = 0) => {
     const b = l.beats[i]; now = { l, i }; bar(i / n); stage(l, b); P.at = { id: l.id, i }; save();
     if (b.k == 't') { const ok = await tryIt(l, i, r); if (!ok) miss.push(i); plan(l.id + ':' + i, ok, true); on = 9; continue; }
     const go = on && on < 4 && l.sub == 'math' && b.k == 'g' && 'wg'.includes(l.beats[i - 1]?.k); if (!go) { wipe(); on = 0; } // كل فكرة لها سبورة جديدة، والحساب بس يكمل تحت بعض
+    if (b.k == 'x') { add('<div class="trapin"><i>⚠️</i><strong>ركّز معي هنا</strong><span>فخ الاختبار</span></div>'); mood('proud', 3000); chime('no'); await react('trap', r); wipe(); }
     const d = draw(b); on++; await perform(d, b.say, l.id, i, l, r); await sleep(PAUSE[b.k] || 550, r);
   }
   P.at = { id: l.id, i: l.beats.length }; save();
@@ -264,10 +278,28 @@ const lesson = guard(async (l, from = 0) => {
   await level(0, 'l1', r); for (const [i, x] of l.qs.entries()) { bar((l.beats.length + i) / n); await light(x, r); }
   if (l.tf?.length) { await level(1, 'med', r); for (const x of l.tf) await truth(x, r, true); }
   await level(2, 'l2', r); const res = await quiz(l.qs, r, { hints: true, from: l.beats.length + l.qs.length + 2, n });
-  await settle(l, miss, r); if (l.es?.length) { await level(3, 'w1', r); await extras(l, r); } bar(1);
+  await settle(l, miss, r); if (l.es?.length) { await level(3, 'w1', r); await extras(l, r); } await gist(l, r); await prove(l, r, t0); bar(1);
   const fresh = !P.done[l.id]; P.done[l.id] = Math.max(P.done[l.id] || 1, 1 + res.first); delete P.at; if (fresh) count(); save(); // شرح + أسئلة + مقالي = صح
-  await teach(l, r); await gist(l, r); finish(l, res, r, fresh);
+  await teach(l, r); finish(l, res, r, fresh);
 });
+/* إثبات الفهم: ما تنختم الحصة إلا وهو يحل ٣ أسئلة صح بدون مساعدة.
+   غلط أو ما عرف؟ شرح أسهل بمثال ثاني، ويرجع له السؤال، لين يضبطه. وإذا وصلت الحصة ربع ساعة، نحله سوا ويرجع له في الحصة الجاية */
+async function prove(l, r, t0) {
+  const qs = shuffle(l.qs), tf = shuffle(l.tf || []), A = [...qs.slice(0, 2).map(x => ({ x, q: true })), ...tf.map(x => ({ x }))].slice(0, 3); for (const x of qs.slice(2)) if (A.length < 3) A.push({ x, q: true }); if (!A.length) return;
+  const N = A.length, easy = l.beats.filter(b => b.k == 't' && b.easy); let ok = 0; wipe(); now = { l, i: 0 }; add(`<span class="tag g">إثبات الفهم</span><span class="ln">${ar(N)} أسئلة تثبت إنك فاهم</span>`); await react('prove', r);
+  for (let q = A.map(a => ({ ...a, n: 0 })); q.length;) {
+    const a = q.shift(), tag = `إثبات الفهم · ${ar(ok + 1)} من ${ar(N)}`; if (await (a.q ? solo(a.n ? { ...a.x, opts: [a.x.ok, ...shuffle(a.x.opts.filter(o => o !== a.x.ok)).slice(0, a.n > 1 ? 1 : 2)] } : a.x, r, tag) : truth(a.x, r, true, tag))) { ok++; continue; }
+    a.n++; if (a.n == 1) await react('redo', r);
+    if (a.n > 1 && Date.now() - t0 > 9e5) { const i = l.beats.findIndex(b => b.k == 't'); if (i >= 0) plan(l.id + ':' + i, false); P.miss[a.x.key || ''] = 1; save(); wipe(); add(`${lines(a.x.q)}`); note('g', a.q ? `${a.x.ok} ← ${a.x.why}` : a.x.fix || 'العبارة صحيحة'); await g('g_sh', r); await sleep(5000, r); continue; }
+    if (a.q && a.n % 2) await fromLife(l, 'q' + a.x.i, r); else if (easy.length) await simpler(l, easy[a.n % easy.length], r); q.push(a);
+  }
+}
+async function solo(x, r, tag) { // سؤال اختبار كامل، يحله لوحده
+  wipe(); now = { l: x.l, i: 0, q: x }; const box = showQ(x, false), d = ink.lastElementChild; d.insertAdjacentHTML('afterbegin', `<span class="tag g">${tag}</span>`); let tap = null; box.onclick = e => { const b = e.target.closest('button'); if (b && !tap) { if (paused) resume(); tap = b; cut(); liveStop(); } };
+  const mic = answerMic(d, box, r), dk = dunno(d, r); while (!tap && !dk.hit) { await tick(50); alive(r); } mic.off(); dk.off(); const ok = tap?.dataset.o === x.ok; box.querySelectorAll('button').forEach(b => { b.disabled = true; });
+  if (ok) { yay(tap); tap.className = 'yes'; note('g', x.why); await praise(r); await sleep(900 + readTime(x.why) * .5, r); return true; }
+  if (tap) { chime('no'); tap.className = 'no'; note('y', x.hint); await comfort(r); await say('h_' + x.l.id, x.i, x.hint, r); } else { mood('care', 4200); await react('dunno', r); } return false;
+}
 const count = () => { const d = today(); P.day = P.day?.d == d ? { ...P.day, n: P.day.n + 1 } : { d, n: 1, s: P.day?.d == d - 1 ? (P.day.s || 1) + 1 : 1 }; };
 /* سلّم الفهم: ما يعدّي السؤال إلا وهو فاهم
    غلط أول مرة: مثال ثاني أسهل، ثم يحل. غلط ثاني مرة: شرح مفصل من حياته على ثلاث خطوات، ثم يحل.
@@ -279,12 +311,12 @@ async function tryIt(l, i, r, tag) {
     wipe(); now = { l, i, q: { q: b.board, opts: b.opts } }; stage(l, b); draw(b); if (tag) ink.querySelector('.tag').textContent = tag;
     const box = document.createElement('div'); box.id = 'opts'; box.className = 'two'; ink.lastElementChild.append(box); buttons(box, b.opts);
     let hit = null; box.onclick = e => { const t = e.target.closest('button'); if (t && !hit) { if (paused) resume(); hit = t; cut(); liveStop(); } };
-    let mic = { off() {} }; const asked = perform(ink.lastElementChild, b.say, l.id, i, l, r, true).then(async () => { if (hit || r !== run) return; mic = answerMic(ink.lastElementChild, box, r); if (!P.say) { P.say = 1; await react('say', r); } }).catch(() => {}); while (!hit) { await tick(50); alive(r); } mic.off(); await asked; mic.off(); alive(r);
-    const right = hit.dataset.o === b.ok; box.querySelectorAll('button').forEach(t => { t.disabled = true; }); hit.className = right ? 'yes' : 'no';
+    let mic = { off() {} }; const asked = perform(ink.lastElementChild, b.say, l.id, i, l, r, true).then(async () => { if (hit || r !== run) return; mic = answerMic(ink.lastElementChild, box, r); if (!P.say) { P.say = 1; await react('say', r); } }).catch(() => {}); const dk = dunno(ink.lastElementChild, r); while (!hit && !dk.hit) { await tick(50); alive(r); } dk.off(); mic.off(); await asked; mic.off(); alive(r);
+    const right = hit?.dataset.o === b.ok; box.onclick = null; box.querySelectorAll('button').forEach(t => { t.disabled = true; }); if (hit) hit.className = right ? 'yes' : 'no';
     if (right) { yay(hit); note('g', b.why); await praise(r, round > 0); await sleep(1100 + readTime(b.why) * .5, r); return !round; }
-    chime('no');
-    if (round > 1) { mood('care', 4000); await react('third', r); await before(l, i, r); wipe(); draw(b); ink.querySelector('.beat').insertAdjacentHTML('beforeend', `<div class="keys"><b class="hit">${fmt(b.ok)}</b></div>`); note('g', b.why); await g('g_sh', r); await sleep(3200, r); return false; }
-    if (round) { hot = 0; await fromLife(l, key, r); } else { await comfort(r); b.easy ? await simpler(l, b, r) : await before(l, i, r); }
+    if (hit) chime('no'); else { hot = 0; mood('care', 4200); await react('dunno', r); }
+    if (round > 1) { mood('care', 4000); await react('third', r); b.easy ? await simpler(l, b, r) : await before(l, i, r); wipe(); draw(b); ink.querySelector('.beat').insertAdjacentHTML('beforeend', `<div class="keys"><b class="hit">${fmt(b.ok)}</b></div>`); note('g', b.why); await g('g_sh', r); await sleep(3200, r); return false; }
+    if (round) { hot = 0; await fromLife(l, key, r); } else { if (hit) await comfort(r); b.easy ? await simpler(l, b, r) : await before(l, i, r); }
   }
 }
 async function tale(l, s, tag, r) {
@@ -309,7 +341,7 @@ async function level(n, k, r) { wipe(); now = { ...now, q: null }; add(`<div cla
 async function light(x, r) {
   wipe(); now = { l: x.l, i: 0, q: x }; const wrong = any(...x.opts.filter(o => o !== x.ok)), d = add(`<span class="tag s">خفيفة</span>${lines(x.q)}<div id="opts" class="two"></div>`), box = d.querySelector('#opts'); if ([x.ok, wrong].some(o => o.length > 22)) box.className = ''; buttons(box, [x.ok, wrong]);
   let tap = null, b0 = false; box.onclick = e => { const b = e.target.closest('button'); if (b && !b.disabled && !tap) { if (paused) resume(); tap = b; cut(); liveStop(); } };
-  let mic = { off() {} }; const asked = Promise.resolve(x.ask && perform(d, x.ask, 'q_' + x.l.id, x.i, x.l, r, true)).then(() => { if (!tap && r === run && !b0) mic = answerMic(d, box, r); }).catch(() => {}), pick = async () => { while (!tap) { await tick(50); alive(r); } const b = tap; tap = null; return b; };
+  let mic = { off() {} }; const asked = Promise.resolve(x.ask && perform(d, x.ask, 'q_' + x.l.id, x.i, x.l, r, true)).then(() => { if (!tap && r === run && !b0) mic = answerMic(d, box, r); }).catch(() => {}), pick = async () => { const dk = dunno(d, r); while (!tap) { await tick(50); alive(r); if (dk.hit) { dk.hit = false; dk.off(); mic.off(); b0 = true; mood('care', 4200); await react('dunno', r); strike([...box.children].find(y => y.dataset.o !== x.ok)); note('y', x.hint); if (!tap) await say('h_' + x.l.id, x.i, x.hint, r); } } dk.off(); const b = tap; tap = null; return b; };
   let b = await pick(), ok = b.dataset.o === x.ok; b0 = true; await asked; mic.off(); alive(r);
   if (!ok) { chime('no'); strike(b); const off = spot(d); await comfort(r); note('y', x.hint); if (!tap) await say('h_' + x.l.id, x.i, x.hint, r); off(); b = await pick(); }
   b.className = 'yes'; box.onclick = null; box.querySelectorAll('button').forEach(t => { t.disabled = true; }); yay(b); note('g', x.why); await praise(r, !ok); await sleep(900 + readTime(x.why) * .5, r);
@@ -344,7 +376,7 @@ async function quiz(qs, r, { hints, from = 0, n = qs.length }) {
       box.onclick = e => { const t = e.target.closest('button'); if (t && !t.disabled && !tap) { if (paused) resume(); tap = t; cut(); liveStop(); } };
       const lock = () => box.querySelectorAll('button').forEach(b => { b.disabled = true; if (b.dataset.o === x.ok) b.className = 'yes'; });
       const beat = ink.lastElementChild, others = () => [...box.children].filter(b => !b.disabled && b.dataset.o !== x.ok);
-      const pick = async () => { for (let t = 0; !tap; t++) { await tick(50); alive(r); if (paused) t = 0; if (hints && !tries && !helped && t > 560) { helped = true; mood('care'); strike(any(...others())); note('y', x.hint); await react('wait', r); } } const b = tap; tap = null; return b; };
+      const pick = async () => { let dk = hints && dunno(beat, r); while (!tap) { await tick(50); alive(r); if (dk?.hit) { dk.off(); dk = null; mood('care', 4200); const o = others(); if (!helped) { helped = true; await react('dunno', r); if (o.length > 1) strike(any(...o)); note('y', x.hint); if (!tap) await say('h_' + x.l.id, x.i, x.hint, r); dk = dunno(beat, r); } else { note('g', x.why); o.forEach(strike); } } } dk?.off?.(); const b = tap; tap = null; return b; };
       const mic = hints ? answerMic(beat, box, r) : null; let b = await pick(); mic?.off(); tries++; right = b.dataset.o === x.ok;
       if (!hints) { box.onclick = null; b.style.background = '#ffffff2e'; await sleep(280, r); break; }
       if (!right) {
@@ -420,7 +452,7 @@ async function finish(l, res, r, fresh) {
   const L = S[l.sub].lessons, nx = L[L.indexOf(l) + 1], d = L.filter(x => P.done[x.id]).length, all = d == L.length;
   stamp(all ? 'خلصت المادة كلها!' : 'خلصت الحصة!', nx ? 'الجاية: ' + fmt(nx.t) : '', `<div class="stars">${[0, 1, 2].map(i => `<span class="a" style="--i:${i + 1}">${star(i < Math.round(res.first / res.total * 3))}</span>`).join('')}</div><div class="prog"><i style="--f:${d / L.length}"></i></div><div style="font-size:.6em">${ar(d)} من ${ar(L.length)} في ${SUB[l.sub]}</div>`);
   yay($('.stamp')); setTimeout(() => $('.stamp') && yay($('.stamp')), 700); if (nx) warm(nx); main(nx ? 'الحصة الجاية' : 'ادخل محاكاة الاختبار', () => nx ? lesson(nx) : mock(l.sub));
-  try { if (all && fresh) await g('g_all', r); else { mood('proud', 5000); await react(res.first * 2 < res.total ? 'hard' : 'end', r); if (nx && fresh && P.day?.n % 3 == 0) await react('rest', r); } } catch {}
+  try { mood('proud', 6000); await react('fin', r); if (all && fresh) await g('g_all', r); else { if (res.first * 2 < res.total) await react('hard', r); if (nx && fresh && P.day?.n % 3 == 0) await react('rest', r); } } catch {}
 }
 
 
@@ -528,22 +560,47 @@ for (const s in SUB) {
     else if (k == '+' || k == '-') p.tf.push({ ...x, ok: k == '+', fix: a[2] ? a[1] : '' }); else p[k == '=' ? 'fill' : 'es'].push({ ...x, steps: a[1].split(' | '), fill: k == '=' });
   });
 }
+// كتابة الإنجليزي قطعة قطعة (window.WRITE): سطر لكل جملة: السؤال بالعربي | القطعة=معناها. و«~» كلمة تتركب بدون مسافات
+{ let e; for (const row of (window.WRITE || '').trim().split('\n')) {
+  if (row[0] == '@') { const k = row.slice(1); e = k[0] == 'P' ? S.english?.more[+k[1]] : BY[k]?.es?.[0]; if (e) e.write = []; continue; }
+  if (e) { const [q, ...p] = row.replace(/^~/, '').split(' | '); e.write.push({ q, join: row[0] == '~' ? '' : ' ', p: p.map(y => y.split('=')) }); }
+} }
 const pic = x => x.fig ? `<div class="qf">${fig(x.fig)}</div>` : '';
 const press1 = (label, r) => new Promise((ok, no) => { let hit = false; main(label, () => { if (paused) resume(); hit = true; }); (async () => { while (!hit) { await tick(50); alive(r); } mode = null; askMode(); ok(); })().catch(no); });
-async function truth(x, r, hints) { // عبارة: صح ولا خطأ؟
-  wipe(); now = { l: x.l, i: 0, q: { q: x.q, opts: ['صح', 'خطأ'] }, raw: !hints }; add(`<span class="tag s">صح أو خطأ؟</span>${lines(x.q)}${pic(x)}<div id="opts" class="two"></div>`);
+async function truth(x, r, hints, tag = 'صح أو خطأ؟') { // عبارة: صح ولا خطأ؟
+  wipe(); now = { l: x.l, i: 0, q: { q: x.q, opts: ['صح', 'خطأ'] }, raw: !hints }; add(`<span class="tag s">${tag}</span>${lines(x.q)}${pic(x)}<div id="opts" class="two"></div>`);
   const box = $('#opts'); let hit = null; box.innerHTML = '<button data-o="1">صح ✓</button><button data-o="">خطأ ✗</button>';
-  box.onclick = e => { const b = e.target.closest('button'); if (b && !hit) { if (paused) resume(); hit = b; cut(); liveStop(); } }; const mic = hints ? answerMic(ink.lastElementChild, box, r) : null; while (!hit) { await tick(50); alive(r); } mic?.off();
+  box.onclick = e => { const b = e.target.closest('button'); if (b && !hit) { if (paused) resume(); hit = b; cut(); liveStop(); } }; const mic = hints ? answerMic(ink.lastElementChild, box, r) : null; const dk = hints && dunno(ink.lastElementChild, r); while (!hit && !dk?.hit) { await tick(50); alive(r); } mic?.off(); dk?.off?.();
+  if (!hit) { mood('care', 4200); await react('dunno', r); box.querySelector(x.ok ? '[data-o="1"]' : '[data-o=""]').className = 'yes'; note('g', x.fix || 'العبارة صحيحة. اقرأها مرة ثانية كلمة كلمة.'); await sleep(2500 + readTime(x.fix || '') , r); return false; }
+ 
   const ok = !!hit.dataset.o == x.ok; if (!hints) { hit.style.background = '#ffffff2e'; await sleep(260, r); return ok; }
   box.querySelectorAll('button').forEach(b => { b.disabled = true; }); hit.className = ok ? 'yes' : 'no'; ok ? yay(hit) : chime('no'); if (x.fix) note('g', x.fix); ok ? await praise(r) : await comfort(r); await sleep(900 + readTime(x.fix || '') * .8, r); return ok;
 }
+// نطق إنجليزي من الجهاز، إذا فيه صوت إنجليزي
+const speakEn = t => { try { const v = window.speechSynthesis?.getVoices().find(x => /^en/i.test(x.lang)); if (!v) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t); u.voice = v; u.lang = v.lang; u.rate = .75; speechSynthesis.speak(u); } catch {} };
+// مقالي الإنجليزي: يبني كل جملة من قطع عليها معناها ونطقها، يكتبها، يشوفها كاملة، وبعدها يكتب لوحده
+async function build(x, r) {
+  const W = x.write, whole = s => s.p.map(y => y[0]).join(s.join); now = { l: x.l || S[P.sub].lessons[0], i: 0, q: { q: x.q, opts: [] } }, long = W.length > 1 && !!W[0].join && /^اكتب [٣٤]|رسالة/.test(x.q);
+  wipe(); add(`<span class="tag e">كذا يجيك في الاختبار</span>${lines(x.q)}`); await press1('يلا نحلها سوا', r);
+  for (const [i, s] of W.entries()) {
+    wipe(); let o = shuffle(s.p.map((_, k) => k)); if (o.every((k, j) => k == j)) o.reverse();
+    const d = add(`<span class="tag s">نبنيها سوا${W.length > 1 ? ` · ${ar(i + 1)} من ${ar(W.length)}` : ''}</span><div class="want">${s.q}</div><div class="brickline" dir="ltr"></div><div class="bricks" dir="ltr">${o.map(k => `<button data-k="${k}"><b>${esc(s.p[k][0])}</b><em dir="rtl">${esc(s.p[k][1])}</em></button>`).join('')}</div>`), line = d.querySelector('.brickline'), box = d.querySelector('.bricks'); let at = 0, miss = 0;
+    box.onclick = e => { const b = e.target.closest('button'); if (!b || b.disabled) return; if (paused) resume(); const k = [...box.children].find(y => !y.disabled && s.p[y.dataset.k][0] == s.p[at][0]);
+      if (s.p[b.dataset.k][0] != s.p[at][0]) { chime('no'); b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); if (++miss > 1) k.classList.add('next'); return; }
+      miss = 0; box.querySelectorAll('.next').forEach(y => y.classList.remove('next')); speakEn(s.p[at][0]); b.disabled = true; const t = b.cloneNode(true), n = document.createElement('span'); n.className = 'brick'; n.innerHTML = t.innerHTML; line.append(n); at++; fit(d); };
+    if (!i) { react('build', r).catch(() => {}); const h = document.createElement('div'); h.className = 'tip'; h.textContent = 'اضغط القطع بالترتيب. ابدأ بالقطعة اللي حرفها كبير.'; if (s.join) d.append(h); }
+    fit(d); for (let t = 0, a0 = 0; at < s.p.length; t++) { await tick(60); alive(r); if (at != a0) { a0 = at; t = 0; } if (t == 330) [...box.children].find(y => !y.disabled && s.p[y.dataset.k][0] == s.p[at][0])?.classList.add('next'); } d.querySelector('.tip')?.remove(); box.remove(); line.classList.add('done'); yay(line); speakEn(whole(s)); fit(d); await press1(s.join ? 'كتبتها في ورقتي' : 'فهمتها', r);
+  }
+  if (long) { wipe(); const d = add(`<span class="tag g">اقرأها كاملة</span><div class="para">${W.map(s => `<div><small>${s.q}</small><p dir="ltr">${esc(whole(s))}</p></div>`).join('')}</div>`); d.querySelector('.para').onclick = e => { const p = e.target.closest('div')?.querySelector('p'); if (p) speakEn(whole(W[[...d.querySelectorAll('p')].indexOf(p)])); }; fit(d); react('whole', r).catch(() => {}); await press1('الحين أكتب لوحدي', r); } else await praise(r);
+  return long;
+}
 // مقالي: يحل على ورقته، ثم يشوف الحل النموذجي خطوة خطوة ويعلّم على اللي كتبه صح
 async function essay(x, r, hints) {
-  wipe(); now = { l: x.l || S[P.sub].lessons[0], i: 0, q: { q: x.q, opts: [] }, raw: !hints }; const e = add(`<span class="tag e">${x.fill ? 'أكمل الفراغ' : 'سؤال مقالي'}</span>${lines(x.q)}${pic(x)}<div class="paper">حلّه على ورقتك</div>`);
+  if (hints && x.write && !await build(x, r)) return 1; wipe(); now = { l: x.l || S[P.sub].lessons[0], i: 0, q: { q: x.q, opts: [] }, raw: !hints }; const e = add(`<span class="tag e">${x.fill ? 'أكمل الفراغ' : 'سؤال مقالي'}</span>${lines(x.q)}${pic(x)}${hints && x.write ? `<div class="starts"><small>البدايات تساعدك</small>${x.write.map(s => `<p dir="ltr">${esc(s.p[0][0])} …</p>`).join('')}</div>` : ''}<div class="paper">حلّه على ورقتك</div>`);
   if (hints) { // يحل لوحده أول. تعلّق؟ بعد نص دقيقة الأستاذ يعطيه أول خطوة بس، والباقي عليه
-    let on = true; (async () => { await sleep(3e4, r); if (!on || x.steps.length < 2) return; const row = document.createElement('div'); row.className = 'row'; row.innerHTML = '<button class="ghost">ساعدني في البداية</button>'; e.append(row); fit(e); center(row);
-      row.firstChild.onclick = () => { const h = document.createElement('div'); h.className = 'hint'; h.innerHTML = `<i>${ar(1)}</i><span>${lines(x.steps[0])}</span>`; gloss(h); row.replaceWith(h); fit(e); center(h); }; })().catch(() => {});
-    await press1('خلصت', r); on = false; e.querySelector('.row')?.remove(); await tellMe(x, e, r); wipe();
+    let on = true; (async () => { await sleep(3e4, r); if (!on) return; const row = document.createElement('div'); row.className = 'row'; row.innerHTML = '<button class="idk">ما عرفت</button>'; e.append(row); fit(e); center(row); let k = 0;
+      row.firstChild.onclick = () => { if (!k) { mood('care', 4200); react('dunno', r).catch(() => {}); } const h = document.createElement('div'); h.className = 'hint'; h.innerHTML = `<i>${ar(k + 1)}</i><span>${lines(x.steps[k])}</span>`; gloss(h); row.before(h); if (++k >= x.steps.length) row.remove(); else row.firstChild.textContent = 'الخطوة اللي بعدها'; fit(e); center(h); }; })().catch(() => {});
+    await press1('خلصت', r); on = false; e.querySelector('.row')?.remove(); if (!x.write) await tellMe(x, e, r); wipe();
   } else { await press1('خلصت', r); wipe(); } now.raw = false;
   const d = add(`<span class="tag g">${x.fill ? 'الجواب' : 'الحل النموذجي'}</span><div class="sol">${x.steps.map((s, i) => `<button class="a" style="--i:${i}" aria-pressed="false"><i></i><span>${lines(s)}</span></button>`).join('')}</div>`), all = [...d.querySelectorAll('.sol button')]; if (hints) d.style.setProperty('--st', '1.5s'); fit(d);
   d.querySelector('.sol').onclick = e => { const b = e.target.closest('button'); if (b) b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') != 'true'); }; if (hints) await g('g_model', r);
@@ -558,7 +615,7 @@ async function tellMe(x, box, r) {
   try {
     const q = react('w2', r).catch(() => {});
     for (let n = 0; n < 3; n++) {
-      go = null; while (!go) { await tick(60); alive(r); } cut(); liveStop(); await q; alive(r); if (go == 'no') return; let t = '', bad = false; session('auto'); $('#pause').hidden = true; cap('أسمعك، قل الجواب.');
+      go = null; const dk = dunno(box, r); while (!go) { await tick(60); alive(r); if (dk.hit) go = 'no'; } dk.off(); cut(); liveStop(); await q; if (dk.hit) { mood('care', 4200); await react('dunno', r); } alive(r); if (go == 'no') return; let t = '', bad = false; session('auto'); $('#pause').hidden = true; cap('أسمعك، قل الجواب.');
       try { h = hear(y => { if (r === run) cap(y.slice(-90)); }, 2600); face('خلصت', true); t = await h.done; } catch { bad = true; } h = null; alive(r); session('playback'); $('#pause').hidden = false; if (go == 'no') return; face('أقوله مرة ثانية', false);
       if (bad) { cap('ما قدرت أفتح المايك. نشوف الحل مع بعض.'); await sleep(1800, r); return; } if (!t) { await react('w5', r); continue; }
       row.hidden = true; mode = null; askMode(); box.insertAdjacentHTML('beforeend', `<div class="q"><small>جوابي</small><span dir="rtl">${esc(t)}</span></div>`); center(box.lastElementChild);
